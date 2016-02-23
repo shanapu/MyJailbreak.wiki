@@ -1,20 +1,20 @@
-#MyJailbreak 
+# MyJailbreak 
 
-##Jailbreak plugin meshup (patchwork?) by shanapu
+## Jailbreak plugin meshup (patchwork?) by shanapu
 
-###Plugins:
+### Plugins:
 
-####Wardn
+#### Wardn
 
 Become Warden, Exit Warden, admin remove Warden, admin Set Warden, .... 
 
-#####Features:
+##### Features:
 
-####War
+#### War
 
-#####Features:
+##### Features:
 
-#Credits: 
+# Credits: 
 
 **used code from: ecca, Zipcore, ESK0, Floody.de, TnTSCS
 
