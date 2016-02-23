@@ -1,23 +1,23 @@
-*** WARDN
+# WARDN
 
-** Features
+## Features
 
 - Full Multilingual support
 - Admin commands
 - Forwards (more)
 - Natives (one more)
 
-** PlayerCommands
+## PlayerCommands
 
 - sm_w / sm_warden / sm_c / sm_commander - Allows the player taking the charge over prisoners
 - sm_uw / sm_unwarden / sm_uc / sm_uncommander - Allows the player to retire from the position
 
-** AdminCommands
+## AdminCommands
 
 - sm_rw / sm_removewarden - Allows admins to remove the current warden if available.
 - sm_sw / sm_setwarden - Allows admins to replace the current warden or set a new one.
 
-** Cvars
+## Cvars
 
 - sm_warden_version: The version of the SourceMod plugin MyJailBreak - Warden"
 - sm_warden_enable: 0 - disabled , 1 - enable warden
@@ -32,7 +32,7 @@
 - sm_wardenopen_time_enable: 0 - disabled, 1 - doors open automatic after sm_wardenopen_time - need smartjaildoors!
 - sm_wardenopen_time_warden: 0 - if there is a warden only warden can open with !open , 1 - should doors open automatic  -after sm_wardenopen_time when there is a warden? needs sm_wardenopen_time_enable 1
 
-**natives:
+##natives:
 ```
 #if defined _warden_included
   #endinput
@@ -80,7 +80,7 @@ native warden_get(client);
 ```
 
 
-**forwards:
+##forwards:
 ```
 Warden_OnWardenCreatedByUser
 
