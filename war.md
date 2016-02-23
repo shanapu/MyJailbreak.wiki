@@ -31,5 +31,5 @@
 - sm_war_freezetime_ default 30 , set time t freezt on ct spawn (Ct time to hide) need sm_war_spawn 0
 - sm_war_roundtime: default 5 Round time in minutes for a single war round
 - sm_war_nodamage: default 30 , Time after spawn damage disbaled (on sm_war spawn 1: Time after timetohide damage disbaled
--sm_war_roundsnext: default 3 Rounds after a war next war can be started
+- sm_war_roundsnext: default 3 Rounds after a war next war can be started
 
