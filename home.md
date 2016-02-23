@@ -4,7 +4,7 @@
 
 ### Plugins:
 
-#### [Wardn](https://git.tf/shanapu/MyJailbreak)
+#### [Wardn](https://git.tf/shanapu/MyJailbreak/wikis/warden)
 Become Warden, Exit Warden, admin remove Warden, admin Set Warden, .... 
 
 ##### Features:
