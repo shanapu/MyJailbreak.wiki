@@ -1,19 +1,28 @@
-MyJailbreak 
+#MyJailbreak 
 
-Plugin mesh by shanapu
+##Jailbreak plugin meshup (patchwork?) by shanapu
 
-Wardn
-War
+###Plugins:
 
-Credits: 
+####Wardn
 
-used code from: ecca, Zipcore, ESK0, Floody.de, TnTSCS
+Become Warden, Exit Warden, admin remove Warden, admin Set Warden, .... 
 
-https://github.com/ecca/SourceMod-Plugins/tree/sourcemod/Warden
-https://github.com/ESK0/ESK0s_JailBreak_Warden/
-https://forums.alliedmods.net/showthread.php?t=278404
-https://forums.alliedmods.net/showthread.php?t=272485
-https://forums.alliedmods.net/showpost.php?p=1657893&postcount=11?p=1657893&postcount=11
+#####Features:
+
+####War
+
+#####Features:
+
+#Credits: 
+
+**used code from: ecca, Zipcore, ESK0, Floody.de, TnTSCS
+
+- https://github.com/ecca/SourceMod-Plugins/tree/sourcemod/Warden
+- https://github.com/ESK0/ESK0s_JailBreak_Warden/
+- https://forums.alliedmods.net/showthread.php?t=278404
+- https://forums.alliedmods.net/showthread.php?t=272485
+- https://forums.alliedmods.net/showpost.php?p=1657893&postcount=11?p=1657893&postcount=11
 
 
 
