@@ -16,7 +16,7 @@ Become Warden, Exit Warden, admin remove Warden, admin Set Warden, ....
 
 # Credits: 
 
-** used code from: ecca, Zipcore, ESK0, Floody.de, TnTSCS
+**used code from: ecca, Zipcore, ESK0, Floody.de, TnTSCS**
 
 - https://github.com/ecca/SourceMod-Plugins/tree/sourcemod/Warden
 - https://github.com/ESK0/ESK0s_JailBreak_Warden/
