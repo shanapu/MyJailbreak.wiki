@@ -21,6 +21,7 @@
 
 - sm_warden_version: The version of the SourceMod plugin MyJailBreak - Warden"
 - sm_warden_enable: 0 - disabled , 1 - enable warden
+- sm_warden_nextround: 0 - disabled , 1 - enable warden stay on round end
 - sm_wardencolor_enable: 0 - disabled , 1 - enable warden colored
 - sm_warden_prefix: default: warden - Insert your prefix. shown in braces [warden]
 - sm_warden_better_notifications: 0 - disabled , 1 - will use hint and center say for better notifications.
@@ -30,7 +31,9 @@
 - sm_wardenopen_enable: 0 - disabled, 1 - warden can open/close cells - need smartjaildoors!
 - sm_wardenopen_time: "60" - Time in seconds for open doors on round start automaticly - need smartjaildoors!
 - sm_wardenopen_time_enable: 0 - disabled, 1 - doors open automatic after sm_wardenopen_time - need smartjaildoors!
-- sm_wardenopen_time_warden: 0 - if there is a warden only warden can open with !open , 1 - should doors open automatic  -after sm_wardenopen_time when there is a warden? needs sm_wardenopen_time_enable 1
+- sm_wardenopen_time_warden: 0 - if there is a warden only warden can open with !open , 1 - should doors open automatic after sm_wardenopen_time when there is a warden? needs sm_wardenopen_time_enable 1
+- sm_warden_noblock: 0 - disabled , 1 - enable setable noblock for warden
+- 
 
 ##natives:
 ```
