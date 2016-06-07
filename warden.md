@@ -1,103 +1,114 @@
-# WARDN
+***Warden***  
+This plugins allows players to take control over the prison as warden/Headguard/Commander.  
+Chat, hud & sound notifications about warden / no warden. Vote to retire the warden.  
+ Colorized warden and define the color. Set warden Model and icon above head.   
+Open & close cell doors & automatic open. Mute terroist for a amoung of time or round end.   
+Gun plant prevention - CT can drop weapons only on round beginn without punishment & report to warden.   
+Use Zeus as Handcuffs and move the cuffed T around. Give warden laser pointer & drawer(LaZzZers) with menu to choose color. Warden can toggle drawer for terrorists. 
+Set different countdowns (start/stop) with overlays, sound & chat notifications.  
+Start a MathQuiz with endtimer & show the player with the first right answer.   
+Toggle Friendly Fire & No Block. Kill/pick a random T (excluding rebels & last T) with different kill effects(Lighting,Timebomb,Firebomb).
 
-## Features
+**Commands**  
 
-- Full Multilingual support
-- Admin commands
-- Forwards (more)
-- Natives (one more)
-
-## PlayerCommands
-
-- sm_w / sm_warden / sm_c / sm_commander - Allows the player taking the charge over prisoners
-- sm_uw / sm_unwarden / sm_uc / sm_uncommander - Allows the player to retire from the position
-
-## AdminCommands
-
-- sm_rw / sm_removewarden - Allows admins to remove the current warden if available.
-- sm_sw / sm_setwarden - Allows admins to replace the current warden or set a new one.
-
-## Cvars
-
-- sm_warden_version: The version of the SourceMod plugin MyJailBreak - Warden"
-- sm_warden_enable: 0 - disabled , 1 - enable warden
-- sm_warden_nextround: 0 - disabled , 1 - enable warden stay on round end
-- sm_wardencolor_enable: 0 - disabled , 1 - enable warden colored
-- sm_warden_prefix: default: warden - Insert your prefix. shown in braces [warden]
-- sm_warden_better_notifications: 0 - disabled , 1 - will use hint and center say for better notifications.
-- sm_wardensounds_enable: 0 - disabled, 1 - enable Notification sound wen player becam or exit warden
-- warden_sounds_path: "music/myjailbreak/warden.mp3" - Path to the sound which should be played for a new warden.
-- warden_sounds_path2: "music/myjailbreak/unwarden.mp3" - Path to the sound which should be played when there is no warden anymore
-- sm_wardenopen_enable: 0 - disabled, 1 - warden can open/close cells - need smartjaildoors!
-- sm_wardenopen_time: "60" - Time in seconds for open doors on round start automaticly - need smartjaildoors!
-- sm_wardenopen_time_enable: 0 - disabled, 1 - doors open automatic after sm_wardenopen_time - need smartjaildoors!
-- sm_wardenopen_time_warden: 0 - if there is a warden only warden can open with !open , 1 - should doors open automatic after sm_wardenopen_time when there is a warden? needs sm_wardenopen_time_enable 1
-- sm_warden_noblock: 0 - disabled , 1 - enable setable noblock for warden
-- 
-
-##natives:
 ```
-#if defined _warden_included
-  #endinput
-#endif
-#define _warden_included
+sm_w / sm_warden - Allows the player taking the charge over prisoners
+sm_com / sm_commander - Allows the player taking the charge over prisoners
+sm_hg / sm_headguard - Allows the player taking the charge over prisoners
+sm_uw / sm_unwarden - Allows the player to retire from the position
+sm_uc / sm_uncommander - Allows the player to retire from the position
+sm_uhg / sm_unheadguard - Allows the player to retire from the position
+sm_vw / sm_votewarden / sm_vetowarden - Allows the player to vote to retire warden
+sm_open - Allows the warden to open the cell doors
+sm_close - Allows the warden to close the cell doors
+sm_laser - Allows the warden to toggle the wardens Laser pointer
+sm_drawer - Allows the warden to toggle the wardens Drawer
+sm_noblockn - Allows the warden to toggle no block 
+sm_setff - Allows player to see the state and the warden to toggle friendly fire
+sm_cdmenu - Allows the warden to open the Countdown Menu
+sm_cdstart - Allows the warden to start a START Countdown! (start after 10sec.) - start without menu
+sm_cdstop - Allows the warden to start a STOP Countdown! (stop after 20sec.) - start without menu
+sm_cdstartstop - Allows the warden to start a START/STOP Countdown! (start after 10sec./stop after 20sec.) - start without menu
+sm_cdcancel - Allows the warden to cancel a running Countdown disabled / bugged
+sm_killrandom - Allows the warden to kill a random T
+sm_math - Allows the warden to start a MathQuiz. Show player with first right Answer
+sm_wmute - Allows the warden to mute a terrorist
+sm_wunmute - Allows the warden to unmute a muted terrorist
+```
+set your own custom command. take a look at "sm_warden_cmd"
 
-/*********************************************************
- * Checks if any warden exist
- *
- * @true on match , false if not
- *********************************************************/
-native warden_exist();
-
-/*********************************************************
- * returns if client is warden
- *
- * @param client		The client to run the check on
- * @true on match, false if not		
- *********************************************************/
-native warden_iswarden(client);
-
-/*********************************************************
- * Set a client as warden
- *
- * @param client		The client to set as warden
- * @NoReturn
- *********************************************************/
-native warden_set(client);
-
-/*********************************************************
- * Removes the current warden if he exists
- *
- * @param client		The warden client to remove
- * @NoReturn	
- *********************************************************/
-native warden_remove(client);
-
-/*********************************************************
- * get the current warden if he exists
- *
- * @param client		The warden client to remove
- * @NoReturn	
- *********************************************************/
-native warden_get(client);
+**AdminCommands // ADMFLAG_GENERIC**  
+```
+sm_sw / sm_setwarden - Allows the Admin to set a player to warden
+sm_rw / sm_removewarden - Allows the Admin to remove a player from warden
+sm_fw / sm_firewarden - Allows the Admin to remove a player from warden
 ```
 
+**ConVars**  
 
-##forwards:
 ```
-Warden_OnWardenCreatedByUser
-
-Warden_OnWardenCreatedByAdmin
-
-warden_OnWardenCreated
-
-Warden_OnWardenDisconnected
-
-Warden_OnWardenDeath
-
-Warden_OnWardenRemovedBySelf
-
-Warden_OnWardenRemovedByAdmin
-
-warden_OnWardenRemoved
+sm_warden_version - Shows the version of the SourceMod plugin MyJailbreak warden
+sm_warden_enable: 0 - disabled, 1 - enable the warden plugin. Default 1
+sm_warden_cmd: Set your custom chat command for become warden. no need for sm_ or ! . Default "simon" results in !simon /simon & sm_simon
+sm_warden_become: 0 - disabled, 1 - enable !w / !warden - player can choose to be warden. If disabled you should need sm_warden_choose_random 1. Default 1
+sm_warden_choose_random: 0 - disabled, 1 - enable pic random warden if there is still no warden after sm_warden_choose_time. Default 1
+sm_warden_choose_time: Time in seconds a random warden will picked when no warden was set. need sm_warden_choose_random 1. Default 20
+sm_warden_stay: 0 - disabled, 1 - warden will stay after round end. Default 1
+sm_warden_vote: 0 - disabled, 1 - enable player vote against warden. Default 1
+sm_warden_better_notifications: 0 - disabled , 1 - will use hint and center say for better notifications. Default 1
+sm_warden_icon_enable: 0 - disabled , 1 - enable the icon above the wardens head. Default 1
+sm_warden_icon: Path to the floating warden icon DONT TYPE .vmt or .vft. Default: "decals/MyJailbreak/warden"
+sm_warden_noblock: 0 - disabled, 1 - enable setable noblock for warden. Default 1
+sm_warden_noblock_mode: 0 - collision only between CT & T , 1 - collision within a team. Default 1
+sm_warden_ff: 0 - disabled, 1 - enable warden switch friendly fire. Default 1
+sm_warden_mute: 0 - disabled, 1 - Allow the warden to mute T-side player. Default 1
+sm_warden_mute_round: 0 - disabled, 1 - Allow the warden to mute a player until roundend. Default 1
+sm_warden_gunplant: 0 - disabled, 1 - enable Gun plant prevention. Default 1
+sm_warden_gunnodrop: 0 - disabled, 1 -  disallow gun dropping for ct. Default 0
+sm_warden_gunremove: 0 - disabled, 1 - remove planted guns. Default 1
+sm_warden_gunremove_time: Time in seconds to pick up gun again before. Default 5
+sm_warden_gunslap: 0 - disabled, 1 - Slap the CT for dropping a gun. Default 1
+sm_warden_gunslap_dmg: Amoung of HP losing on slap for dropping a gun. Default 10
+sm_warden_handcuffs: 0 - disabled, 1 - enable  handcuffs. Default 1
+sm_warden_handcuffs_number: How many handcuffs a warden got? Default 2
+sm_warden_handcuffs_lr: 0 - disabled, 1 - free cuffed terrorists on LR. Default 1
+sm_warden_handcuffs_ct: 0 - disabled, 1 - Warden can also handcuff CTs. Default 1
+sm_warden_overlays_cuffs: Path to the cuffs Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/cuffs"
+sm_warden_random: 0 - disabled, 1 - enable kill a random t for warden. Default 1
+sm_warden_random_mode: 1 - all random / 2 - Thunder / 3 - Timebomb / 4 - Firebomb / 5 - NoKill (1,3,4 needs funncommands.smx enabled). Default 2
+sm_warden_marker: 0 - disabled, 1 - enable warden advanced markers. Default 1
+sm_warden_laser: 0 - disabled, 1 - enable warden Laser Pointer with +E. Default 1
+sm_warden_drawer: 0 - disabled, 1 - enable warden Drawer with +E. Default 1
+sm_warden_drawer_terror: 0 - disabled, 1 - allow warden to toggle Drawer for Terrorist. Default 1
+sm_warden_math: 0 - disabled, 1 - enable mathquiz for warden. Default 1
+sm_warden_math_min: What should be the minimum number for questions. Default 1
+sm_warden_math_max: What should be the maximum number for questions. Default 100
+sm_warden_math_mode: 0 - only addition & subtraction, 1 - addition, subtraction, multiplication & division. Default 1
+sm_warden_math_time: Time in seconds to give a answer to a question. Default 20
+sm_warden_countdown: 0 - disabled, 1 - enable countdown for warden. Default 1
+sm_warden_overlays_enable: 0 - disabled, 1 - enable overlay for countdown. Default 1
+sm_warden_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+sm_warden_overlays_stop: Path to the stop Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/stop"
+sm_warden_model: 0 - disabled, 1 - enable warden model. Default 1
+sm_warden_model_path:Path to the model for zombies. Default "models/player/custom_player/legacy/security/security.mdl"
+sm_warden_color_enable: 0 - disabled, 1 - enable colored warden. Default 1
+sm_warden_color_red - What color to turn the warden into (set R, G and B values to 0 to disable). Default 0
+sm_warden_color_green - What color to turn the warden into (rGb): x - green value. Default 0
+sm_warden_color_blue - What color to turn the warden into (rgB): x - blue value. Default 255
+sm_warden_sounds_enable: 0 - disabled, 1 - Play a sound when a player become warden or warden leaves. Default 1
+sm_warden_sounds_warden - Path to the soundfile which should be played for a new warden. Default "music/MyJailbreak/warden.mp3"
+sm_warden_sounds_unwarden - Path to the soundfile which should be played when there is no warden anymore. Default "music/MyJailbreak/unwarden.mp3"
+sm_warden_sounds_start - Path to the soundfile which should be played for a start countdown. Default "music/MyJailbreak/start.mp3"
+sm_warden_sounds_stop - Path to the soundfile which should be played for a stop countdown. Default "music/MyJailbreak/stop.mp3"
+sm_warden_open_enable: 0 - disabled, 1 - warden can open/close cell doors. Default 1
+sm_warden_open_time_enable: 0 - disabled, 1 - cell doors will open automatic after sm_warden_open_time. Default 1
+sm_warden_open_time - Time in seconds for open doors on round start automaticly. Default 60
+sm_warden_open_time_warden: 0 - disabled, 1 - doors open automatic after sm_warden_open_time although there is a warden. needs sm_warden_open_time_enable 1. Default 1
 ```
+
+
+![](http://shanapu.de/myjb/warden.jpg)  
+  
+[![marker video](http://shanapu.de/myjb/marker.jpg)](http://www.youtube.com/watch?v=tp6k_Q6K37c)  
+  
+[![handcuffs video](http://shanapu.de/myjb/cuffs.jpg)](http://www.youtube.com/watch?v=-KkQ3hs0dsU)  

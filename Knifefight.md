@@ -1,0 +1,100 @@
+***Menu***      
+This plugins allows players to open a menu with ","-Key (buyammo) or command.   
+It will show different menus for Terrorists, Counter-Terrorists, admin & warden. The menu shows only features that are enabled (e.g at EventDays no warden menu).
+  
+**Commands**
+
+```
+sm_menu / sm_menus - opens the menu depends on players team/rank
+sm_days / sm_eventdays - open a vote EventDays menu for player
+sm_setdays / sm_seteventdays - open a set EventDays menu for warden or admins
+```
+
+**ConVars**
+
+```
+sm_menu_version - Shows the version of the SourceMod plugin MyJailbreak - Menu
+sm_menu_enable: 0 - disabled, 1 - enable Jailbreak menu
+sm_menu_ct: 0 - disabled, 1 - enable Jailbreak menu for CT
+sm_menu_t: 0 - disabled, 1 - enable Jailbreak menu for Terrorists
+sm_menu_warden: disabled, 1 - enable Jailbreak menu for warden
+sm_menu_days: 0 - disabled, 1 - enable vote/set EventDays menu
+sm_menu_close: 0 - disabled, 1 - close menu after action
+sm_menu_start: 0 - disabled, 1 - open menu on every roundstart
+sm_menu_team: 0 - disabled, 1 - enable join team on menu
+```
+
+**Menu Structure**
+
+![](http://shanapu.de/myjb/menu.png)    
+Warden Menu (Mute Menu missing on picture)
+
+***WardenMenu***
+* Weapon Menu
+* Open Cells
+* Countdown
+* Beginn a Start Countdown
+* Beginn a Stop Countdown
+* Set a Start/Stop Countdown
+    * 15 seconds
+    * 30 seconds
+    * 45 seconds
+    * 1 Minute
+    * 1 Minute 30 seconds
+    * 2 Minutes
+    * 3 Minutes
+    * 5 Minutes
+* Math Quiz
+* Set a Event Days
+    * War
+    * FFA
+    * Zombie
+    * Hide
+    * Catch & Freeze
+    * Suicide Bomber
+    * HEbattle
+    * NoScope
+    * DuckHunt
+    * Drunken
+    * Zeus
+    * Knifefight
+    * Torch Relay
+    * Cowboy
+    * Freeday
+* Drawer Menu
+    * Enable Drawer for terrors
+    * Disable Drawer
+    * Rainbow
+    * White
+    * Red
+    * Green
+    * Blue
+    * Yellow
+    * Cyan
+    * Magenta
+    * Orange
+* Laser Pointer Menu
+    * Disable Laser Pointer
+    * Rainbow
+    * White
+    * Red
+    * Green
+    * Blue
+    * Yellow
+    * Cyan
+    * Magenta
+    * Orange
++ Mute Menu
+    * Mute a Terrorists
+    * Unute a Terrorists
+* Checkplayer
+* Toggle Friendly Fire
+* Toggle No Block
+* Kill a random Player
+    * Are you sure?
+    * Yes
+    * No
+* Leave warden
+* Rules
+
+***Counter-Terrorists M

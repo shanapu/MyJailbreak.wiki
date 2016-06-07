@@ -1,0 +1,38 @@
+***Suicide Bomber***   
+This plugin allows players to vote and warden to set next round to Suicide Bomber.  
+On Round start CTs got time to hide before cells open and Ts got Suicide bombs to kill all CT.  
+CT and T can Sprint with USE-Key (default).  
+
+**Commands**
+
+```
+sm_suicidebomber - Allows players to vote for a duckhunt
+sm_setsuicidebomber - Allows the Admin or warden to set Suicide Bomber as next round
+sm_sprint - Start sprinting!
+sm_makeboom - Suicide with bomb.
+```  
+set your own custom command. take a look at "sm_suicidebomber_cmd"
+
+
+**ConVars**
+
+```
+sm_suicidebomber_version - Shows the version of the SourceMod plugin MyJailbreak - Suicide Bomber
+sm_suicidebomber_enable: 0 - disabled, 1 - enable the plugin. Default 1
+sm_suicidebomber_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "suicide" results in !suicide /suicide & sm_suicide
+sm_suicidebomber_setw: 0 - disabled, 1 - allow warden to set next round ffa. Default 1
+sm_suicidebomber_seta: 0 - disabled, 1 - allow Admin to set next round ffa round. Default 1
+sm_suicidebomber_vote: 0 - disabled, 1 - allow player to vote for ffa. Default 1
+sm_suicidebomber_rounds: Rounds to play in a row
+sm_suicidebomber_key: 1 - Inspect(look) weapon / 2 - walk / 3 - Secondary Attack. Default 1
+sm_suicidebomber_standstill: 0 - disabled, 1 - standstill(cant move) on Activate bomb. Default 0
+sm_suicidebomber_bomb_radius: Radius for bomb damage. Default 200
+sm_suicidebomber_sprint_enable: 0 - disabled, 1 - enable ShortSprint. Default 1
+sm_suicidebomber_sprint_button: 0 - disabled, 1 - enable +use button support. Default 1
+sm_suicidebomber_sprint_cooldown: Time in seconds the player must wait for the next sprint. Default 10
+sm_suicidebomber_sprint_speed: Ratio for how fast the player will sprint. Default 1.25
+sm_suicidebomber_sprint_time: Time in seconds the player will sprint. Default 3.5
+sm_suicidebomber_roundtime - Roundtime for a single Suicide Bomber round in minutes. Default 5
+sm_suicidebomber_hidetime - Time to hide. Default 20
+sm_suicidebomber_cooldown_start - Rounds until event can be start after mapchange. Default 3
+sm_suicidebomber_cooldown_day - Rounds until eve
