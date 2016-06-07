@@ -1,4 +1,4 @@
-##sorry i fucked up my wiki accidantly
+##sorry i fucked up my wiki accidently. rewrite come soon
 
 **Included Plugins:**  
 
