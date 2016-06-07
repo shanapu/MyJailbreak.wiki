@@ -1,25 +1,24 @@
-***Add a Command to Menu***  
-In this little Tutorial I try to explain noobielike how to add a new command like ```!shop``` in the Jailbreak Menu.
+**Installation**
 
- [**1**] At first you should download the [newest sourcemod](http://www.sourcemod.net/downloads.php?branch=stable) and unzip it to a place where you want.  
-[**2**] Download MyJailbreak and copy all files and folders from the ```/addons/sourcemod/scripting/``` directory to **your** ```*.*/addons/sourcemod/scripting/``` directory.  
-[**3**] Open the sourcefile ```/addons/sourcemod/scripting/MyJailbreak/menu.sp``` with a good editor like [notepad++](https://notepad-plus-plus.org/), [sublime](https://www.sublimetext.com/3) or [SPedit](https://forums.alliedmods.net/showthread.php?t=259917)  
- [**4**] Search(Control+F) for the line:  
-  + for warden menu ```/* Warden PLACEHOLDER```
-  + for CT menu ```/* CT PLACEHOLDER```
-  + for Terror menu ```/* TERROR PLACEHOLDER```
-  * if you want add a command to more than one menu (CT menu & T menu) you must do steps 4.x - 7 with both.  
-  
-[**5**] Remove the first line and 4th line with ```*/``` so it looks like  
-before:
-```
-				/* CT PLACEHOLDER     <-- REMOVE
-				Format(menuinfo, sizeof(menuinfo), "%T", "menu_PLACEHOLDER", client);
-				mainmenu.AddItem("PLACEHOLDER", menuinfo);
-				*/     <-- REMOVE
-```
-after:
-```
-				
-				Format(menuinfo, sizeof(menuinfo), "%T", "menu_PLACEHOLDER", client);
-				mainmenu.AddItem("PLACEHOLD
+1. Make sure you have the **latest versions** of the [required plugins](#Requires-plugins)
+2. Download the [latest release](https://github.com/shanapu/MyJailbreak/releases)
+3. Copy the folders ```addons/```, ```cfg/```, ```materials/```, ```models/``` & ``` sound/``` to **your** root ```csgo/``` directory  
+4. Copy the folders ```materials/```, ```models/``` & ```sound/``` in the fastDL/ directory* to **your** ```FastDownload server```  
+5. Open **your** ```downloads.ini``` in your ```csgo/addons/sourcemod/configs``` directory and add the content of ```downloads.txt```  
+6. Run plugin for the first time and **all necessary .cfg files will be generated**  
+7. Configure all settings in ```cfg/MyJailbreak``` to your needs
+8. Have fun! Give feedback!
+
+
+**Requires plugins**
+* SM hosties 2 https://github.com/dataviruset/sm-hosties/
+* Smart Jail Doors https://github.com/Kailo97/smartjaildoors
+* SM File/Folder Downloader and Precacher https://forums.alliedmods.net/showthread.php?p=602270 only for [zombie/(Warden) model download (download.ini)](/downloads.ini)
+* Simple Chat Prozessor https://bitbucket.org/minimoney1/simple-chat-processor
+* CustomPlayerSkins https://forums.alliedmods.net/showthread.php?t=240703 
+
+
+**Recommended plugins**
+
+* [CS:GO] Flashlight https://forums.alliedmods.net/showthread.php?p=2042310
+* [CSS/CS:GO] Disable Radar https://forums.alliedmods.net/showthread.php?p=2138783

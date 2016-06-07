@@ -1,100 +1,38 @@
-***Menu***      
-This plugins allows players to open a menu with ","-Key (buyammo) or command.   
-It will show different menus for Terrorists, Counter-Terrorists, admin & warden. The menu shows only features that are enabled (e.g at EventDays no warden menu).
-  
+***KnifeFight***   
+This plugin allows players to vote and warden to set next round to knifefight.  
+On Round start cells open everybody KnifeOnly with thirdperson, low gravity(Default), Iceskates and reduced HP(Default).
+
 **Commands**
 
 ```
-sm_menu / sm_menus - opens the menu depends on players team/rank
-sm_days / sm_eventdays - open a vote EventDays menu for player
-sm_setdays / sm_seteventdays - open a set EventDays menu for warden or admins
+sm_knifefight - Allows players to vote for a knifefight 
+sm_setknifefight - Allows the Admin or warden to set knifefight as next round
 ```
+set your own custom command. take a look at "sm_knifefight_cmd"
+
 
 **ConVars**
 
 ```
-sm_menu_version - Shows the version of the SourceMod plugin MyJailbreak - Menu
-sm_menu_enable: 0 - disabled, 1 - enable Jailbreak menu
-sm_menu_ct: 0 - disabled, 1 - enable Jailbreak menu for CT
-sm_menu_t: 0 - disabled, 1 - enable Jailbreak menu for Terrorists
-sm_menu_warden: disabled, 1 - enable Jailbreak menu for warden
-sm_menu_days: 0 - disabled, 1 - enable vote/set EventDays menu
-sm_menu_close: 0 - disabled, 1 - close menu after action
-sm_menu_start: 0 - disabled, 1 - open menu on every roundstart
-sm_menu_team: 0 - disabled, 1 - enable join team on menu
+sm_knifefight_version - Shows the version of the SourceMod plugin MyJailbreak - knifefight
+sm_knifefight_enable: 0 - disabled, 1 - enable the knifefight plugin. Default 1
+sm_knifefight_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "knife" results in !knife /knife & sm_knife
+sm_knifefight_setw: 0 - disabled, 1 - allow warden to set next round knifefight. Default 1
+sm_knifefight_seta: 0 - disabled, 1 - allow Admin to set next round knifefight round. Default 1
+sm_knifefight_vote: 0 - disabled, 1 - allow player to vote for knifefight. Default 1
+sm_knifefight_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
+sm_knifefight_thirdperson: 0 - disabled, 1 - enable thirdperson for knifefight. Default 1
+sm_knifefight_rounds: Rounds to play in a row
+sm_knifefight_gravity: 0 - disabled, 1 - enable low Gravity for knifefight. Default 1
+sm_knifefight_gravity_value - Ratio for Gravity 1.0 earth 0.5 moon. Default 0.3
+sm_knifefight_iceskate: 0 - disabled, 1 - enable iceskate for knifefight. Default 1
+sm_knifefight_iceskate_value - Ratio iceskate (5.2 normal). Default 0.8
+sm_knifefight_roundtime - Roundtime for a single knifefight round in minutes. Default 5
+sm_knifefight_trucetime - Time in seconds damage is disbaled. Default 15
+sm_knifefight_cooldown_start - Rounds until event can be start after mapchange. Default 3
+sm_knifefight_cooldown_day - Rounds until event can be started again. Default 3
+sm_knifefight_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
+sm_knifefight_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
+sm_knifefight_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
+sm_knifefight_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 ```
-
-**Menu Structure**
-
-![](http://shanapu.de/myjb/menu.png)    
-Warden Menu (Mute Menu missing on picture)
-
-***WardenMenu***
-* Weapon Menu
-* Open Cells
-* Countdown
-* Beginn a Start Countdown
-* Beginn a Stop Countdown
-* Set a Start/Stop Countdown
-    * 15 seconds
-    * 30 seconds
-    * 45 seconds
-    * 1 Minute
-    * 1 Minute 30 seconds
-    * 2 Minutes
-    * 3 Minutes
-    * 5 Minutes
-* Math Quiz
-* Set a Event Days
-    * War
-    * FFA
-    * Zombie
-    * Hide
-    * Catch & Freeze
-    * Suicide Bomber
-    * HEbattle
-    * NoScope
-    * DuckHunt
-    * Drunken
-    * Zeus
-    * Knifefight
-    * Torch Relay
-    * Cowboy
-    * Freeday
-* Drawer Menu
-    * Enable Drawer for terrors
-    * Disable Drawer
-    * Rainbow
-    * White
-    * Red
-    * Green
-    * Blue
-    * Yellow
-    * Cyan
-    * Magenta
-    * Orange
-* Laser Pointer Menu
-    * Disable Laser Pointer
-    * Rainbow
-    * White
-    * Red
-    * Green
-    * Blue
-    * Yellow
-    * Cyan
-    * Magenta
-    * Orange
-+ Mute Menu
-    * Mute a Terrorists
-    * Unute a Terrorists
-* Checkplayer
-* Toggle Friendly Fire
-* Toggle No Block
-* Kill a random Player
-    * Are you sure?
-    * Yes
-    * No
-* Leave warden
-* Rules
-
-***Counter-Terrorists M
