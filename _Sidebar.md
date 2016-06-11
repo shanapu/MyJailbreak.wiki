@@ -26,12 +26,10 @@
 ***
 
 [**Download**](https://github.com/shanapu/MyJailbreak/releases)
-
 [**Installation**](https://github.com/shanapu/MyJailbreak/wiki/Installation)
-
 [**Changelog**](https://github.com/shanapu/MyJailbreak/blob/master/CHANGELOG.md)
 
-+++
+***
 
 
 [**Thread at Alliedmodders**](https://forums.alliedmods.net/showthread.php?t=283212)

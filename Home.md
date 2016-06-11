@@ -41,7 +41,7 @@
 https://github.com/shanapu/MyJailbreak/releases
 
 ***Report Bugs, Ideas & Requests:***  
-https://github.com/shanapu/MyJailbreak/issues
+https://github.com/shanapu/MyJailbreak/issues  
 https://forums.alliedmods.net/showthread.php?t=283212
 
 ***Code changes:***  
