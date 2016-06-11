@@ -1,0 +1,29 @@
+***HE Battle***   
+This plugin allows players to vote and warden to set next round to HEbattle.  
+On Round start cells open everybody got HE grenate with low gravity(Default) and reduced HP.
+
+**Commands**
+
+```
+sm_hebattle - Allows players to vote for a hebattle
+sm_sethebattle - Allows the Admin or warden to set hebattle as next round
+```
+set your own custom command. take a look at "sm_hebattle_cmd"
+
+
+**ConVars**
+
+```
+sm_hebattle_version - Shows the version of the SourceMod plugin MyJailbreak - hebattle
+sm_hebattle_enable: 0 - disabled, 1 - enable the hebattle plugin. Default 1
+sm_hebattle_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "he" results in !he /he & sm_he
+sm_hebattle_setw: 0 - disabled, 1 - allow warden to set next round HEbattle. Default 1
+sm_hebattle_seta: 0 - disabled, 1 - allow Admin to set next round HEbattle round. Default 1
+sm_hebattle_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
+sm_hebattle_vote: 0 - disabled, 1 - allow player to vote for HEbattle. Default 1
+sm_hebattle_hp: HP a Player get on Spawn. Default 85
+sm_hebattle_rounds: Rounds to play in a row
+sm_hebattle_gravity: 0 - disabled, 1 - enable low Gravity for hebattle. Default 1
+sm_hebattle_gravity_value - Ratio for Gravity 1.0 earth 0.5 moon. Default 0.3
+sm_hebattle_roundtime - Roundtime for a single hebattle round in minutes
+```

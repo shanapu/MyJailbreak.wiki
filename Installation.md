@@ -1,5 +1,5 @@
 **Installation**
-
+  
 1. Make sure you have the **latest versions** of the [required plugins](#Requires-plugins)
 2. Download the [latest release](https://github.com/shanapu/MyJailbreak/releases)
 3. Copy the folders ```addons/```, ```cfg/```, ```materials/```, ```models/``` & ``` sound/``` to **your** root ```csgo/``` directory  
@@ -8,17 +8,22 @@
 6. Run plugin for the first time and **all necessary .cfg files will be generated**  
 7. Configure all settings in ```cfg/MyJailbreak``` to your needs
 8. Have fun! Give feedback!
-
-
-**Requires plugins**
+  
+  
+  
+***Requires plugins***  
+  
+* Sourcemod 1.7.0+
 * SM hosties 2 https://github.com/dataviruset/sm-hosties/
 * Smart Jail Doors https://github.com/Kailo97/smartjaildoors
-* SM File/Folder Downloader and Precacher https://forums.alliedmods.net/showthread.php?p=602270 only for [zombie/(Warden) model download (download.ini)](/downloads.ini)
+* SM File/Folder Downloader and Precacher https://forums.alliedmods.net/showthread.php?p=602270 for zombie/warden model download
 * Simple Chat Prozessor https://bitbucket.org/minimoney1/simple-chat-processor
-* CustomPlayerSkins https://forums.alliedmods.net/showthread.php?t=240703 
-
-
-**Recommended plugins**
-
+* CustomPlayerSkins https://forums.alliedmods.net/showthread.php?t=240703
+  
+  
+  
+**Recommended plugins**  
+  
 * [CS:GO] Flashlight https://forums.alliedmods.net/showthread.php?p=2042310
 * [CSS/CS:GO] Disable Radar https://forums.alliedmods.net/showthread.php?p=2138783
+

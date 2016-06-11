@@ -1,4 +1,3 @@
-
 ***Hide in the Dark***   
 This plugin allows players to vote and warden to set next round to hide in the dark.  
 Map is darken. CTs freezed, Cells open and Ts got time to hide on map. CT got a TA Grenade & more movement speed.  

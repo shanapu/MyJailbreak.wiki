@@ -35,4 +35,11 @@ sm_suicidebomber_sprint_time: Time in seconds the player will sprint. Default 3.
 sm_suicidebomber_roundtime - Roundtime for a single Suicide Bomber round in minutes. Default 5
 sm_suicidebomber_hidetime - Time to hide. Default 20
 sm_suicidebomber_cooldown_start - Rounds until event can be start after mapchange. Default 3
-sm_suicidebomber_cooldown_day - Rounds until eve
+sm_suicidebomber_cooldown_day - Rounds until event can be started again. Default 3
+sm_suicidebomber_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
+sm_suicidebomber_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
+sm_suicidebomber_sounds_suicidebomber - Path to the soundfile which should be played on activate bomb. Default "music/MyJailbreak/suicidebomber.mp3"
+sm_suicidebomber_sounds_boom - Path to the soundfile which should be played on detonation. Default "music/MyJailbreak/boom.mp3"
+sm_suicidebomber_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
+sm_suicidebomber_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+```

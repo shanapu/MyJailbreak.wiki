@@ -30,71 +30,162 @@ sm_menu_team: 0 - disabled, 1 - enable join team on menu
 Warden Menu (Mute Menu missing on picture)
 
 ***WardenMenu***
+
 * Weapon Menu
 * Open Cells
 * Countdown
-* Beginn a Start Countdown
-* Beginn a Stop Countdown
-* Set a Start/Stop Countdown
-    * 15 seconds
-    * 30 seconds
-    * 45 seconds
-    * 1 Minute
-    * 1 Minute 30 seconds
-    * 2 Minutes
-    * 3 Minutes
-    * 5 Minutes
-* Math Quiz
-* Set a Event Days
-    * War
-    * FFA
-    * Zombie
-    * Hide
-    * Catch & Freeze
-    * Suicide Bomber
-    * HEbattle
-    * NoScope
-    * DuckHunt
-    * Drunken
-    * Zeus
-    * Knifefight
-    * Torch Relay
-    * Cowboy
-    * Freeday
+    *    Beginn a Start Countdown
+    *    Beginn a Stop Countdown
+    *    Set a Start/Stop Countdown
+        *    15 seconds
+        *    30 seconds
+        *    45 seconds
+        *    1 Minute
+        *    1 Minute 30 seconds
+        *    2 Minutes
+        *    3 Minutes
+        *    5 Minutes
+ Math Quiz
+Set a Event Days
+    *    War
+    *    FFA
+    *    Zombie
+    *    Hide
+    *    Catch & Freeze
+    *    Suicide Bomber
+    *    HEbattle
+    *    NoScope
+    *    DuckHunt
+    *    Drunken
+    *    Zeus
+    *    Knifefight
+    *    TorchRelay
+    *    Cowboy
+    *    Freeday
 * Drawer Menu
-    * Enable Drawer for terrors
-    * Disable Drawer
-    * Rainbow
-    * White
-    * Red
-    * Green
-    * Blue
-    * Yellow
-    * Cyan
-    * Magenta
-    * Orange
+    *    Enable Drawer for terrors
+    *    Disable Drawer
+    *    Rainbow
+    *    White
+    *    Red
+    *    Green
+    *    Blue
+    *    Yellow
+    *    Cyan
+    *    Magenta
+    *    Orange
 * Laser Pointer Menu
-    * Disable Laser Pointer
-    * Rainbow
-    * White
-    * Red
-    * Green
-    * Blue
-    * Yellow
-    * Cyan
-    * Magenta
-    * Orange
-+ Mute Menu
-    * Mute a Terrorists
-    * Unute a Terrorists
+    *    Rainbow
+    *    White
+    *    Red
+    *    Green
+    *    Blue
+    *    Yellow
+    *    Cyan
+    *    Magenta
+    *    Orange
+* Mute Menu
+    *    Mute a Terrorists
+    *    Unute a Terrorists
 * Checkplayer
 * Toggle Friendly Fire
 * Toggle No Block
 * Kill a random Player
-    * Are you sure?
-    * Yes
-    * No
+    *    Are you sure?
+        *    Yes
+        *    No
 * Leave warden
 * Rules
 
-***Counter-Terrorists M
+
+***Counter-Terrorists Menu***
+
+* Weapon Menu
+* Become warden
+* Vote for Event Days
+    *    War
+    *    FFA
+    *    Zombie
+    *    Hide
+    *    Catch & Freeze
+    *    Suicide Bomber
+    *    HEbattle
+    *    NoScope
+    *    DuckHunt
+    *    Drunken
+    *    Zeus
+    *    Knifefight
+    *    TorchRelay
+    *    Cowboy
+    *    Freeday
+* Checkplayer
+* Join Terrorists
+    *    Are you sure?
+        *    Yes
+        *    No
+* Rules
+
+
+***Terrorists Menu***
+
+* Weapon Menu
+* Request Menu
+    *    Report Freekill
+    *    Repeat announcement
+    *    Refuse a game
+    *    Request Healing
+    *    Capitulation
+* Vote against warden
+* Vote for Event Days
+    *    War
+    *    FFA
+    *    Zombie
+    *    Hide
+    *    Catch & Freeze
+    *    Suicide Bomber
+    *    HEbattle
+    *    NoScope
+    *    DuckHunt
+    *    Drunken
+    *    Zeus
+    *    Knifefight
+    *    TorchRelay
+    *    Cowboy
+    *    Freeday
+* Join CT queue (!guard)
+or
+* Join Counter-Terrorists
+    *    Are you sure?
+        *    Yes
+        *    No
+* Rules
+
+
+***Additionally for Admins***
+
+* Set a Event Days
+    *    War
+    *    FFA
+    *    Zombie
+    *    Hide
+    *    Catch & Freeze
+    *    Suicide Bomber
+    *    HEbattle
+    *    NoScope
+    *    DuckHunt
+    *    Drunken
+    *    Zeus
+    *    Knifefight
+    *    TorchRelay
+    *    Cowboy
+    *    Freeday
+* Remove warden
+* Set new warden
+    *    Choose Player
+        *    sure kick old warden?
+        *    Yes
+        *    No
+* Admin menu
+
+
+![](http://shanapu.de/myjb/menu.png)

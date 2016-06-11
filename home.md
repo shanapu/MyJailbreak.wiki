@@ -14,4 +14,46 @@
     *    [**Hide in the Dark**](https://github.com/shanapu/MyJailbreak/wiki/Hideinthedark) - CT(Seeker) vs T(Hider) kind of HideNseek
     *    [**Catch & Freeze**](https://github.com/shanapu/MyJailbreak/wiki/Catchfreeze) - CT must catch all T (freeze tag)
     *    [**DuckHunt**](https://github.com/shanapu/MyJailbreak/wiki/DuckHunt) - CT(hunter) with nova vs T(chicken in 3th person) with 'nades
-    *    [**Suicide Bomber**](https://github.com/shanapu/MyJailbreak/wiki/SuicideBomber) - Ts got
+    *    [**Suicide Bomber**](https://github.com/shanapu/MyJailbreak/wiki/SuicideBomber) - Ts got suicide bombs to kill all CTs
+    *    [**Drunken**](https://github.com/shanapu/MyJailbreak/wiki/Drunken) - Deathmatch under bad condisions
+    *    [**Zeus**](https://github.com/shanapu/MyJailbreak/wiki/Zeus) - Taser Deathmatch and get a new Zeus on Kill
+    *    [**Torch Relay**](https://github.com/shanapu/MyJailbreak/wiki/TorchRelay) - Random player set on fire. He must burn other to extinguish the fire
+    *    [**Cowboy**](https://github.com/shanapu/MyJailbreak/wiki/Cowboy) - Deatmacth with revolver or dual barettas
+    *    [**Knife**](https://github.com/shanapu/MyJailbreak/wiki/Knifefight) - Knife Deathmatch with configurable gravity, iceskate, and thirdperson
+    *    [**Freeday**](https://github.com/shanapu/MyJailbreak/wiki/Freeday) - Auto freeday on first round &/or if there is no CT
+
+***Features:***
+
+* SourcePawn Transitional Syntax 1.7
+* Multilingual support
+* Custom chat commands !mycommand
+* Custom chat tags [MyJB.tag]
+* Colors
+* Sounds & overlays
+* Natives & forwards of the [original warden plugins](http://www.sourcemod.net/plugins.php?cat=0&mod=-1&title=warden&author=&description=&search=1) to keep compatibility
+* [Template](https://github.com/shanapu/MyJailbreak/wiki/Eventdays-template) to make your own Eventday
+* some other fancy stuff
+  
+  
+  
+***Download Latest***  
+https://github.com/shanapu/MyJailbreak/releases
+
+***Wiki:*** need some work  
+https://github.com/shanapu/MyJailbreak/wiki/
+
+***Report Bugs, Ideas & Requests:***  
+https://github.com/shanapu/MyJailbreak/issues
+
+***Code changes:***  
+https://github.com/shanapu/MyJailbreak/commits/master
+  
+  
+  
+coded with ![](http://shanapu.de/githearth-small.png) free software
+
+**I would be happy and very pleased if you want to join this project as equal collaborator. 
+Even if you are a beginner and willing to learn or you just want to help with translations.** 
+If you own a feature or extention for jail or have an idea that would fit in, i would be happy when you *share it with us*.
+
+This is my first public project. please note that the code may is messy, stupid and inconseqent or mix different coding styles.  
