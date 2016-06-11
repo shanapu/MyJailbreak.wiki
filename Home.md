@@ -39,11 +39,9 @@
 ***Download Latest***  
 https://github.com/shanapu/MyJailbreak/releases
 
-***Wiki:*** need some work  
-https://github.com/shanapu/MyJailbreak/wiki/
-
 ***Report Bugs, Ideas & Requests:***  
 https://github.com/shanapu/MyJailbreak/issues
+https://forums.alliedmods.net/showthread.php?t=283212
 
 ***Code changes:***  
 https://github.com/shanapu/MyJailbreak/commits/master
