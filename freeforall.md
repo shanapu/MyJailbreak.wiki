@@ -1,4 +1,3 @@
-***FreeForAll***   
 This plugin allows to vote or set a FFA war for next rounds.  
 On Round start Ts spawn next to CT. CTs & Ts can get Weapon an Move. MapFog is on for better hiding. After nodamage time (def. 30sec) the war CT vs T starts and MapFog disabled.  
 Or on Round start Ts spawn in open cells with weapons & weaponmenu. (Default)  

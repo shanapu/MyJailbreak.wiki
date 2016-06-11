@@ -1,4 +1,4 @@
-***Noscope***   
+
 This plugin allows players to vote and warden to set next rounds to noscope  
 On Round start cells open everybody got sniper rifle with noscope and low gravity. Nodamage time (def. 30sec).
 

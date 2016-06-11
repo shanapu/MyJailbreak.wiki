@@ -1,4 +1,3 @@
-***Warden***  
 This plugins allows players to take control over the prison as warden/Headguard/Commander.  
 Chat, hud & sound notifications about warden / no warden. Vote to retire the warden.  
  Colorized warden and define the color. Set warden Model and icon above head.   

@@ -1,4 +1,3 @@
-***Suicide Bomber***   
 This plugin allows players to vote and warden to set next round to Suicide Bomber.  
 On Round start CTs got time to hide before cells open and Ts got Suicide bombs to kill all CT.  
 CT and T can Sprint with USE-Key (default).  

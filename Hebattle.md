@@ -1,4 +1,4 @@
-***HE Battle***   
+
 This plugin allows players to vote and warden to set next round to HEbattle.  
 On Round start cells open everybody got HE grenate with low gravity(Default) and reduced HP.
 

@@ -1,4 +1,3 @@
-***War***  
 This plugin allows to vote or set a war CT vs T for next rounds.  
 On Round start Ts spawn freezed next to CT. CTs must leave the spawn and spread on map. After unfreeze time (def. 30sec) Ts can Move. After nodamage time (def. 30sec) the war CT vs T starts.  
 Or on Round start Ts spawn in open cells with weapons and weaponmenu. No Freeze/-time. (Default)  

@@ -1,4 +1,3 @@
-***Menu***      
 This plugins allows players to open a menu with ","-Key (buyammo) or command.   
 It will show different menus for Terrorists, Counter-Terrorists, admin & warden. The menu shows only features that are enabled (e.g at EventDays no warden menu).
   

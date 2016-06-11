@@ -1,29 +1,25 @@
-***Freeday***
-This plugin allows players to vote and warden to set next round to freeday.  
-Auto Freeday on first round after mapstart (Default).
-On Round start cells open for freeday and enabled damage (Default).
+
+**Last Guard Rule**
+This plugin allow to play the "Last Guard Rule". You can choose between automatic when there is only one CT alive, or T can start a voting on last CT alive or the last CT will set Last Guard Rule. When Last Guard Rule is set the CT get HP in balance of sum of HP of Terrors and all Terrors are rebels.
 
 **Commands**
-
 ```
-sm_freeday - Allows players to vote for a freeday 
-sm_setfreeday - Allows the Admin or warden to set freeday as next round
-  
-set your own custom command. take a look at "sm_freeday_cmd"
+sm_lastguard - Allows terrors to vote and last CT to set Last Guard Rule
+   
+set your own custom command. take a look at "sm_lastguard_cmd"
 ```
-
 **ConVars**
-
 ```
-sm_freeday_version - Shows the version of the SourceMod plugin MyJailbreak - freeday
-sm_freeday_enable: 0 - disabled, 1 - enable the freeday plugin. Default 1
-sm_freeday_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "fd" results in !fd /fd & sm_fd
-sm_freeday_setw: 0 - disabled, 1 - allow warden to set next round freeday. Default 1
-sm_freeday_seta: 0 - disabled, 1 - allow Admin to set next round freeday round. Default 1
-sm_freeday_vote: 0 - disabled, 1 - allow player to vote for freeday. Default 1
-sm_freeday_noct: 0 - disabled, 1 - auto freeday when there is no CT. Default 1
-sm_freeday_roundtime - Roundtime for a single freeday round in minutes (not on sm_freeday_noct). Default 5
-sm_freeday_firstround - auto freeday first round after mapstart. Default 1
-sm_freeday_damage: 0 - disabled, 1 - enable damage on freedays. Default 1
-sm_freeday_cooldown_day - Rounds until event can be started again. Default 0
+sm_lastguard_enable: 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
+sm_lastguard_cmd: Set your custom chat command for Last Guard Rule. no need for sm_ or !. Default "lg" results in !lg /lg & sm_lg
+sm_lastguard_ct: 0 - disabled, 1 - allow last CT to set Last Guard Rule
+sm_lastguard_vote: 0 - disabled, 1 - allow alive player to vote for Last Guard Rule
+sm_lastguard_auto: 0 - disabled, 1 - Last Guard Rule will start automatic if there is only 1 ct. Disables sm_lastguard_vote & sm_lastguard_ct
+sm_lastguard_hp: How many percent of the combined Terror Health the CT get? (3 terror alive with 100HP = 300HP / 50% = CT get 150HP: Default 50
+sm_lastguard_trucetime: Time in seconds players can't deal damage. Half of this time you are freezed. Default 10
+sm_lastguard_sounds_enable: 0 - disabled, 1 - enable sounds 
+sm_lastguard_sounds_start: Path to the soundfile which should be played for LGR beginn. "music/MyJailbreak/start.mp3"
+sm_lastguard_sounds_beginn: Path to the soundfile which should be played for LGR anouncment. "music/MyJailbreak/lastct.mp3"
+sm_lastguard_overlays_enable: 0 - disabled, 1 - enable overlays. Default 1
+sm_lastguard_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 ```

@@ -1,4 +1,3 @@
-***Weapons***  
 This plugins open a Gunmenu to players. Terroists only on EventDays.  
 
 **Commands**

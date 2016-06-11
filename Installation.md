@@ -1,5 +1,3 @@
-**Installation**
-  
 1. Make sure you have the **latest versions** of the [required plugins](#Requires-plugins)
 2. Download the [latest release](https://github.com/shanapu/MyJailbreak/releases)
 3. Copy the folders ```addons/```, ```cfg/```, ```materials/```, ```models/``` & ``` sound/``` to **your** root ```csgo/``` directory  
