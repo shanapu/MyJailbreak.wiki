@@ -2,6 +2,7 @@
 
 *  [**Warden**](https://github.com/shanapu/MyJailbreak/wiki/Warden)
 *  [**Request**](https://github.com/shanapu/MyJailbreak/wiki/Request)
+*  [**Last Guard Rule**](https://github.com/shanapu/MyJailbreak/wiki/LastGuardRule)
 *  [**Menu**](https://github.com/shanapu/MyJailbreak/wiki/Menu)
 *  [**Weapons**](https://github.com/shanapu/MyJailbreak/wiki/Weapons)
 *  [**PlayerTags**](https://github.com/shanapu/MyJailbreak/wiki/Playertags)
@@ -22,8 +23,15 @@
     *    [**Knife**](https://github.com/shanapu/MyJailbreak/wiki/Knifefight)
     *    [**Freeday**](https://github.com/shanapu/MyJailbreak/wiki/Freeday)
 
-
 ***
+
+[**Download**](https://github.com/shanapu/MyJailbreak/releases)
+
+[**Installation**](https://github.com/shanapu/MyJailbreak/wiki/Installation)
+
+[**Changelog**](https://github.com/shanapu/MyJailbreak/blob/master/CHANGELOG.md)
+
++++
 
 
 [**Thread at Alliedmodders**](https://forums.alliedmods.net/showthread.php?t=283212)

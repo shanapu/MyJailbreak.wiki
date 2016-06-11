@@ -20,6 +20,7 @@ sm_uhg / sm_unheadguard - Allows the player to retire from the position
 sm_vw / sm_votewarden / sm_vetowarden - Allows the player to vote to retire warden
 sm_open - Allows the warden to open the cell doors
 sm_close - Allows the warden to close the cell doors
+sm_sparks - Allows Warden to toggle on/off the wardens bullet sparks
 sm_laser - Allows the warden to toggle the wardens Laser pointer
 sm_drawer - Allows the warden to toggle the wardens Drawer
 sm_noblockn - Allows the warden to toggle no block 
@@ -75,6 +76,7 @@ sm_warden_handcuffs_ct: 0 - disabled, 1 - Warden can also handcuff CTs. Default 
 sm_warden_overlays_cuffs: Path to the cuffs Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/cuffs"
 sm_warden_random: 0 - disabled, 1 - enable kill a random t for warden. Default 1
 sm_warden_random_mode: 1 - all random / 2 - Thunder / 3 - Timebomb / 4 - Firebomb / 5 - NoKill (1,3,4 needs funncommands.smx enabled). Default 2
+sm_warden_bulletsparks: 0 - disabled, 1 - enable Warden bulletimpact sparks
 sm_warden_marker: 0 - disabled, 1 - enable warden advanced markers. Default 1
 sm_warden_laser: 0 - disabled, 1 - enable warden Laser Pointer with +E. Default 1
 sm_warden_drawer: 0 - disabled, 1 - enable warden Drawer with +E. Default 1
@@ -107,6 +109,8 @@ sm_warden_open_time_warden: 0 - disabled, 1 - doors open automatic after sm_ward
 
 
 ![](http://shanapu.de/myjb/warden.jpg)  
+  
+![](http://shanapu.de/myjb/sparks.jpg)  
   
 [![marker video](http://shanapu.de/myjb/marker.jpg)](http://www.youtube.com/watch?v=tp6k_Q6K37c)  
   

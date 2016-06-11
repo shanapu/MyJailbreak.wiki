@@ -61,6 +61,7 @@ Set a Event Days
     *    TorchRelay
     *    Cowboy
     *    Freeday
+* Toggle Bullet sparks
 * Drawer Menu
     *    Enable Drawer for terrors
     *    Disable Drawer

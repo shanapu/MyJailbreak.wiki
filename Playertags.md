@@ -1,5 +1,5 @@
 
-This plugins give players tags for team (T,CT) and "rank" (Admin/warden) in stats &/or chat.  
+This plugins give players tags for team (T,CT) and "rank" (VIP/admin/warden) in stats &/or chat.  
 
 **ConVars**
 
