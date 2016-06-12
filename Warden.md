@@ -20,6 +20,7 @@ sm_uhg / sm_unheadguard - Allows the player to retire from the position
 sm_vw / sm_votewarden / sm_vetowarden - Allows the player to vote to retire warden
 sm_open - Allows the warden to open the cell doors
 sm_close - Allows the warden to close the cell doors
+sm_extend - Allows the warden to extend the roundtime
 sm_sparks - Allows Warden to toggle on/off the wardens bullet sparks
 sm_laser - Allows the warden to toggle the wardens Laser pointer
 sm_drawer - Allows the warden to toggle the wardens Drawer
@@ -61,6 +62,7 @@ sm_warden_icon: Path to the floating warden icon DONT TYPE .vmt or .vft. Default
 sm_warden_noblock: 0 - disabled, 1 - enable setable noblock for warden. Default 1
 sm_warden_noblock_mode: 0 - collision only between CT & T , 1 - collision within a team. Default 1
 sm_warden_ff: 0 - disabled, 1 - enable warden switch friendly fire. Default 1
+sm_warden_extend: 0- disabled, 1- Allows the warden to extend the roundtime. Default 1
 sm_warden_mute: 0 - disabled, 1 - Allow the warden to mute T-side player. Default 1
 sm_warden_mute_round: 0 - disabled, 1 - Allow the warden to mute a player until roundend. Default 1
 sm_warden_gunplant: 0 - disabled, 1 - enable Gun plant prevention. Default 1
@@ -93,6 +95,7 @@ sm_warden_overlays_stop: Path to the stop Overlay DONT TYPE .vmt or .vft. Defaul
 sm_warden_model: 0 - disabled, 1 - enable warden model. Default 1
 sm_warden_model_path:Path to the model for zombies. Default "models/player/custom_player/legacy/security/security.mdl"
 sm_warden_color_enable: 0 - disabled, 1 - enable colored warden. Default 1
+sm_warden_color_random: 0 - disabled, 1 - enable warden rainbow colored. Default 1
 sm_warden_color_red - What color to turn the warden into (set R, G and B values to 0 to disable). Default 0
 sm_warden_color_green - What color to turn the warden into (rGb): x - green value. Default 0
 sm_warden_color_blue - What color to turn the warden into (rgB): x - blue value. Default 255
