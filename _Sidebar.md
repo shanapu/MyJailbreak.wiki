@@ -25,9 +25,9 @@
 
 ***
 
-[**Download**](https://github.com/shanapu/MyJailbreak/releases)
-[**Installation**](https://github.com/shanapu/MyJailbreak/wiki/Installation)
-[**Changelog**](https://github.com/shanapu/MyJailbreak/blob/master/CHANGELOG.md)
+*  [**Download**](https://github.com/shanapu/MyJailbreak/releases)
+*  [**Installation**](https://github.com/shanapu/MyJailbreak/wiki/Installation)
+*  [**Changelog**](https://github.com/shanapu/MyJailbreak/blob/master/CHANGELOG.md)
 
 ***
 
