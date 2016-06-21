@@ -12,7 +12,7 @@
 ***Requires plugins***  
   
 * Sourcemod 1.7.0+
-* SM hosties 2 https://github.com/dataviruset/sm-hosties/
+* SM hosties 2 https://github.com/dataviruset/sm-hosties/ use the Beta branch (version 2.2.3)
 * Smart Jail Doors https://github.com/Kailo97/smartjaildoors
 * SM File/Folder Downloader and Precacher https://forums.alliedmods.net/showthread.php?p=602270 for zombie/warden model download
 * Simple Chat Prozessor https://bitbucket.org/minimoney1/simple-chat-processor

@@ -22,7 +22,8 @@ sm_request_sounds_enable: 0 - disabled, 1 -  enable sounds. Default 1
 sm_refuse_enable: 0 - disabled, 1 - Enable Refuse. Default 1
 sm_capitulation_cmd: Set your custom chat command for Refuse. no need for sm_ or ! . Default "ref" results in !ref /ref & sm_ref
 sm_refuse_limit: count how many times you can use the command
-sm_refuse_time": Time after the player gets his normal colors back
+sm_refuse_time" Time after the player gets his normal colors back
+sm_refuse_flag: Set flag for VIP to get one more refuse. No flag = feature is available for all players! Default a
 sm_refuse_color_red: What color to turn the refusing Terror into (set R, G and B values to 255 to disable) (Rgb): x - red value
 sm_refuse_color_green: What color to turn the refusing Terror into (rGb): x - green value
 sm_refuse_color_blue: What color to turn the refusing Terror into (rgB): x - blue value
@@ -38,6 +39,7 @@ sm_capitulation_sound: Path to the soundfile which should be played for a capitu
 sm_heal_enable: 0 - disabled, 1 - Enable heal. Default 1
 sm_heal_cmd: Set your custom chat command for heal. no need for sm_ or ! . Default "cure" results in !cure /cure & sm_cure
 sm_heal_limit: count how many times you can use the command
+sm_heal_flag: Set flag for VIP to get one more heal. No flag = feature is available for all players! Default a
 sm_heal_check: 0 - disabled, 1 - enable check if player is already full health
 sm_heal_time: Time after the player gets his normal colors back
 sm_heal_color_red: What color to turn the heal Terror into (set R, G and B values to 255 to disable) (Rgb): x - red value
@@ -46,13 +48,16 @@ sm_heal_color_blue: What color to turn the heal Terror into (rgB): x - blue valu
 sm_repeat_enable: 0 - disabled, 1 -  enable repeat
 sm_repeat_cmd: Set your custom chat command for Repeat. no need for sm_ or !. Default "rep" results in !rep /rep & sm_rep
 sm_repeat_limit: count how many times you can use the command. Default 2
+sm_repeat_flag: Set flag for VIP to get one more repeat. No flag = feature is available for all players! Default a
 sm_repeat_sound: Path to the soundfile which should be played for a repeat. Default "music/MyJailbreak/repeat.mp3"
 sm_freekill_enable: 0 - disabled, 1 - Enable freekill report. Default 1
 sm_freekill_cmd: Set your custom chat command for freekill. no need for sm_ or !. Default "fk" results in !fk /fk & sm_fk
 sm_freekill_respawn: 0 - disabled, 1 - Allow the warden to respawn a Freekill victim. Default 1
+sm_freekill_respawn_cell: 0 - cells are still open on respawn, 1 - cells will close on respawn in cell. Default 1
 sm_freekill_kill: 0 - disabled, 1 - Allow the warden to Kill a Freekiller. Default 1
 sm_freekill_freeday: 0 - disabled, 1 - Allow the admin/warden to set a freeday next round as pardon. Default 1
 sm_freekill_swap: 0 - disabled, 1 - Allow the admin/warden to swap a freekiller to terrorist. Default 1
 sm_freekill_admin: 0 - disabled, 1 - Report will be send to admins - if there is no admin its send to warden. Default 1
+sm_freekill_flag: Set flag for admin/vip get reported freekills to decide. Default g
 sm_freekill_warden: 0 - disabled, 1 - Report will be send to Warden if there is no admin. Default 1
 ```

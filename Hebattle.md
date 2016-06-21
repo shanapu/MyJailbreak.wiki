@@ -19,6 +19,7 @@ sm_hebattle_enable: 0 - disabled, 1 - enable the hebattle plugin. Default 1
 sm_hebattle_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "he" results in !he /he & sm_he
 sm_hebattle_setw: 0 - disabled, 1 - allow warden to set next round HEbattle. Default 1
 sm_hebattle_seta: 0 - disabled, 1 - allow Admin to set next round HEbattle round. Default 1
+sm_hebattle_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_hebattle_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
 sm_hebattle_vote: 0 - disabled, 1 - allow player to vote for HEbattle. Default 1
 sm_hebattle_hp: HP a Player get on Spawn. Default 85

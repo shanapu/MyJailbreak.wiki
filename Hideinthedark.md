@@ -18,6 +18,7 @@ sm_hide_version - Shows the version of the SourceMod plugin MyJailbreak - hide
 sm_hide_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "seek" results in !seek /seek & sm_seek
 sm_hide_setw: 0 - disabled, 1 - allow warden to set next round ffa. Default 1
 sm_hide_seta: 0 - disabled, 1 - allow Admin to set next round ffa round. Default 1
+sm_hide_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_hide_vote: 0 - disabled, 1 - allow player to vote for ffa. Default 1
 sm_hide_enable: 0 - disabled, 1 - enable the hide plugin. Default 1
 sm_hide_rounds: Rounds to play in a row

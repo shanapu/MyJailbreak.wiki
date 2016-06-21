@@ -21,6 +21,7 @@ sm_suicidebomber_enable: 0 - disabled, 1 - enable the plugin. Default 1
 sm_suicidebomber_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "suicide" results in !suicide /suicide & sm_suicide
 sm_suicidebomber_setw: 0 - disabled, 1 - allow warden to set next round ffa. Default 1
 sm_suicidebomber_seta: 0 - disabled, 1 - allow Admin to set next round ffa round. Default 1
+sm_suicidebomber_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_suicidebomber_vote: 0 - disabled, 1 - allow player to vote for ffa. Default 1
 sm_suicidebomber_rounds: Rounds to play in a row
 sm_suicidebomber_key: 1 - Inspect(look) weapon / 2 - walk / 3 - Secondary Attack. Default 1

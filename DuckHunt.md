@@ -17,6 +17,7 @@ sm_duckhunt_version - Shows the version of the SourceMod plugin MyJailbreak - du
 sm_duckhunt_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "duck" results in !duck /duck & sm_duck
 sm_duckhunt_setw: 0 - disabled, 1 - allow warden to set next round ffa. Default 1
 sm_duckhunt_seta: 0 - disabled, 1 - allow Admin to set next round ffa round. Default 1
+sm_duckhunt_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_duckhunt_vote: 0 - disabled, 1 - allow player to vote for ffa. Default 1
 sm_duckhunt_enable: 0 - disabled, 1 - enable the duckhunt plugin. Default 1
 sm_duckhunt_rounds: Rounds to play in a row

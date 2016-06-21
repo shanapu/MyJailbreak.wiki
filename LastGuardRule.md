@@ -15,6 +15,7 @@ sm_lastguard_cmd: Set your custom chat command for Last Guard Rule. no need for 
 sm_lastguard_ct: 0 - disabled, 1 - allow last CT to set Last Guard Rule
 sm_lastguard_vote: 0 - disabled, 1 - allow alive player to vote for Last Guard Rule
 sm_lastguard_auto: 0 - disabled, 1 - Last Guard Rule will start automatic if there is only 1 ct. Disables sm_lastguard_vote & sm_lastguard_ct
+sm_lastguard_freeze: Freeze all players the half of trucetime. Default 0
 sm_lastguard_hp: How many percent of the combined Terror Health the CT get? (3 terror alive with 100HP = 300HP / 50% = CT get 150HP: Default 50
 sm_lastguard_trucetime: Time in seconds players can't deal damage. Half of this time you are freezed. Default 10
 sm_lastguard_sounds_enable: 0 - disabled, 1 - enable sounds 

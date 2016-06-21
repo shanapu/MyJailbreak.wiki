@@ -16,6 +16,7 @@ sm_torch_enable: 0 - disabled, 1 - enable the torch plugin. Default 1
 sm_torch_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "knife" results in !knife /knife & sm_knife
 sm_torch_setw: 0 - disabled, 1 - allow warden to set next round torch. Default 1
 sm_torch_seta: 0 - disabled, 1 - allow Admin to set next round torch round. Default 1
+sm_torch_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_torch_vote: 0 - disabled, 1 - allow player to vote for torch. Default 1
 sm_torch_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
 sm_torch_rounds: Rounds to play in a row

@@ -1,4 +1,3 @@
-
 This plugin allows players to vote and warden to set next round to knifefight.  
 On Round start cells open everybody KnifeOnly with thirdperson, low gravity(Default), Iceskates and reduced HP(Default).
 
@@ -19,6 +18,7 @@ sm_knifefight_enable: 0 - disabled, 1 - enable the knifefight plugin. Default 1
 sm_knifefight_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "knife" results in !knife /knife & sm_knife
 sm_knifefight_setw: 0 - disabled, 1 - allow warden to set next round knifefight. Default 1
 sm_knifefight_seta: 0 - disabled, 1 - allow Admin to set next round knifefight round. Default 1
+sm_knifefight_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_knifefight_vote: 0 - disabled, 1 - allow player to vote for knifefight. Default 1
 sm_knifefight_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
 sm_knifefight_thirdperson: 0 - disabled, 1 - enable thirdperson for knifefight. Default 1

@@ -1,6 +1,8 @@
 ***Add a Command to Menu***  
 In this little Tutorial I try to explain noobielike how to add a new command like ```!shop``` in the Jailbreak Menu.
 
+***i broke this tut... rewirte coming soon***
+
  [**1**] At first you should download the [newest sourcemod](http://www.sourcemod.net/downloads.php?branch=stable) and unzip it to a place where you want.  
 [**2**] Download MyJailbreak and copy all files and folders from the ```/addons/sourcemod/scripting/``` directory to **your** ```*.*/addons/sourcemod/scripting/``` directory.  
 [**3**] Open the sourcefile ```/addons/sourcemod/scripting/MyJailbreak/menu.sp``` with a good editor like [notepad++](https://notepad-plus-plus.org/), [sublime](https://www.sublimetext.com/3) or [SPedit](https://forums.alliedmods.net/showthread.php?t=259917)  

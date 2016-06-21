@@ -18,6 +18,7 @@ sm_zombie_version - Shows the version of the SourceMod plugin MyJailbreak - Zomb
 sm_zombie_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "zd" results in !zd /zd & sm_zd
 sm_zombie_setw: 0 - disabled, 1 - allow warden to set next round zombie. Default 1
 sm_zombie_seta: 0 - disabled, 1 - allow Admin to set next round zombie round. Default 1
+sm_zombie_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_zombie_vote: 0 - disabled, 1 - allow player to vote for zombie. Default 1
 sm_zombie_enable: 0 - disabled, 1 - enable the zombie plugin. Default 1
 sm_zombie_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0

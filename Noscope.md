@@ -19,6 +19,7 @@ sm_noscope_cmd: Set your custom chat command for Event voting. no need for sm_ o
 sm_noscope_enable: 0 - disabled, 1 - enable the noscope plugin. Default 1
 sm_noscope_setw: 0 - disabled, 1 - allow warden to set next round noscope. Default 1
 sm_noscope_seta: 0 - disabled, 1 - allow Admin to set next round noscope round. Default 1
+sm_noscope_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_noscope_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
 sm_noscope_vote: 0 - disabled, 1 - allow player to vote for noscope. Default 1
 sm_noscope_rounds: Rounds to play in a row. Default 1

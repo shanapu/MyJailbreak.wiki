@@ -19,6 +19,7 @@ sm_freeday_enable: 0 - disabled, 1 - enable the freeday plugin. Default 1
 sm_freeday_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "fd" results in !fd /fd & sm_fd
 sm_freeday_setw: 0 - disabled, 1 - allow warden to set next round freeday. Default 1
 sm_freeday_seta: 0 - disabled, 1 - allow Admin to set next round freeday round. Default 1
+sm_freeday_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_freeday_vote: 0 - disabled, 1 - allow player to vote for freeday. Default 1
 sm_freeday_noct: 0 - disabled, 1 - auto freeday when there is no CT. Default 1
 sm_freeday_roundtime - Roundtime for a single freeday round in minutes (not on sm_freeday_noct). Default 5
