@@ -15,6 +15,7 @@
     *    [**Hide in the Dark**](https://github.com/shanapu/MyJailbreak/wiki/Hideinthedark) - CT(Seeker) vs T(Hider) kind of HideNseek
     *    [**Catch & Freeze**](https://github.com/shanapu/MyJailbreak/wiki/Catchfreeze) - CT must catch all T (freeze tag)
     *    [**DuckHunt**](https://github.com/shanapu/MyJailbreak/wiki/DuckHunt) - CT(hunter) with nova vs T(chicken in 3th person) with 'nades
+    *    [**Deal Damage**](https://github.com/shanapu/MyJailbreak/wiki/DealDamage) - Deal so much damage as you can to enemy team. Team with most damage dealed wins
     *    [**Suicide Bomber**](https://github.com/shanapu/MyJailbreak/wiki/SuicideBomber) - Ts got suicide bombs to kill all CTs
     *    [**Drunken**](https://github.com/shanapu/MyJailbreak/wiki/Drunken) - Deathmatch under bad condisions
     *    [**Zeus**](https://github.com/shanapu/MyJailbreak/wiki/Zeus) - Taser Deathmatch and get a new Zeus on Kill
