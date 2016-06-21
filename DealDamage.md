@@ -37,4 +37,4 @@ sm_dealdamage_overlays_enable: 0 - disabled, 1 - enable overlays. Default 1
 sm_dealdamage_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 ```
 
-![](http://shanapu.de/myjb/deal.jpg)
+![](http://shanapu.de/myjb/deal.j pg)
