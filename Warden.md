@@ -3,7 +3,9 @@ Chat, hud & sound notifications about warden / no warden. Vote to retire the war
  Colorized warden and define the color. Set warden Model and icon above head.   
 Open & close cell doors & automatic open. Mute terroist for a amoung of time or round end.   
 Gun plant prevention - CT can drop weapons only on round beginn without punishment & report to warden.   
-Use Zeus as Handcuffs and move the cuffed T around. Give warden laser pointer & drawer(LaZzZers) with menu to choose color. Warden can toggle drawer for terrorists. 
+Use Zeus as Handcuffs and move the cuffed T around. 
+When a terror get cuffed, there is a chance of 1:5(default) the terror gets a paperclip. If he got one, terror will get a message and hear a sound(unlocking) after a random time between 15-35 seconds he gets a message whether he unlocked the cuffs, there is a change of 1(default), or broke the paperclip. On unlock a sound will played for all player.
+Give warden laser pointer & drawer(LaZzZers) with menu to choose color. Warden can toggle drawer for terrorists. 
 Set different countdowns (start/stop) with overlays, sound & chat notifications.  
 Start a MathQuiz with endtimer & show the player with the first right answer.   
 Toggle Friendly Fire & No Block. Kill/pick a random T (excluding rebels & last T) with different kill effects(Lighting,Timebomb,Firebomb).
