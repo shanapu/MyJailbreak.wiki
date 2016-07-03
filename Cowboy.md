@@ -1,4 +1,3 @@
-***Cowboy***
 This plugin allows players to vote and warden to set next rounds to cowboy  
 On Round start cells open everybody got revolver or dual barettas. Nodamage time (def. 30sec).
 
