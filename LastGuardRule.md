@@ -1,6 +1,5 @@
-
-**Last Guard Rule**
-This plugin allow to play the "Last Guard Rule". You can choose between automatic when there is only one CT alive, or T can start a voting on last CT alive or the last CT will set Last Guard Rule. When Last Guard Rule is set the CT get HP in balance of sum of HP of Terrors and all terrors become rebels.
+This plugin allow to play the "Last Guard Rule".   
+You can choose between automatic when there is only one CT alive, or T can start a voting on last CT alive or the last CT will set Last Guard Rule. When Last Guard Rule is set the CT get HP in balance of sum of HP of Terrors and all terrors become rebels.
 
 **Commands**
 ```
