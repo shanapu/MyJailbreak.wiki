@@ -1,4 +1,3 @@
-***Torch Relay***    
 This plugin allows players to vote and warden to set next round to torch relay.  
 On Round start after 10 sec (default) one random player gets burned. he got more speed but lose hp. The torch must knife an other player to burn him & extinguish himself. The old torch is immune to be torch against until an other player war the torch. Round end when a player dies as torch.
 
