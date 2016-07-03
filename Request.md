@@ -1,4 +1,17 @@
-Allow terrorists to start a request. Refuse a Game - Warden can "open the refusing" and T can refuse a game and get colored & the warden get a listing of all refuser. Request Capitulation/Pardon - T get strip weapons and the warden got Menu to accept this request. Request healing - T get colored and warden gets Menu to accept this request (give Healthshot). Repeat - T can request a repeat of last call & the warden get a listing of all requester. Freekill - a dead terror can report a Freekill. A random admins get the choice of respawn the victim, kill the freekiller, Set freeday next round or swap the freekiller to terrorist. If there is no admin the warden get the report.
+Allow terrorists to start a request.
+* Refuse a Game - Warden can "open the refusing" and T can refuse a game and get colored & the warden get a listing of all refuser. 
+* Request Capitulation/Pardon - T get strip weapons and the warden got Menu to accept this request.   
+* Request healing - T get colored and warden gets Menu to accept this request (give Healthshot).  
+* Repeat - T can request a repeat of last call & the warden get a listing of all requester.  
+* Freekill - a dead terror can report a Freekill. A random admins get the choice of 
+     * Respawn the victim
+         * Respawn on Death Place
+         * Respawn in a Cell
+         * Respawn in Front of the Warden
+     * Kill the freekiller
+     * Set freeday next round
+     * Swap the freekiller to terrorist. 
+If there is no admin the warden get the report.   
 
 **Commands**
 
