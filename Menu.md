@@ -7,6 +7,9 @@ It will show different menus for Terrorists, Counter-Terrorists, admin & warden.
 sm_menu / sm_menus - opens the menu depends on players team/rank
 sm_days / sm_eventdays - open a vote EventDays menu for player
 sm_setdays / sm_seteventdays - open a set EventDays menu for warden or admins
+sm_voteday / sm_votedays / sm_voteeventdays - opens/start the vote a eventday menu for all player
+ 
+set your own custom command. take a look at "sm_menu_cmd"
 ```
 
 **ConVars**
@@ -14,6 +17,7 @@ sm_setdays / sm_seteventdays - open a set EventDays menu for warden or admins
 ```
 sm_menu_version - Shows the version of the SourceMod plugin MyJailbreak - Menu
 sm_menu_enable: 0 - disabled, 1 - enable Jailbreak menu
+sm_menu_cmd: Set your custom chat command for Last Guard Rule. no need for sm_ or !. Default "panel" results in !panel /panel & sm_panel
 sm_menu_ct: 0 - disabled, 1 - enable Jailbreak menu for CT
 sm_menu_t: 0 - disabled, 1 - enable Jailbreak menu for Terrorists
 sm_menu_warden: disabled, 1 - enable Jailbreak menu for warden
@@ -21,6 +25,11 @@ sm_menu_days: 0 - disabled, 1 - enable vote/set EventDays menu
 sm_menu_close: 0 - disabled, 1 - close menu after action
 sm_menu_start: 0 - disabled, 1 - open menu on every roundstart
 sm_menu_team: 0 - disabled, 1 - enable join team on menu
+sm_menu_flag - Set flag for admin/vip to start a voting & see admin menus. Default "g"
+sm_menu_voteday_warden - 0 - disabled, 1 - allow warden to start a voting
+sm_menu_voteday_admin - 0 - disabled, 1 - allow admin/vip  to start a voting
+sm_menu_voteday_cooldown_day" - Rounds cooldown after a voting until voting can be start again
+sm_menu_voteday_cooldown_start - Rounds until voting can be start after mapchange.
 ```
 
 **Menu Structure**
@@ -32,6 +41,7 @@ Warden Menu (Mute Menu missing on picture)
 
 * Weapon Menu
 * Open Cells
+* Close Cells
 * Countdown
     *    Beginn a Start Countdown
     *    Beginn a Stop Countdown
@@ -45,7 +55,8 @@ Warden Menu (Mute Menu missing on picture)
         *    3 Minutes
         *    5 Minutes
  Math Quiz
-Set a Event Days
+* Start Event Day Voting
+* Set a Event Days
     *    War
     *    FFA
     *    Zombie
@@ -163,6 +174,7 @@ or
 
 ***Additionally for Admins***
 
+* Start Event Day Voting
 * Set a Event Days
     *    War
     *    FFA
