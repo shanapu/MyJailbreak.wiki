@@ -23,6 +23,7 @@ sm_zeus_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_zeus_vote: 0 - disabled, 1 - allow player to vote for zeus. Default 1
 sm_zeus_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
 sm_zeus_rounds: Rounds to play in a row
+sm_zeus_allow_lr - enable, Last Request on last round
 sm_zeus_roundtime - Roundtime for a single zeus round in minutes. Default 5
 sm_zeus_trucetime - Time in seconds damage is disbaled. Default 15
 sm_zeus_cooldown_start - Rounds until event can be start after mapchange. Default 3
