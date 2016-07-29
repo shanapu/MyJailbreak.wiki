@@ -24,6 +24,7 @@ sm_hebattle_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get 
 sm_hebattle_vote: 0 - disabled, 1 - allow player to vote for HEbattle. Default 1
 sm_hebattle_hp: HP a Player get on Spawn. Default 85
 sm_hebattle_rounds: Rounds to play in a row
+sm_hebattle_allow_lr - enable, Last Request on last round
 sm_hebattle_gravity: 0 - disabled, 1 - enable low Gravity for hebattle. Default 1
 sm_hebattle_gravity_value - Ratio for Gravity 1.0 earth 0.5 moon. Default 0.3
 sm_hebattle_roundtime - Roundtime for a single hebattle round in minutes
