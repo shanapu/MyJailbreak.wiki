@@ -21,6 +21,7 @@ sm_ffa_setw: 0 - disabled, 1 - allow warden to set next round ffa. Default 1
 sm_ffa_seta: 0 - disabled, 1 - allow Admin to set next round ffa round. Default 1
 sm_ffa_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_ffa_rounds: Rounds to play in a row
+sm_ffa_allow_lr - enable, Last Request on last round
 sm_ffa_vote: 0 - disabled, 1 - allow player to vote for ffa. Default 1
 sm_ffa_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons (need smartjaildoors). Default 0
 sm_ffa_roundtime - Roundtime for a single ffa round in minutes. Default 5
