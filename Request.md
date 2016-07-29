@@ -12,6 +12,7 @@ Allow terrorists to start a request.
      * Set freeday next round
      * Swap the freekiller to terrorist. 
 If there is no admin the warden get the report.   
+* Warden can give a personal Freeday a single player for next nonevent round. 
 
 **Commands**
 
@@ -23,7 +24,8 @@ sm_pardon - Allows a rebeling terrorist to request a capitulate
 sm_heal - Allows a Terrorist request healing
 sm_repeat - Allows a Terrorist request repeating last call
 sm_freekill - Allows a Terrorist report a freekill
-  
+sm_givefreeday - Allows the Warden to give a freeday to a player
+ 
 set your own custom command. take a look at "sm_refuse_cmd" "sm_repeat_cmd" "sm_heal_cmd" "sm_capitulation_cmd"
 ```
 
@@ -73,4 +75,11 @@ sm_freekill_swap: 0 - disabled, 1 - Allow the admin/warden to swap a freekiller 
 sm_freekill_admin: 0 - disabled, 1 - Report will be send to admins - if there is no admin its send to warden. Default 1
 sm_freekill_flag: Set flag for admin/vip get reported freekills to decide. Default g
 sm_freekill_warden: 0 - disabled, 1 - Report will be send to Warden if there is no admin. Default 1
+sm_freekill_freeday_victim - Allow the warden to set a personal freeday next round as pardon for the victim
+sm_freekill_freeday_cmd - Set your custom chat command for give a freeday. no need for sm_ or !
+sm_freekill_freeday_color_red - What color to turn the warden into (set R, G and B values to 255 to disable) (Rgb): x - red value
+sm_freekill_freeday_color_green - What color to turn the warden into (rGb): x - green value
+sm_freekill_freeday_color_blue - What color to turn the warden into (rgB): x - blue value
+sm_killreason_enable - CT can answer with a menu the kill reason
+
 ```
