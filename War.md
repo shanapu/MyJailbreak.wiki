@@ -21,6 +21,7 @@ sm_war_setw: 0 - disabled, 1 - allow warden to set next round war. Default 1
 sm_war_seta: 0 - disabled, 1 - allow Admin to set next round war round. Default 1
 sm_war_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_war_rounds: Rounds to play in a row
+sm_war_allow_lr - enable, Last Request on last round
 sm_war_vote: 0 - disabled, 1 - allow player to vote for war. Default 1
 sm_war_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
 sm_war_roundtime - Roundtime for a single war round in minutes. Default 5
