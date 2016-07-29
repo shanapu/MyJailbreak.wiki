@@ -7,6 +7,7 @@
 *  [**Weapons**](https://github.com/shanapu/MyJailbreak/wiki/Weapons)
 *  [**PlayerTags**](https://github.com/shanapu/MyJailbreak/wiki/Playertags)
 *  [**Ratio**](https://github.com/shanapu/MyJailbreak/wiki/Ratio)
+*  [**HUD**](https://github.com/shanapu/MyJailbreak/wiki/HUD)
 *  [**EventDays**](https://github.com/shanapu/MyJailbreak/wiki/Eventdays-core)
     *    [**War**](https://github.com/shanapu/MyJailbreak/wiki/War)
     *    [**Free For All**](https://github.com/shanapu/MyJailbreak/wiki/Freeforall)
