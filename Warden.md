@@ -94,8 +94,11 @@ sm_warden_math_mode: 0 - only addition & subtraction, 1 - addition, subtraction,
 sm_warden_math_time: Time in seconds to give a answer to a question. Default 20
 sm_warden_countdown: 0 - disabled, 1 - enable countdown for warden. Default 1
 sm_warden_overlays_enable: 0 - disabled, 1 - enable overlay for countdown. Default 1
-sm_warden_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
-sm_warden_overlays_stop: Path to the stop Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/stop"
+sm_warden_countdown_overlays_enable - enable overlays for countdown
+sm_warden_countdown_overlays_start - Path to the start Overlay  DONT TYPE .vmt or .vft
+sm_warden_countdown_overlays_stop - Path to the stop Overlay DONT TYPE .vmt or .vft
+sm_warden_math_overlays_enable - enable overlays for math quiz
+sm_warden_math_overlays_stop - Path to the stop Overlay DONT TYPE .vmt or .vft
 sm_warden_model: 0 - disabled, 1 - enable warden model. Default 1
 sm_warden_model_path:Path to the model for zombies. Default "models/player/custom_player/legacy/security/security.mdl"
 sm_warden_color_enable: 0 - disabled, 1 - enable colored warden. Default 1
@@ -106,8 +109,11 @@ sm_warden_color_blue - What color to turn the warden into (rgB): x - blue value.
 sm_warden_sounds_enable: 0 - disabled, 1 - Play a sound when a player become warden or warden leaves. Default 1
 sm_warden_sounds_warden - Path to the soundfile which should be played for a new warden. Default "music/MyJailbreak/warden.mp3"
 sm_warden_sounds_unwarden - Path to the soundfile which should be played when there is no warden anymore. Default "music/MyJailbreak/unwarden.mp3"
-sm_warden_sounds_start - Path to the soundfile which should be played for a start countdown. Default "music/MyJailbreak/start.mp3"
-sm_warden_sounds_stop - Path to the soundfile which should be played for a stop countdown. Default "music/MyJailbreak/stop.mp3"
+sm_warden_countdown_sounds_enable - enable sounds for countdown
+sm_warden_countdown_sounds_start - Path to the soundfile which should be played for a start countdown.
+sm_warden_countdown_sounds_stop - Path to the soundfile which should be played for stop countdown.
+sm_warden_math_sounds_enable - enable sounds for math quiz
+sm_warden_math_sounds_stop - Path to the soundfile which should be played for stop countdown.
 sm_warden_open_enable: 0 - disabled, 1 - warden can open/close cell doors. Default 1
 sm_warden_open_time_enable: 0 - disabled, 1 - cell doors will open automatic after sm_warden_open_time. Default 1
 sm_warden_open_time - Time in seconds for open doors on round start automaticly. Default 60
