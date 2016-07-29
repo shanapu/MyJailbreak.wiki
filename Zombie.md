@@ -23,6 +23,7 @@ sm_zombie_vote: 0 - disabled, 1 - allow player to vote for zombie. Default 1
 sm_zombie_enable: 0 - disabled, 1 - enable the zombie plugin. Default 1
 sm_zombie_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
 sm_zombie_rounds: Rounds to play in a row. Default 1
+sm_zombie_allow_lr - enable, Last Request on last round
 sm_zombie_roundtime - Roundtime for a single zombie round in minutes. Default 5
 sm_zombie_freezetime - Time in seconds Zombies freezed. Default 35
 sm_zombie_hp: HP the Zombies got on Spawn. Default 8500
