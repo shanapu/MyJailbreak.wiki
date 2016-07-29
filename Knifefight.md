@@ -23,6 +23,7 @@ sm_knifefight_vote: 0 - disabled, 1 - allow player to vote for knifefight. Defau
 sm_knifefight_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
 sm_knifefight_thirdperson: 0 - disabled, 1 - enable thirdperson for knifefight. Default 1
 sm_knifefight_rounds: Rounds to play in a row
+sm_knifefight_allow_lr - enable, Last Request on last round
 sm_knifefight_gravity: 0 - disabled, 1 - enable low Gravity for knifefight. Default 1
 sm_knifefight_gravity_value - Ratio for Gravity 1.0 earth 0.5 moon. Default 0.3
 sm_knifefight_iceskate: 0 - disabled, 1 - enable iceskate for knifefight. Default 1
