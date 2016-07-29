@@ -21,6 +21,7 @@ sm_duckhunt_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_duckhunt_vote: 0 - disabled, 1 - allow player to vote for ffa. Default 1
 sm_duckhunt_enable: 0 - disabled, 1 - enable the duckhunt plugin. Default 1
 sm_duckhunt_rounds: Rounds to play in a row
+sm_duckhunt_allow_lr - enable, Last Request on last round
 sm_duckhunt_roundtime - Roundtime for a single duckhunt round in minutes. Default 5
 sm_duckhunt_trucetime - Time in seconds damage is disbaled. Default 15
 sm_duckhunt_cooldown_start - Rounds until event can be start after mapchange. Default 3
