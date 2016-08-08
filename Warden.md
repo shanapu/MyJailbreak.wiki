@@ -67,33 +67,45 @@ sm_warden_noblock: 0 - disabled, 1 - enable setable noblock for warden. Default 
 sm_warden_noblock_mode: 0 - collision only between CT & T , 1 - collision within a team. Default 1
 sm_warden_ff: 0 - disabled, 1 - enable warden switch friendly fire. Default 1
 sm_warden_extend: 0- disabled, 1- Allows the warden to extend the roundtime. Default 1
+sm_warden_extend_limit: How many time a warden can extend the round?. Default 2
 sm_warden_mute: 0 - disabled, 1 - Allow the warden to mute T-side player. Default 1
 sm_warden_mute_round: 0 - disabled, 1 - Allow the warden to mute a player until roundend. Default 1
+sm_warden_muteimmuntiy: Set flag for admin/vip mute immunity. No flag = immunity for all. so don't leave blank! Default a
 sm_warden_gunplant: 0 - disabled, 1 - enable Gun plant prevention. Default 1
 sm_warden_gunnodrop: 0 - disabled, 1 -  disallow gun dropping for ct. Default 0
 sm_warden_gunremove: 0 - disabled, 1 - remove planted guns. Default 1
 sm_warden_gunremove_time: Time in seconds to pick up gun again before. Default 5
 sm_warden_gunslap: 0 - disabled, 1 - Slap the CT for dropping a gun. Default 1
 sm_warden_gunslap_dmg: Amoung of HP losing on slap for dropping a gun. Default 10
+sm_warden_backstab: 0 - disabled, 1 - enable backstab protection for warden. Default 1
+sm_warden_backstab_number: How many time a warden get protected? 0 - alltime. Default 1
+sm_warden_backstab_flag: Set flag for admin/vip to get warden backstab protection. No flag = feature is available for all players! Default ""
 sm_warden_handcuffs: 0 - disabled, 1 - enable  handcuffs. Default 1
 sm_warden_handcuffs_number: How many handcuffs a warden got? Default 2
 sm_warden_handcuffs_lr: 0 - disabled, 1 - free cuffed terrorists on LR. Default 1
 sm_warden_handcuffs_ct: 0 - disabled, 1 - Warden can also handcuff CTs. Default 1
+sm_warden_handcuffs_distance- How many meters distance from warden to handcuffed T to pick up?
+sm_warden_handcuffs_paperclip_chance: Set the chance (1:x) a cuffed Terroris get a paperclip to free themself. Default 5
+sm_warden_handcuffs_unlock_chance: Set the chance (1:x) a cuffed Terroris who has a paperclip to free themself. Default 3
+sm_warden_handcuffs_unlock_mintime: Min. Time in seconds Ts need free themself with a paperclip. Default 15
+sm_warden_handcuffs_unlock_maxtime: Max. Time in seconds Ts need free themself with a paperclip. Default 35
+sm_warden_handcuffs_flag: Set flag for admin/vip must have to get access to paperclip. No flag = feature is available for all players! Default ""
 sm_warden_overlays_cuffs: Path to the cuffs Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/cuffs"
 sm_warden_random: 0 - disabled, 1 - enable kill a random t for warden. Default 1
-sm_warden_random_mode: 1 - all random / 2 - Thunder / 3 - Timebomb / 4 - Firebomb / 5 - NoKill (1,3,4 needs funncommands.smx enabled). Default 2
+sm_warden_random_mode: 1 - all random / 2 - Thunder / 3 - Timebomb / 4 - Firebomb / 5 - NoKill (1,3,4 needs funcommands.smx enabled). Default 2
 sm_warden_bulletsparks: 0 - disabled, 1 - enable Warden bulletimpact sparks
+sm_warden_bulletsparks_flag: Set flag for admin/vip to get warden bulletimpact sparks. No flag = feature is available for all players! Default ""
 sm_warden_marker: 0 - disabled, 1 - enable warden advanced markers. Default 1
 sm_warden_laser: 0 - disabled, 1 - enable warden Laser Pointer with +E. Default 1
-sm_warden_drawer: 0 - disabled, 1 - enable warden Drawer with +E. Default 1
-sm_warden_drawer_terror: 0 - disabled, 1 - allow warden to toggle Drawer for Terrorist. Default 1
+sm_warden_laser_flag: Set flag for admin/vip to get warden laser pointer. No flag = feature is available for all players! Default ""
+sm_warden_painter: 0 - disabled, 1 - enable warden Painter with +E. Default 1
+sm_warden_painter_terror: 0 - disabled, 1 - allow warden to toggle Painter for Terrorist. Default 1
+sm_warden_painter_flag: Set flag for admin/vip to get warden painter access. No flag = feature is available for all players! Default ""
 sm_warden_math: 0 - disabled, 1 - enable mathquiz for warden. Default 1
 sm_warden_math_min: What should be the minimum number for questions. Default 1
 sm_warden_math_max: What should be the maximum number for questions. Default 100
 sm_warden_math_mode: 0 - only addition & subtraction, 1 - addition, subtraction, multiplication & division. Default 1
-sm_warden_math_time: Time in seconds to give a answer to a question. Default 20
 sm_warden_countdown: 0 - disabled, 1 - enable countdown for warden. Default 1
-sm_warden_overlays_enable: 0 - disabled, 1 - enable overlay for countdown. Default 1
 sm_warden_countdown_overlays_enable - enable overlays for countdown
 sm_warden_countdown_overlays_start - Path to the start Overlay  DONT TYPE .vmt or .vft
 sm_warden_countdown_overlays_stop - Path to the stop Overlay DONT TYPE .vmt or .vft
@@ -118,6 +130,10 @@ sm_warden_open_enable: 0 - disabled, 1 - warden can open/close cell doors. Defau
 sm_warden_open_time_enable: 0 - disabled, 1 - cell doors will open automatic after sm_warden_open_time. Default 1
 sm_warden_open_time - Time in seconds for open doors on round start automaticly. Default 60
 sm_warden_open_time_warden: 0 - disabled, 1 - doors open automatic after sm_warden_open_time although there is a warden. needs sm_warden_open_time_enable 1. Default 1
+sm_warden_disarm - 0 - disabled, 1 - enable disarm weapon on shot the arms/hands
+sm_warden_disarm_mode - 1 - Only warden can disarm, 2 - All CT can disarm, 3 - Everyone can disarm (CT & T)
+sm_warden_disarm_drop - 1 - weapon will drop, 2 - weapon  disappears
+sm_warden_roundtime_reminder - 0 - disabled, 1 - announce remaining round time in chat & hud 3min,2min,1min,30sec before roundend
 ```
 
 
