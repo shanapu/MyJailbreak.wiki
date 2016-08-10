@@ -29,7 +29,7 @@ You need a windows PC & an editor like [SPEdit](https://forums.alliedmods.net/sh
     > 		mainmenu.AddItem("PLACEHOLDER", menuinfo);
     > 		  
 1. Edit `menu_PLACEHOLDER` to your item. In our `!shop`-example we call it `menu_shop`
-1. Edit `PLACEHOLDER` to your item. In our `!shop`-example we call it `shop`
+1. Edit `PLACEHOLDER` to your item. In our `!shop`-example we call it `shop`  
     before:  
 
     > 	  	
@@ -65,7 +65,7 @@ You need a windows PC & an editor like [SPEdit](https://forums.alliedmods.net/sh
     > 		
 	  
 1. Edit `PLACEHOLDER` to your item your choose in step 10. In our `!shop`-example we used `shop`
-1. Edit `sm_YOURCOMMAND` to your command. In our `!shop`-example we call it `sm_shop`
+1. Edit `sm_YOURCOMMAND` to your command. In our `!shop`-example we call it `sm_shop`  
     before:  
 
     > 		  
@@ -108,7 +108,7 @@ You need a windows PC & an editor like [SPEdit](https://forums.alliedmods.net/sh
     >     	
 	        
 1. Edit `menu_PLACEHOLDER` to your item your choose in step 9. In our `!shop`-example we used `menu_shop`
-1. Edit `PLACEHOLDER Item` to your item translation. In our `!shop`-example we call it `Open Shop`
+1. Edit `PLACEHOLDER Item` to your item translation. In our `!shop`-example we call it `Open Shop`  
     before:  
 
     >     	
