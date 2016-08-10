@@ -13,3 +13,9 @@ sm_hud - Allows player to toggle the hud display.
 ```
 sm_hud_enable - 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/hud.smx  
+> /addons/sourcemod/scripting/MyJailbreak/hud.sp  
+> /addons/sourcemod/translation/MyJailbreak.HUD.phrases.txt  
