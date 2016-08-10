@@ -31,7 +31,10 @@
 *  [**Download**](https://github.com/shanapu/MyJailbreak/releases)
 *  [**Installation**](https://github.com/shanapu/MyJailbreak/wiki/Installation)
 *  [**Changelog**](https://github.com/shanapu/MyJailbreak/blob/master/CHANGELOG.md)
-*  [**All Commands/ConVars**](https://github.com/shanapu/MyJailbreak/wiki/Commands-&-ConVars)
+*  [**All Commands/ConVars**](https://github.com/shanapu/MyJailbreak/wiki/ConVars-%26-Commands)
+    *  [**ConVars**](https://github.com/shanapu/MyJailbreak/wiki/ConVars-%26-Commands/_edit#console-variables)
+    *  [**Admin Commands**](https://github.com/shanapu/MyJailbreak/wiki/ConVars-%26-Commands/_edit#admin-commands)
+    *  [**Commands**](https://github.com/shanapu/MyJailbreak/wiki/ConVars-%26-Commands/_edit#commands)
 
 ***
 
