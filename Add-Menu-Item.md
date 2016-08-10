@@ -13,7 +13,7 @@ You need a windows PC & an editor like [SPEdit](https://forums.alliedmods.net/sh
     * To add a terror item: `/* TERROR PLACEHOLDER`
     * To add a admin item: `/* ADMIN PLACEHOLDER`
     * To add an all player item: `/* PLAYER PLACEHOLDER`
-* In this example we add an all player item `!shop`.
+         * In this example we add an all player item `!shop`.
 1. Remove the first line `/* PLAYER PLACEHOLDER` and the last line `*/`  
     before:  
 
