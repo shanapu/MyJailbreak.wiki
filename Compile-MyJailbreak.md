@@ -1,4 +1,4 @@
-In this tutorial, I try so "noob-like" as I can, how to compile MyJailbreak plugins.
+In this tutorial, I try so "noob-like" as I can, to show how to compile MyJailbreak plugins.
 
 You need a windows PC & if you want to edit the plugins an editor like [SPEdit](https://forums.alliedmods.net/showthread.php?t=259917), [Sublime Text](https://www.sublimetext.com/3) or [Notepad++](https://notepad-plus-plus.org/).
 
