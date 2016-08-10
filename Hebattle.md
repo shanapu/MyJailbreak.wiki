@@ -27,5 +27,19 @@ sm_hebattle_rounds: Rounds to play in a row
 sm_hebattle_allow_lr - enable, Last Request on last round
 sm_hebattle_gravity: 0 - disabled, 1 - enable low Gravity for hebattle. Default 1
 sm_hebattle_gravity_value - Ratio for Gravity 1.0 earth 0.5 moon. Default 0.3
-sm_hebattle_roundtime - Roundtime for a single hebattle round in minutes
+sm_hebattle_roundtime - Roundtime for a single hebattle round in minutes. Default 5
+sm_hebattle_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
+sm_hebattle_trucetime - Time in seconds damage is disbaled. Default 15
+sm_hebattle_cooldown_start - Rounds until event can be start after mapchange. Default 3
+sm_hebattle_cooldown_day - Rounds until event can be started again. Default 3
+sm_hebattle_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
+sm_hebattle_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
+sm_hebattle_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
+sm_hebattle_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/hebattle.smx  
+> /addons/sourcemod/scripting/MyJailbreak/hebattle.sp  
+> /addons/sourcemod/translation/MyJailbreak.HEbattle.phrases.txt  
