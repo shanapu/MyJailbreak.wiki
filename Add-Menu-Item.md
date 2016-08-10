@@ -5,7 +5,7 @@ You need a windows PC & an editor like [SPEdit](https://forums.alliedmods.net/sh
 1. Download the [lastest stable sourcemod release for windows](https://www.sourcemod.net/downloads.php?branch=stable) to your PC (even when your server runs Linux. Your PC is windows)
 1. Extract the .zip to a new folder. In this example `C:\myjb-sourcemod`
 1. Download the [lastest stable MyJailbreak release](https://github.com/shanapu/MyJailbreak/releases) to your PC
-1. Open the .zip and copy the `\MyJailbreak-MyJB-b6.1\addons` directory to your folder from step 2
+1. Open the .zip and copy the `\MyJailbreak-MyJB-x.x\addons` directory to your folder from step 2
 1. Go to `C:\myjb-sourcemod\addons\sourcemod\scripting\MyJailbreak` and open `menu.sp` in your editor
 1. Search for the following line (Ctrl + F)
     * To add a warden item: `/* Warden PLACEHOLDER`
