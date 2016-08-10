@@ -11,7 +11,10 @@ This plugins allows players to take control over the prison as warden/Headguard/
 * Set different countdowns (start/stop) with overlays, sound & chat notifications.  
 * Start a MathQuiz with endtimer & show the player with the first right answer.   
 * Toggle Friendly Fire & No Block. Kill/pick a random T (excluding rebels & last T) with different kill effects(Lighting,Timebomb,Firebomb).
-
+* Count Player In Wardens radius. 
+* Mark or UnMark a player as Rebel. 
+* Automute Player when warden Talks.
+  
 **Commands**  
 
 ```
@@ -39,6 +42,8 @@ sm_killrandom - Allows the warden to kill a random T
 sm_math - Allows the warden to start a MathQuiz. Show player with first right Answer
 sm_wmute - Allows the warden to mute a terrorist
 sm_wunmute - Allows the warden to unmute a muted terrorist
+sm_markrebel - Allows Warden to mark/unmark prisoner as rebel
+sm_count - Allows Warden to count the prisoners in his radius
 ```
 set your own custom command. take a look at "sm_warden_cmd"
 
@@ -52,6 +57,7 @@ sm_fw / sm_firewarden - Allows the Admin to remove a player from warden
 **ConVars**  
 
 ```
+
 sm_warden_version - Shows the version of the SourceMod plugin MyJailbreak warden
 sm_warden_enable: 0 - disabled, 1 - enable the warden plugin. Default 1
 sm_warden_cmd: Set your custom chat command for become warden. no need for sm_ or ! . Default "simon" results in !simon /simon & sm_simon
@@ -134,12 +140,24 @@ sm_warden_disarm - 0 - disabled, 1 - enable disarm weapon on shot the arms/hands
 sm_warden_disarm_mode - 1 - Only warden can disarm, 2 - All CT can disarm, 3 - Everyone can disarm (CT & T)
 sm_warden_disarm_drop - 1 - weapon will drop, 2 - weapon  disappears
 sm_warden_roundtime_reminder - 0 - disabled, 1 - announce remaining round time in chat & hud 3min,2min,1min,30sec before roundend
+sm_warden_mark_rebel - 0 - disabled, 1 - enable allow warden to mark/unmark prisoner as rebel (hosties)
+sm_warden_talkover - 0 - disabled, 1 - temporary mutes all client when the warden speaks
+sm_warden_talkover_team - 0 - mute prisoner & guards on talkover, 1 - only mute prisoners on talkover
+sm_warden_counter - 0 - disabled, 1 - Allow the warden count player in radius
+sm_warden_counter_radius - Radius in meter to count prisoners inside
+sm_warden_counter_mode - 1 - Show prisoner count in chat / 2 - Show prisoner count in HUD / 3 - Show prisoner count in chat & HUD / 4 - Show names in Menu / 5 - Show prisoner count in chat & show names in Menu / 6 - Show prisoner count in HUD & show names in Menu / 7 - Show prisoner count in chat & HUD & show names in Menu
+sm_warden_icon_ct_enable - 0 - disabled, 1 - enable the icon above the guards head
+sm_warden_icon_ct - Path to the guard icon DONT TYPE .vmt or .vft
+sm_warden_icon_t_enable - 0 - disabled, 1 - enable the icon above the prisoner head
+sm_warden_icon_t - Path to the prisoner icon DONT TYPE .vmt or .vft
 ```
 
 
 ![](http://shanapu.de/myjb/warden.jpg)  
   
 ![](http://shanapu.de/myjb/sparks.jpg)  
+
+![](http://shanapu.de/myjb/icons.jpg)
   
 [![marker video](http://shanapu.de/myjb/marker.jpg)](http://www.youtube.com/watch?v=tp6k_Q6K37c)  
   
