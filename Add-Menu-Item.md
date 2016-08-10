@@ -1,4 +1,4 @@
-In this tutorial, I try so "noob-like" as I can, how to add a new menu item like `!shop` to the MyJailbreak menu.
+In this tutorial, I try so "noob-like" as I can, to show how to add a new menu item like `!shop` to the MyJailbreak menu.
 
 You need a windows PC & an editor like [SPEdit](https://forums.alliedmods.net/showthread.php?t=259917), [Sublime Text](https://www.sublimetext.com/3) or [Notepad++](https://notepad-plus-plus.org/).
 
