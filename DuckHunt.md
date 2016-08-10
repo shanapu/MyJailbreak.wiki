@@ -23,6 +23,7 @@ sm_duckhunt_enable: 0 - disabled, 1 - enable the duckhunt plugin. Default 1
 sm_duckhunt_rounds: Rounds to play in a row
 sm_duckhunt_allow_lr - enable, Last Request on last round
 sm_duckhunt_roundtime - Roundtime for a single duckhunt round in minutes. Default 5
+sm_duckhunt_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
 sm_duckhunt_trucetime - Time in seconds damage is disbaled. Default 15
 sm_duckhunt_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_duckhunt_cooldown_day - Rounds until event can be started again. Default 3
@@ -31,3 +32,9 @@ sm_duckhunt_sounds_start: Path to the soundfile which should be played on start.
 sm_duckhunt_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_duckhunt_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/duckhunt.smx  
+> /addons/sourcemod/scripting/MyJailbreak/duckhunt.sp  
+> /addons/sourcemod/translation/MyJailbreak.DuckHunt.phrases.txt  
