@@ -37,6 +37,7 @@
 
 *  [**Add Menu Item**](https://github.com/shanapu/MyJailbreak/wiki/AddMenuItem)
 *  [**Compile Plugins**](https://github.com/shanapu/MyJailbreak/wiki/Compile)
+*  [**Make Overlays/Icons**](https://github.com/shanapu/MyJailbreak/wiki/Compile)
 
 ***
 
