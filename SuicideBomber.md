@@ -33,6 +33,7 @@ sm_suicidebomber_sprint_cooldown: Time in seconds the player must wait for the n
 sm_suicidebomber_sprint_speed: Ratio for how fast the player will sprint. Default 1.25
 sm_suicidebomber_sprint_time: Time in seconds the player will sprint. Default 3.5
 sm_suicidebomber_roundtime - Roundtime for a single Suicide Bomber round in minutes. Default 5
+sm_suicidebomber_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
 sm_suicidebomber_hidetime - Time to hide. Default 20
 sm_suicidebomber_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_suicidebomber_cooldown_day - Rounds until event can be started again. Default 3
@@ -43,3 +44,9 @@ sm_suicidebomber_sounds_boom - Path to the soundfile which should be played on d
 sm_suicidebomber_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_suicidebomber_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/suicidebomber.smx  
+> /addons/sourcemod/scripting/MyJailbreak/suicidebomber.sp  
+> /addons/sourcemod/translation/MyJailbreak.SuicideBomber.phrases.txt  
