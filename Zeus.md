@@ -25,6 +25,7 @@ sm_zeus_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weap
 sm_zeus_rounds: Rounds to play in a row
 sm_zeus_allow_lr - enable, Last Request on last round
 sm_zeus_roundtime - Roundtime for a single zeus round in minutes. Default 5
+sm_zeus_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
 sm_zeus_trucetime - Time in seconds damage is disbaled. Default 15
 sm_zeus_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_zeus_cooldown_day - Rounds until event can be started again. Default 3
@@ -33,3 +34,9 @@ sm_zeus_sounds_start: Path to the soundfile which should be played on start. Def
 sm_zeus_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_zeus_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/zeus.smx  
+> /addons/sourcemod/scripting/MyJailbreak/zeus.sp  
+> /addons/sourcemod/translation/MyJailbreak.Zeus.phrases.txt  
