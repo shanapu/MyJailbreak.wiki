@@ -85,6 +85,8 @@ sm_freekill_freeday_color_blue - What color to turn the warden into (rgB): x - b
 sm_killreason_enable - CT can answer with a menu the kill reason
 ```
 
+**Files**
+
 > /addons/sourcemod/plugins/MyJailbreak/request.smx  
 > /addons/sourcemod/scripting/MyJailbreak/request.sp  
 > /addons/sourcemod/scripting/MyJailbreak/Modules/Request/capitulation.sp  
