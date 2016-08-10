@@ -37,3 +37,9 @@ sm_knifefight_sounds_start: Path to the soundfile which should be played on star
 sm_knifefight_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_knifefight_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/knifefight.smx  
+> /addons/sourcemod/scripting/MyJailbreak/knifefight.sp  
+> /addons/sourcemod/translation/MyJailbreak.KnifeFight.phrases.txt  
