@@ -85,13 +85,13 @@ sm_freekill_freeday_color_blue - What color to turn the warden into (rgB): x - b
 sm_killreason_enable - CT can answer with a menu the kill reason
 ```
 
-`/addons/sourcemod/plugins/MyJailbreak/request.smx`
-`/addons/sourcemod/scripting/MyJailbreak/request.sp`
-`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/capitulation.sp`
-`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/freeday.sp`
-`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/freekill.sp`
-`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/heal.sp`
-`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/killreason.sp`
-`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/refuse.sp`
-`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/repeat.sp`
-`/addons/sourcemod/translations/MyJailbreak.Request.phrases.txt`
+> /addons/sourcemod/plugins/MyJailbreak/request.smx  
+> /addons/sourcemod/scripting/MyJailbreak/request.sp  
+> /addons/sourcemod/scripting/MyJailbreak/Modules/Request/capitulation.sp  
+> /addons/sourcemod/scripting/MyJailbreak/Modules/Request/freeday.sp  
+> /addons/sourcemod/scripting/MyJailbreak/Modules/Request/freekill.sp  
+> /addons/sourcemod/scripting/MyJailbreak/Modules/Request/heal.sp  
+> /addons/sourcemod/scripting/MyJailbreak/Modules/Request/killreason.sp  
+> /addons/sourcemod/scripting/MyJailbreak/Modules/Request/refuse.sp  
+> /addons/sourcemod/scripting/MyJailbreak/Modules/Request/repeat.sp  
+> /addons/sourcemod/translations/MyJailbreak.Request.phrases.txt  
