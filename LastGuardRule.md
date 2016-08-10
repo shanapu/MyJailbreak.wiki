@@ -17,11 +17,18 @@ sm_lastguard_auto: 0 - disabled, 1 - Last Guard Rule will start automatic if the
 sm_lastguard_freeze: Freeze all players the half of trucetime. Default 0
 sm_lastguard_hp: How many percent of the combined Terror Health the CT get? (3 terror alive with 100HP = 300HP / 50% = CT get 150HP: Default 50
 sm_lastguard_trucetime: Time in seconds players can't deal damage. Half of this time you are freezed. Default 10
-sm_lastguard_time - Time in minutes to end the last guard rule - 0 = keep original time
-sm_lastguard_time_per_T - Time in seconds to add to sm_lastguard_time per living terror - 0 = no extra time per t
 sm_lastguard_sounds_enable: 0 - disabled, 1 - enable sounds 
 sm_lastguard_sounds_start: Path to the soundfile which should be played for LGR beginn. "music/MyJailbreak/start.mp3"
 sm_lastguard_sounds_beginn: Path to the soundfile which should be played for LGR anouncment. "music/MyJailbreak/lastct.mp3"
 sm_lastguard_overlays_enable: 0 - disabled, 1 - enable overlays. Default 1
 sm_lastguard_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+sm_lastguard_time - Time in minutes to end the last guard rule - 0 = keep original time
+sm_lastguard_time_per_T - Time in seconds to add to sm_lastguard_time per living terror - 0 = no extra time per t
+sm_lastguard_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/lastguard.smx  
+> /addons/sourcemod/scripting/MyJailbreak/lastguard.sp  
+> /addons/sourcemod/translation/MyJailbreak.LastGuard.phrases.txt  
