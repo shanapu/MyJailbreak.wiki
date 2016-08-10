@@ -14,7 +14,7 @@ set your own custom command. take a look at "sm_dealdamage_cmd"
 
 ```
 sm_setdealdamage: Allows the Admin or Warden to set dealdamage as next round
-sm_dealdamage: Allows players to vote for a dealdamage.
+sm_dealdamage: Allows players to vote for a dealdamage
 sm_dealdamage_enable: 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin. Default 1
 sm_dealdamage_cmd: Set your custom chat command for Event voting. no need for sm_ or ! Default "dd" results in !dd /dd sm_dd
 sm_dealdamage_warden: 0 - disabled, 1 - allow warden to set dealdamage round. Default 1
@@ -28,6 +28,7 @@ sm_dealdamage_chat: 0 - disabled, 1 - enable print results in chat. Default 1
 sm_dealdamage_console: 0 - disabled, 1 - enable print results in client console. Default 1
 sm_dealdamage_rounds: Rounds to play in a row. Default 2
 sm_dealdamage_roundtime: Round time in minutes for a single dealdamage round. Default 2
+sm_dealdamage_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
 sm_dealdamage_trucetime: Time in seconds players can't deal damage. Default 15
 sm_dealdamage_cooldown_day", "3", "Rounds cooldown after a event until event can be start again. Default 3
 sm_dealdamage_cooldown_start", "3", "Rounds until event can be start after mapchange. Default 3
@@ -38,3 +39,10 @@ sm_dealdamage_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. 
 ```
 
 ![](http://shanapu.de/myjb/deal.jpg)
+
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/dealdamage.smx  
+> /addons/sourcemod/scripting/MyJailbreak/dealdamage.sp  
+> /addons/sourcemod/translation/MyJailbreak.DealDamage.phrases.txt  
