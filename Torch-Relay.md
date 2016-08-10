@@ -26,6 +26,7 @@ sm_torch_cooldown_day - Rounds until event can be started again. Default 3
 sm_torch_overlays_enable: 0 - disabled, 1 - enable  overlays. Default 1
 sm_torch_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 sm_torch_trucetime: Time in seconds players can't deal damage. Default 10
+sm_torch_wallhack - 0 - disabled, 1 - enable wallhack for the torch to find enemeys
 sm_torch_stayoverlay: 0 - overlays will removed after 3sec. , 1 - overlays will stay until untorch. Default 1
 sm_torch_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
 sm_torch_sounds_start: Path to the soundfile which should be played for a start. Default "music/MyJailbreak/burn.mp3"
@@ -37,3 +38,9 @@ sm_torch_sprint_cooldown: Time in seconds the player must wait for the next spri
 sm_torch_sprint_speed: Ratio for how fast the player will sprint. Default 1.25
 sm_torch_sprint_time: Time in seconds the player will sprint. Default 3.0
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/torch.smx  
+> /addons/sourcemod/scripting/MyJailbreak/torch.sp  
+> /addons/sourcemod/translation/MyJailbreak.Torch.phrases.txt  
