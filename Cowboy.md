@@ -14,7 +14,7 @@ set your own custom command. take a look at "sm_cowboy_cmd"
 
 ```
 sm_cowboy_version - Shows the version of the SourceMod plugin MyJailbreak - cowboy
-sm_cowboy_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "cow" results in !cow /cow & sm_cow
+sm_cowboy_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "scope" results in !scope /scope & sm_scope
 sm_cowboy_enable: 0 - disabled, 1 - enable the cowboy plugin. Default 1
 sm_cowboy_setw: 0 - disabled, 1 - allow warden to set next round cowboy. Default 1
 sm_cowboy_seta: 0 - disabled, 1 - allow Admin to set next round cowboy round. Default 1
@@ -28,6 +28,7 @@ sm_cowboy_random: 0 - disabled, 1 - get a random weapon (revolver, duals) ignore
 sm_cowboy_gravity: 0 - disabled, 1 - enable low Gravity for cowboy. Default 1
 sm_cowboy_gravity_value - Ratio for Gravity 1.0 earth 0.5 moon. Default 0.3
 sm_cowboy_roundtime - Roundtime for a single cowboy round in minutes. Default 5
+sm_cowboy_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
 sm_cowboy_trucetime - Time in seconds damage is disbaled. Default 15
 sm_cowboy_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_cowboy_cooldown_day - Rounds until event can be started again. Default 3
@@ -37,3 +38,9 @@ sm_cowboy_sounds_start: Path to the soundfile which should be played on start. D
 sm_cowboy_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_cowboy_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/cowboy.smx  
+> /addons/sourcemod/scripting/MyJailbreak/cowboy.sp  
+> /addons/sourcemod/translation/MyJailbreak.CowBoy.phrases.txt  
