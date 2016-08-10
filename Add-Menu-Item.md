@@ -144,7 +144,7 @@ You need a windows PC & an editor like [SPEdit](https://forums.alliedmods.net/sh
     > C:\myjb-sourcemod\addons\sourcemod\scripting>pause  
     > . . . 
 
-1. Go to `C:\myjb-sourcemod\addons\sourcemod\plugins\MyJailbreak` and upload the new `menu.smx` to your servers plugins folder `...\csgo\addons\sourcemod\plugins\MyJailbreak`  
+1. Go to `C:\myjb-sourcemod\addons\sourcemod\plugins\MyJailbreak` and upload the new `menu.smx` to your servers MyJailbreak plugins folder `...\csgo\addons\sourcemod\plugins\MyJailbreak`  
 1. Go to `C:\myjb-sourcemod\addons\sourcemod\translations` and upload the edited `MyJailbreak.Menu.phrases.txt` to your servers translations folder `...\csgo\addons\sourcemod\translations`  
 1. Restart your server
   
