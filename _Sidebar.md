@@ -1,4 +1,4 @@
-#### MyJailbreak
+#### MyJailbreak - Plugins
 
 *  [**Warden**](https://github.com/shanapu/MyJailbreak/wiki/Warden)
 *  [**Request**](https://github.com/shanapu/MyJailbreak/wiki/Request)
