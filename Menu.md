@@ -54,7 +54,13 @@ Warden Menu (Mute Menu missing on picture)
         *    2 Minutes
         *    3 Minutes
         *    5 Minutes
- Math Quiz
+
+* Count nearby prisoner
+* Give player freeday
+* Mark/Unmark rebel
+* TeamGames Menu (if installed)
+* TeamGames Games (if installed)
+* Math Quiz
 * Start Event Day Voting
 * Set a Event Days
     *    War
