@@ -25,6 +25,7 @@ sm_war_allow_lr - enable, Last Request on last round
 sm_war_vote: 0 - disabled, 1 - allow player to vote for war. Default 1
 sm_war_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
 sm_war_roundtime - Roundtime for a single war round in minutes. Default 5
+sm_war_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
 sm_war_freezetime- Time in seconds Ts are freezed. time to hide on map for CT (need sm_war_spawn: 0). Default 30
 sm_war_trucetime - Time in seconds after freezetime damage is disbaled. Default 30
 sm_war_cooldown_start - Rounds until event can be start after mapchange. Default 3
@@ -34,3 +35,9 @@ sm_war_sounds_start: Path to the soundfile which should be played on start. Defa
 sm_war_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_war_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/war.smx  
+> /addons/sourcemod/scripting/MyJailbreak/war.sp  
+> /addons/sourcemod/translation/MyJailbreak.War.phrases.txt  
