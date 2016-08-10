@@ -27,3 +27,10 @@ sm_weapons_jbmenu: 0 - disabled, 1 - enable autoopen the MyJailbreak menu after 
 ```
 
 ![](http://shanapu.de/myjb/weapons.jpg)
+
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/weapons.smx  
+> /addons/sourcemod/scripting/MyJailbreak/weapons.sp  
+> /addons/sourcemod/translation/MyJailbreak.Weapons.phrases.txt  
