@@ -18,8 +18,8 @@
 * SM File/Folder Downloader and Precacher https://forums.alliedmods.net/showthread.php?p=602270 for zombie/warden model download
 * Simple Chat Prozessor https://bitbucket.org/minimoney1/simple-chat-processor
 * CustomPlayerSkins https://forums.alliedmods.net/showthread.php?t=240703
-*[ANY] VoiceannounceEX (VoiceHook) https://forums.alliedmods.net/showthread.php?p=2177167
-*DHooks (Dynamic Hooks - Dev Preview) https://forums.alliedmods.net/showthread.php?t=180114
+* [ANY] VoiceannounceEX (VoiceHook) https://forums.alliedmods.net/showthread.php?p=2177167
+* DHooks (Dynamic Hooks - Dev Preview) https://forums.alliedmods.net/showthread.php?t=180114
   
     
 **Recommended plugins**  
