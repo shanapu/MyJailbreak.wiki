@@ -207,3 +207,9 @@ or
 
 
 ![](http://shanapu.de/myjb/menu.png)
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/menu.smx  
+> /addons/sourcemod/scripting/MyJailbreak/menu.sp  
+> /addons/sourcemod/translation/MyJailbreak.Menu.phrases.txt  
