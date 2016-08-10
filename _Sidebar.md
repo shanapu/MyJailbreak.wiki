@@ -31,13 +31,13 @@
 *  [**Download**](https://github.com/shanapu/MyJailbreak/releases)
 *  [**Installation**](https://github.com/shanapu/MyJailbreak/wiki/Installation)
 *  [**Changelog**](https://github.com/shanapu/MyJailbreak/blob/master/CHANGELOG.md)
-*  [**All ConVars**](https://github.com/shanapu/MyJailbreak/wiki/ConVars)
+*  [**All Commands/ConVars**](https://github.com/shanapu/MyJailbreak/wiki/ConVars)
 
 ***
 
 *  [**Add Menu Item**](https://github.com/shanapu/MyJailbreak/wiki/AddMenuItem)
 *  [**Compile Plugins**](https://github.com/shanapu/MyJailbreak/wiki/Compile)
-*  [**Make Overlays/Icons**](https://github.com/shanapu/MyJailbreak/wiki/Compile)
+*  [**Make Overlays/Icons**](https://github.com/shanapu/MyJailbreak/wiki/Overlays)
 
 ***
 
