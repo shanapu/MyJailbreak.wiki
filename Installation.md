@@ -7,7 +7,8 @@
 7. Configure all settings in ```cfg/MyJailbreak``` to your needs
 8. Have fun! Give feedback!
   
-  
+
+
   
 ***Requires plugins***  
   
@@ -20,8 +21,7 @@
 *[ANY] VoiceannounceEX (VoiceHook) https://forums.alliedmods.net/showthread.php?p=2177167
 *DHooks (Dynamic Hooks - Dev Preview) https://forums.alliedmods.net/showthread.php?t=180114
   
-  
-  
+    
 **Recommended plugins**  
   
 * [CS:GO] Flashlight https://forums.alliedmods.net/showthread.php?p=2042310
