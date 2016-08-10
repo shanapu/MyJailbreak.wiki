@@ -34,6 +34,10 @@
 
 ***
 
+*  [**Add Menu Item**](https://github.com/shanapu/MyJailbreak/wiki/AddMenuItem)
+*  [**Compile Plugins**](https://github.com/shanapu/MyJailbreak/wiki/Compile)
+
+***
 
 [**Thread at Alliedmodders**](https://forums.alliedmods.net/showthread.php?t=283212)
 
