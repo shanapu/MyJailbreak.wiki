@@ -12,6 +12,7 @@ Allow terrorists to start a request.
      * Set freeday next round
      * Swap the freekiller to terrorist. 
 If there is no admin the warden get the report.   
+* The CT can give a reason for a T kill.
 * Warden can give a personal Freeday a single player for next nonevent round. 
 
 **Commands**
@@ -36,8 +37,8 @@ sm_request_enable: 0 - disabled, 1 - enable Request Plugin. Default 1
 sm_request_sounds_enable: 0 - disabled, 1 -  enable sounds. Default 1
 sm_refuse_enable: 0 - disabled, 1 - Enable Refuse. Default 1
 sm_capitulation_cmd: Set your custom chat command for Refuse. no need for sm_ or ! . Default "ref" results in !ref /ref & sm_ref
-sm_refuse_limit: count how many times you can use the command
-sm_refuse_time" Time after the player gets his normal colors back
+sm_refuse_limit: Сount how many times you can use the command
+sm_refuse_time": Time after the player gets his normal colors back
 sm_refuse_flag: Set flag for VIP to get one more refuse. No flag = feature is available for all players! Default a
 sm_refuse_color_red: What color to turn the refusing Terror into (set R, G and B values to 255 to disable) (Rgb): x - red value
 sm_refuse_color_green: What color to turn the refusing Terror into (rGb): x - green value
@@ -53,20 +54,21 @@ sm_capitulation_color_blue: What color to turn the capitulation Terror into (rgB
 sm_capitulation_sound: Path to the soundfile which should be played for a capitulation
 sm_heal_enable: 0 - disabled, 1 - Enable heal. Default 1
 sm_heal_cmd: Set your custom chat command for heal. no need for sm_ or ! . Default "cure" results in !cure /cure & sm_cure
-sm_heal_limit: count how many times you can use the command
-sm_heal_flag: Set flag for VIP to get one more heal. No flag = feature is available for all players! Default a
+sm_heal_limit: Сount how many times you can use the command
 sm_heal_check: 0 - disabled, 1 - enable check if player is already full health
+sm_heal_flag: Set flag for VIP to get one more heal. No flag = feature is available for all players! Default a
 sm_heal_time: Time after the player gets his normal colors back
 sm_heal_color_red: What color to turn the heal Terror into (set R, G and B values to 255 to disable) (Rgb): x - red value
 sm_heal_color_green: What color to turn the heal Terror into (rGb): x - green value
 sm_heal_color_blue: What color to turn the heal Terror into (rgB): x - blue value
 sm_repeat_enable: 0 - disabled, 1 -  enable repeat
 sm_repeat_cmd: Set your custom chat command for Repeat. no need for sm_ or !. Default "rep" results in !rep /rep & sm_rep
-sm_repeat_limit: count how many times you can use the command. Default 2
 sm_repeat_flag: Set flag for VIP to get one more repeat. No flag = feature is available for all players! Default a
+sm_repeat_limit: Сount how many times you can use the command. Default 2
 sm_repeat_sound: Path to the soundfile which should be played for a repeat. Default "music/MyJailbreak/repeat.mp3"
 sm_freekill_enable: 0 - disabled, 1 - Enable freekill report. Default 1
 sm_freekill_cmd: Set your custom chat command for freekill. no need for sm_ or !. Default "fk" results in !fk /fk & sm_fk
+sm_freekill_limit: Сount how many times you can report a freekill. Default 2
 sm_freekill_respawn: 0 - disabled, 1 - Allow the warden to respawn a Freekill victim. Default 1
 sm_freekill_respawn_cell: 0 - cells are still open on respawn, 1 - cells will close on respawn in cell. Default 1
 sm_freekill_kill: 0 - disabled, 1 - Allow the warden to Kill a Freekiller. Default 1
@@ -81,5 +83,15 @@ sm_freekill_freeday_color_red - What color to turn the warden into (set R, G and
 sm_freekill_freeday_color_green - What color to turn the warden into (rGb): x - green value
 sm_freekill_freeday_color_blue - What color to turn the warden into (rgB): x - blue value
 sm_killreason_enable - CT can answer with a menu the kill reason
-
 ```
+
+`/addons/sourcemod/plugins/MyJailbreak/request.smx`
+`/addons/sourcemod/scripting/MyJailbreak/request.sp`
+`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/capitulation.sp`
+`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/freeday.sp`
+`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/freekill.sp`
+`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/heal.sp`
+`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/killreason.sp`
+`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/refuse.sp`
+`/addons/sourcemod/scripting/MyJailbreak/Modules/Request/repeat.sp`
+`/addons/sourcemod/translations/MyJailbreak.Request.phrases.txt`
