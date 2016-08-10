@@ -27,3 +27,9 @@ sm_freeday_firstround - auto freeday first round after mapstart. Default 1
 sm_freeday_damage: 0 - disabled, 1 - enable damage on freedays. Default 1
 sm_freeday_cooldown_day - Rounds until event can be started again. Default 0
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/freeday.smx  
+> /addons/sourcemod/scripting/MyJailbreak/freeday.sp  
+> /addons/sourcemod/translation/MyJailbreak.FreeDay.phrases.txt  
