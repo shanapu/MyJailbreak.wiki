@@ -39,11 +39,11 @@ sm_zombie_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Defa
 sm_zombie_model: Path to the model for zombies. Default "models/player/custom_player/zombie/revenant/revenant_v2.mdl"
 ```
 
-![](http://shanapu.de/myjb/zombie2.jpg )![](http://shanapu.de/myjb/zombie1.jpg )
+![](http://shanapu.de/myjb/zombie-2.jpg )![](http://shanapu.de/myjb/zombie-1.jpg )
 
 
 **Files**
 
-> /addons/sourcemod/plugins/MyJailbreak/lastguard.smx  
-> /addons/sourcemod/scripting/MyJailbreak/lastguard.sp  
-> /addons/sourcemod/translation/MyJailbreak.LastGuard.phrases.txt  
+> /addons/sourcemod/plugins/MyJailbreak/zombie.smx  
+> /addons/sourcemod/scripting/MyJailbreak/zombie.sp  
+> /addons/sourcemod/translation/MyJailbreak.Zombie.phrases.txt  
