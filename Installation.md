@@ -1,4 +1,4 @@
-1. Make sure you have the **latest versions** of the [required plugins](#requires-plugins)
+1. Make sure you have the **latest versions** of the [required plugins](https://github.com/shanapu/MyJailbreak/wiki/Installation/#requires-plugins)
 2. Download the [latest release](https://github.com/shanapu/MyJailbreak/releases)
 3. Copy the folders ```addons/```, ```cfg/```, ```materials/```, ```models/``` & ``` sound/``` to **your** root ```csgo/``` directory  
 4. Copy the folders ```materials/```, ```models/``` & ```sound/``` in the fastDL/ directory* to **your** ```FastDownload server```  
@@ -17,6 +17,8 @@
 * SM File/Folder Downloader and Precacher https://forums.alliedmods.net/showthread.php?p=602270 for zombie/warden model download
 * Simple Chat Prozessor https://bitbucket.org/minimoney1/simple-chat-processor
 * CustomPlayerSkins https://forums.alliedmods.net/showthread.php?t=240703
+*[ANY] VoiceannounceEX (VoiceHook) https://forums.alliedmods.net/showthread.php?p=2177167
+*DHooks (Dynamic Hooks - Dev Preview) https://forums.alliedmods.net/showthread.php?t=180114
   
   
   
