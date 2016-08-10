@@ -14,3 +14,9 @@ sm_playertag_vipflag: Set the flag for VIP. Default t
 sm_playertag_vip2flag: Set the flag for VIP2. Default a
 sm_playertag_overwrite: 0 - only show tags for warden, admin & vip (no overwrite for prisoner & guards) 1 - enable tags for Prisioner & guards,too. Default 1
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/playertag.smx  
+> /addons/sourcemod/scripting/MyJailbreak/playertag.sp  
+> /addons/sourcemod/translation/MyJailbreak.PlayerTag.phrases.txt  
