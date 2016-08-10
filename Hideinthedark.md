@@ -23,6 +23,7 @@ sm_hide_vote: 0 - disabled, 1 - allow player to vote for ffa. Default 1
 sm_hide_enable: 0 - disabled, 1 - enable the hide plugin. Default 1
 sm_hide_rounds: Rounds to play in a row
 sm_hide_roundtime - Roundtime for a single hide round in minutes. Default 5
+sm_hide_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
 sm_hide_hidetime - Time in seconds to hide. Default 30
 sm_hide_freezehider: 0 - disabled, 1 - enable freeze hider when hidetime gone. Default 1
 sm_hide_tagrenades: how many tagrenades a guard have? Default 3
@@ -33,3 +34,9 @@ sm_hide_sounds_start: Path to the soundfile which should be played on start. Def
 sm_hide_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_hide_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/hide.smx  
+> /addons/sourcemod/scripting/MyJailbreak/hide.sp  
+> /addons/sourcemod/translation/MyJailbreak.Hide.phrases.txt  
