@@ -1,6 +1,6 @@
 This plugin allows players to vote and warden to set next rounds to zombie escape.  
 On Round start Ts spawn in open cells with weapons & weaponmenu. CT are zombies with a zombie model, and with 8500 HP.  
-Zombies freezed for 35sec (default) so T can hide &/or climb.  
+Zombies freezed for 35sec (default) so T can hide &/or climb. Zombies got wallhack and nightvision. 
 
 **Commands**
 
@@ -25,8 +25,10 @@ sm_zombie_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get we
 sm_zombie_rounds: Rounds to play in a row. Default 1
 sm_zombie_allow_lr - enable, Last Request on last round
 sm_zombie_roundtime - Roundtime for a single zombie round in minutes. Default 5
+sm_zombie_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
 sm_zombie_freezetime - Time in seconds Zombies freezed. Default 35
-sm_zombie_hp: HP the Zombies got on Spawn. Default 8500
+sm_zombie_glow: 0 - disabled, 1 - enable Glow effect for humans", _, true,  0.0, true, 1.0);
+sm_zombie_glow_mode: 1 - human contours with wallhack for zombies, 2 - human glow effect without wallhack for zombiessm_zombie_hp: HP the Zombies got on Spawn. Default 8500
 sm_zombie_human_hp: HP the Humans got on Spawn. Default 65
 sm_zombie_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_zombie_cooldown_day - Rounds until event can be started again. Default 3
