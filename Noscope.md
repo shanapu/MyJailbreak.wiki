@@ -29,6 +29,7 @@ sm_noscope_random: 0 - disabled, 1 - get a random weapon (ssg08,awp,scar20,g3sg1
 sm_noscope_gravity: 0 - disabled, 1 - enable low Gravity for noscope. Default 1
 sm_noscope_gravity_value - Ratio for Gravity 1.0 earth 0.5 moon. Default 0.3
 sm_noscope_roundtime - Roundtime for a single noscope round in minutes. Default 5
+sm_noscope_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
 sm_noscope_trucetime - Time in seconds damage is disbaled. Default 15
 sm_noscope_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_noscope_cooldown_day - Rounds until event can be started again. Default 3
@@ -37,3 +38,9 @@ sm_noscope_sounds_start: Path to the soundfile which should be played on start. 
 sm_noscope_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_noscope_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 ```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/noscope.smx  
+> /addons/sourcemod/scripting/MyJailbreak/noscope.sp  
+> /addons/sourcemod/translation/MyJailbreak.NoScope.phrases.txt  
