@@ -1,4 +1,4 @@
-1. Make sure you have the **latest versions** of the [required plugins](#Requires-plugins)
+1. Make sure you have the **latest versions** of the [required plugins](#requires-plugins)
 2. Download the [latest release](https://github.com/shanapu/MyJailbreak/releases)
 3. Copy the folders ```addons/```, ```cfg/```, ```materials/```, ```models/``` & ``` sound/``` to **your** root ```csgo/``` directory  
 4. Copy the folders ```materials/```, ```models/``` & ```sound/``` in the fastDL/ directory* to **your** ```FastDownload server```  
