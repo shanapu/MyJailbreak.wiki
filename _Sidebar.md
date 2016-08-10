@@ -41,6 +41,7 @@
 *  [**Add Menu Item**](https://github.com/shanapu/MyJailbreak/wiki/Add-Menu-Item)
 *  [**Compile Plugins**](https://github.com/shanapu/MyJailbreak/wiki/Compile-MyJailbreak)
 *  [**Make Overlays/Icons**](https://github.com/shanapu/MyJailbreak/wiki/Custom-Overlays)
+*  [**EventDay Template**](https://github.com/shanapu/MyJailbreak/wiki/Eventdays-template)
 
 ***
 
