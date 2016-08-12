@@ -14,3 +14,21 @@ You need a windows PC & if you want to edit the plugins an editor like [SPEdit](
 1. Restart your server
   
 1. Congratulations!
+
+
+
+*Include files needed for compile*
+  
+* autoexecconfig.inc https://forums.alliedmods.net/showthread.php?t=204254
+* colors.inc https://forums.alliedmods.net/showthread.php?t=96831
+* emitsoundany.inc https://forums.alliedmods.net/showthread.php?t=237045
+* myjailbreak.inc https://github.com/shanapu/MyJailbreak/blob/master/addons/sourcemod/scripting/include/myjailbreak.inc
+* scp.inc https://forums.alliedmods.net/showthread.php?t=198501
+* smartjaildoors.inc https://forums.alliedmods.net/showthread.php?p=2306289
+* warden.inc https://github.com/shanapu/MyJailbreak/blob/master/addons/sourcemod/scripting/include/warden.inc (myjailbreak version)
+* smlib.inc https://github.com/bcserv/smlib
+* CustomPlayerSkins.inc https://forums.alliedmods.net/showthread.php?t=240703
+* voiceannounce_ex.inc https://forums.alliedmods.net/showthread.php?p=2177167
+* lastrequest.inc https://github.com/dataviruset/sm-hosties 
+* hosties.inc https://github.com/dataviruset/sm-hosties 
+  
