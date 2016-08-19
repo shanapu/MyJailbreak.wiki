@@ -118,7 +118,7 @@ sm_warden_countdown_overlays_stop - Path to the stop Overlay DONT TYPE .vmt or .
 sm_warden_math_overlays_enable - enable overlays for math quiz
 sm_warden_math_overlays_stop - Path to the stop Overlay DONT TYPE .vmt or .vft
 sm_warden_model: 0 - disabled, 1 - enable warden model. Default 1
-sm_warden_model_path:Path to the model for zombies. Default "models/player/custom_player/legacy/security/security.mdl"
+sm_warden_model_path:Path to the model for warden. Default "models/player/custom_player/legacy/security/security.mdl"
 sm_warden_color_enable: 0 - disabled, 1 - enable colored warden. Default 1
 sm_warden_color_random: 0 - disabled, 1 - enable warden rainbow colored. Default 1
 sm_warden_color_red - What color to turn the warden into (set R, G and B values to 0 to disable). Default 0
