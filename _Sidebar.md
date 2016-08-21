@@ -38,6 +38,7 @@
 
 ***
 
+*  [**Frequently Asked Questions**](hhttps://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions)
 *  [**Add Menu Item**](https://github.com/shanapu/MyJailbreak/wiki/Add-Menu-Item)
 *  [**Compile Plugins**](https://github.com/shanapu/MyJailbreak/wiki/Compile-MyJailbreak)
 *  [**Make Overlays/Icons**](https://github.com/shanapu/MyJailbreak/wiki/Custom-Overlays)
