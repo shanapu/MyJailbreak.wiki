@@ -1,12 +1,12 @@
-* [MyJailbreak don't work for me](url)
-* [I have this error: "..."](url)
-* [Big red error boxes instead of player models](url)
-* [How could I add own menu items?](url)
-* [Where do I download the latest Sm_hosties (beta)?](url)
-* [The warden math quiz don't recognize the chat answer](url)
-* [I want to help with MyJailbreak](url)
-* [My problem / question is not listed](url)
-* [What should I consider if I open/post a request?](url)
+* [MyJailbreak don't work for me](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#myjailbreak-dont-work-for-me)
+* [I have this error: "..."](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#i-have-this-error)
+* [Big red error boxes instead of player models](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#big-red-error-boxes-instead-of-player-models)
+* [How could I add own menu items?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-add-own-menu-items)
+* [Where do I download the latest Sm_hosties (beta)?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#where-do-i-download-the-latest-sm_hosties-beta)
+* [The warden math quiz don't recognize the chat answer](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-warden-math-quiz-dont-recognise-the-chat-answer)
+* [I want to help with MyJailbreak](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#i-want-to-help-with-myjailbreak)
+* [My problem / question is not listed](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#my-problem--question-is-not-listed)
+* [What should I consider if I open a issue or post on forum?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#what-should-i-consider-if-i-open-a-issue-or-post-on-forum)
  
   
   <br><br>
