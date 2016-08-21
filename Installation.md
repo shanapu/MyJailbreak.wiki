@@ -10,7 +10,7 @@
 
 
   
-***Requires plugins***  
+### Requires plugins
   
 * Sourcemod 1.7.0+
 * SM hosties 2 https://github.com/dataviruset/sm-hosties/ use the Beta branch (version 2.2.3)
