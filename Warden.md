@@ -31,7 +31,7 @@ sm_sparks - Allows Warden to toggle on/off the wardens bullet sparks
 sm_laser - Allows the warden to toggle the wardens Laser pointer
 sm_extend - Allows the warden to extend the roundtime
 sm_drawer - Allows the warden to toggle the wardens Drawer
-sm_noblockn - Allows the warden to toggle no block 
+sm_noblock - Allows the warden to toggle no block 
 sm_setff - Allows player to see the state and the warden to toggle friendly fire
 sm_cdmenu - Allows the warden to open the Countdown Menu
 sm_cdstart - Allows the warden to start a START Countdown! (start after 10sec.) - start without menu
