@@ -9,6 +9,7 @@ You need a windows PC & an editor like [SPEdit](https://forums.alliedmods.net/sh
 1. Go to `C:\myjb-sourcemod\addons\sourcemod\scripting\MyJailbreak` and open `menu.sp` in your editor
 1. Search for the following line (Ctrl + F)
     * To add a warden item: `/* Warden PLACEHOLDER`
+    * To add a deputy item: `/* Deputy PLACEHOLDER`
     * To add a CT item: `/* CT PLACEHOLDER`
     * To add a terror item: `/* TERROR PLACEHOLDER`
     * To add a admin item: `/* ADMIN PLACEHOLDER`
