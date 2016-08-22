@@ -36,6 +36,12 @@
   
 <br>
   
+`[SM] Unable to load plugin "voiceannounce_ex.smx": Required extension "dhooks" file("dhooks.ext") not running`  
+* You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [DHooks (Dynamic Hooks)](https://forums.alliedmods.net/showthread.php?t=180114) or the plugin has a problem to load.
+  
+  
+<br>
+  
 `[SM] Unable to load plugin "MyJailbreak/xxx.smx": Could not find required plugin "smartjaildoors"`  
 * You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [Smart Jail Doors](https://github.com/Kailo97/smartjaildoors) or the plugin has a problem to load.
   
