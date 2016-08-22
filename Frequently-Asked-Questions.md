@@ -1,6 +1,7 @@
 * [MyJailbreak don't work for me](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#myjailbreak-dont-work-for-me)
 * [I have this error: "..."](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#i-have-this-error)
 * [Big red error boxes instead of player models](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#big-red-error-boxes-instead-of-player-models)
+* [The config files are not getting generated](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-config-files-are-not-getting-generated)
 * [How could I add own menu items?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-add-own-menu-items)
 * [Where do I download the latest Sm_hosties (beta)?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#where-do-i-download-the-latest-sm_hosties-beta)
 * [The warden math quiz don't recognize the chat answer](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-warden-math-quiz-dont-recognise-the-chat-answer)
@@ -78,6 +79,12 @@ You have a problem with your FastDL files.
 
 <br><br>
   
+### The config files are not getting generated
+* You must do a full server restart. Only map changing isn't enough.
+  
+<br><br>
+  
+
 ### How could I add own menu items?
 * Until I finished a configurable menu, you have to edit the source(*.sp) and compile it to a plugin(*.smx).  
 Here is a small tutorial [how to add a new menu item](https://github.com/shanapu/MyJailbreak/wiki/Add-Menu-Item).
