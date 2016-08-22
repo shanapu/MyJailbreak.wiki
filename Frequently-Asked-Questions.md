@@ -5,16 +5,17 @@
 * [Where do I download the latest Sm_hosties (beta)?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#where-do-i-download-the-latest-sm_hosties-beta)
 * [The warden math quiz don't recognize the chat answer](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-warden-math-quiz-dont-recognise-the-chat-answer)
 * [I want to help with MyJailbreak](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#i-want-to-help-with-myjailbreak)
+* [I have a great idea that would fit in MyJailbreak](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#i-have-a-great-idea-that-would-fit-in-myjailbreak)
 * [My problem / question is not listed](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#my-problem--question-is-not-listed)
 * [What should I consider if I open a issue or post on forum?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#what-should-i-consider-if-i-open-a-issue-or-post-on-forum)
- 
   
-  <br><br>
+  
+<br><br>
   
   
 ***
   
-  <br><br>
+<br><br>
 
 
 ### MyJailbreak don't work for me
@@ -26,54 +27,54 @@
 1. Read all [open issues](https://github.com/shanapu/MyJailbreak/issues) & take a look to [Alliedmodders forum](https://forums.alliedmods.net/showthread.php?t=283212) if the same problem was already posted there.
   
   
-  <br><br>
+<br><br>
   
 ### I have this error: 
 `[SM] Unable to load plugin "MyJailbreak/warden.smx": Could not find required plugin "voiceannounce_ex"`  
 * You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [VoiceannounceEX (VoiceHook)](https://forums.alliedmods.net/showthread.php?p=2177167) or the plugin has a problem to load.
   
   
-  <br>
+<br>
   
 `[SM] Unable to load plugin "MyJailbreak/xxx.smx": Could not find required plugin "smartjaildoors"`  
 * You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [Smart Jail Doors](https://github.com/Kailo97/smartjaildoors) or the plugin has a problem to load.
   
-  <br>
+<br>
   
   
 `[SM] Unable to load plugin "MyJailbreak/XXX.smx": Native "warden_iswarden" was not found`  
 * You have a problem with MyJailbreaks Warden plugin. Check the complete errorlog why warden couldn't load.
   
-  <br>
+<br>
   
   
 `[SM] Unable to load plugin "MyJailbreak/XXX.smx": Could not find required plugin "lastrequest"`  
 * You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [SM Hosties v2](https://github.com/dataviruset/sm-hosties/) or the plugin has a problem to load.
   
-  <br>
+<br>
   
   
 `[SM] Unable to load plugin "MyJailbreak/XXX.smx": Could not find required plugin "CustomPlayerSkins"`  
 * You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [Custom Player Skins](https://github.com/dataviruset/sm-hosties/) or the plugin has a problem to load.
   
   
-  <br><br>
+<br><br>
   
 ### Big red error boxes instead of player models
 You have a problem with your FastDL files.  
 1. Check you have put all nessesary files to your game server([step 3](https://github.com/shanapu/MyJailbreak/wiki/Installation)) & FastDL server([step 4](https://github.com/shanapu/MyJailbreak/wiki/Installation)).  
 2. Check you have add the content of `downloads.txt` to your servers `csgo/addons/sourcemod/configs/downloads.ini`([step 5](https://github.com/shanapu/MyJailbreak/wiki/Installation)).  
 3. Check on server connect all nessesary files get downloaded. After connection open console and look for something like:  `Downloading http://YourFastDL.tld/csgo/models/player/custom_player/legacy/security/security.mdl.bz2.` 
-`Download finished! `  
-  
-  
-  <br><br>
+`Download finished! `
+
+
+<br><br>
   
 ### How could I add own menu items?
 * Until I finished a configurable menu, you have to edit the source(*.sp) and compile it to a plugin(*.smx).  
 Here is a small tutorial [how to add a new menu item](https://github.com/shanapu/MyJailbreak/wiki/Add-Menu-Item).
   
-  <br><br>
+<br><br>
   
   
 ### Where do I download the latest Sm_hosties (beta)?
@@ -81,7 +82,7 @@ Here is a small tutorial [how to add a new menu item](https://github.com/shanapu
 On the left side below the commits, change the branch to 'beta'.  
 On the right side push the green button 'clone or download' and then 'Download ZIP' 
   
-  <br><br>
+<br><br>
   
   
 ### The warden math quiz don't recognise the chat answer
@@ -89,13 +90,25 @@ On the right side push the green button 'clone or download' and then 'Download Z
 * Remember: If you using ["Zephyrus store"](https://github.com/dvarnai/store-plugin/). Player with message color will be ignored. Player should disable message color for this game.
   
   
-  <br><br>
+<br><br>
   
 ### I want to help with MyJailbreak
 * Thank you! I appreciate every help. 
 If you want to help with translations you can go to [SourceMod Translator](http://translator.mitchdempsey.com/users/378/sourcemod_plugins)or send me the files/[a gist link](https://gist.github.com/) or make a pull request on github. 
 If you want to support me at coding, [add me on steam](steamcommunity.com/id/shanapu) or comment to an issue / make an announce (so we don't make the work twice) and open a pull request.
 When you open a pull request don't send it to master, send it **always** to the develop branch.
+  
+  
+<br><br>
+  
+### I have a great idea that would fit in MyJailbreak
+Im very happy about every input.
+* You can [open a new issue](https://github.com/shanapu/MyJailbreak/issues) on github
+* You can make a post at Alliedmodders forums [Myjailbreak Thread](https://forums.alliedmods.net/showthread.php?t=283212)
+* You can send me a [private message](https://forums.alliedmods.net/private.php?do=newpm&u=259929) on Alliedmodders forums
+* You can [add me on steam](steamcommunity.com/id/shanapu) (no 24/7 or instant support, just send me your request. I answer when I've got time.) 
+* [What should I consider if I open a issue or post on forum?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#what-should-i-consider-if-i-open-a-issue-or-post-on-forum)
+  
   
   <br><br>
   
@@ -110,9 +123,9 @@ If **NOT**
 * You can make a post at Alliedmodders forums [Myjailbreak Thread](https://forums.alliedmods.net/showthread.php?t=283212)
 * You can send me a [private message](https://forums.alliedmods.net/private.php?do=newpm&u=259929) on Alliedmodders forums
 * You can [add me on steam](steamcommunity.com/id/shanapu) (no 24/7 or instant support, just send me your request. I answer when I've got time.)
+* [What should I consider if I open a issue or post on forum?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#what-should-i-consider-if-i-open-a-issue-or-post-on-forum)    
     
-    
-    <br><br>
+  <br><br>
     
 ### What should I consider if I open a issue or post on forum?
 * Read all [open issues](https://github.com/shanapu/MyJailbreak/issues) & take a look to [Alliedmodders forum](https://forums.alliedmods.net/showthread.php?t=283212) if you request was already posted there.  
@@ -129,7 +142,7 @@ If **NOT**
     * ...error logs from `.../csgo/addons/sourcemod/logs` directory
     * ...all other things that could **help us helping you**!
     * Tell us if you have read the FAQ & search in issue list and forum before.
-* Please open one Issue on github per request. Split many requests to different Issues. Thanks! 
+* **Please open one Issue on github per request. Split many requests to different Issues. Thanks!** 
 
 
 
