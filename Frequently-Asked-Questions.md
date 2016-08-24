@@ -1,6 +1,7 @@
 * [MyJailbreak don't work for me](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#myjailbreak-dont-work-for-me)
 * [I have this error: "..."](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#i-have-this-error)
 * [Big red error boxes instead of player models](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#big-red-error-boxes-instead-of-player-models)
+* [Black Icons above players head](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#black-icons-above-players-head)
 * [The config files are not getting generated](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-config-files-are-not-getting-generated)
 * [How could I add own menu items?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-add-own-menu-items)
 * [Where do I download the latest Sm_hosties (beta)?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#where-do-i-download-the-latest-sm_hosties-beta)
@@ -72,10 +73,20 @@ You have a problem with your FastDL files.
 1. Check you have put all nessesary files to your game server([step 3](https://github.com/shanapu/MyJailbreak/wiki/Installation)) & FastDL server([step 4](https://github.com/shanapu/MyJailbreak/wiki/Installation)).  
 2. Does the custom sounds and overlays work? If yes, there is a problem with sm_downloader or `downloads.ini`. If not, there is a problem with your FastDL(-Url).  
 3. Check you have add the content of `downloads.txt` to your servers `csgo/addons/sourcemod/configs/downloads.ini`([step 5](https://github.com/shanapu/MyJailbreak/wiki/Installation)).  
-4. Check when you connecting on server that all nessesary files get downloaded. After connection open console and look for something like:  `Downloading http://YourFastDL.tld/csgo/models/player/custom_player/legacy/security/security.mdl.bz2.` 
+4. Check when you connecting on server that all nessesary files get downloaded. After connection open console and look for something like:  `Downloading http://YourFastDL.tld/csgo/models/player/custom_player/legacy/security/security.mdl.bz2` 
 `Download finished! `  
 5. If download failed. Try your FastDL URL in a Browser. Files should be downloadable.  
 6. If you inadvertently installed ["Random Player Models (CPS) (1.0.2) by Mitchell"](https://forums.alliedmods.net/showthread.php?p=2140485) together with [CustomPlayerSkins](https://forums.alliedmods.net/showthread.php?t=240703). You don't need it for MyJailbreak. Remove it.  
+
+
+<br><br>
+  
+### Black Icons above players head
+You have a problem with your FastDL files.  
+1. Check you have put all nessesary files to your game server([step 3](https://github.com/shanapu/MyJailbreak/wiki/Installation)) & FastDL server([step 4](https://github.com/shanapu/MyJailbreak/wiki/Installation)).  
+2. Check when you connecting on server that all nessesary files get downloaded. After connection open console and look for something like:  `Downloading http://YourFastDL.tld/csgo/materials/decals/MyJailbreak/ct.vmt.bz2` `Downloading http://YourFastDL.tld/csgo/materials/decals/MyJailbreak/ct.vtf.bz2` 
+`Download finished! `  
+3. If download failed. Try your FastDL URL in a Browser. Files should be downloadable.  
 
 
 <br><br>
