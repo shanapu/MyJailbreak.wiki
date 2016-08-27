@@ -5,6 +5,7 @@
 * [The config files are not getting generated](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-config-files-are-not-getting-generated)
 * [How could I add own menu items?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-add-own-menu-items)
 * [Where do I download the latest Sm_hosties (beta)?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#where-do-i-download-the-latest-sm_hosties-beta)
+* [How can I change the models of prisoners & guards?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-can-i-change-the-models-of-prisoners-&-guards)
 * [The warden math quiz don't recognize the chat answer](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-warden-math-quiz-dont-recognise-the-chat-answer)
 * [I want to help with MyJailbreak](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#i-want-to-help-with-myjailbreak)
 * [I have a great idea that would fit in MyJailbreak](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#i-have-a-great-idea-that-would-fit-in-myjailbreak)
@@ -108,6 +109,13 @@ Here is a small tutorial [how to add a new menu item](https://github.com/shanapu
 * Go to [https://github.com/dataviruset/sm-hosties/](https://github.com/dataviruset/sm-hosties/).  
 On the left side below the commits, change the branch to 'beta'.  
 On the right side push the green button 'clone or download' and then 'Download ZIP' 
+  
+<br><br>
+  
+  
+### How can I change the models of prisoners & guards?
+* Change the models of a team is not a part of MyJailbreak. 
+Use this: [sm_skinnchooser](https://forums.alliedmods.net/showthread.php?p=780243)
   
 <br><br>
   
