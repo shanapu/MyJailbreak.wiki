@@ -29,6 +29,8 @@
 1. Go to your servers `.../csgo/addons/sourcemod/logs` directory and check your `error_YYYYmmDD.log` files.
 1. Take a look to the remaining FAQ listings.
 1. Read all [open issues](https://github.com/shanapu/MyJailbreak/issues) & take a look to [Alliedmodders forum](https://forums.alliedmods.net/showthread.php?t=283212) if the same problem was already posted there.
+1. Remember - The smx files on Github are compiled with SM 1.8. 
+If you still use SM 1.7.x you should update your sourcemod or [compile MyJailbreak for yourself](https://github.com/shanapu/MyJailbreak/wiki/Compile-MyJailbreak) on your SM version.
   
   
 <br><br>
