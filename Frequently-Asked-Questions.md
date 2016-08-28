@@ -4,6 +4,7 @@
 * [Black Icons above players head](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#black-icons-above-players-head)
 * [The config files are not getting generated](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-config-files-are-not-getting-generated)
 * [How could I add own menu items?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-add-own-menu-items)
+* [How could I make my own overlays/icons?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-make-own-overlaysicons)
 * [Where do I download the latest Sm_hosties (beta)?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#where-do-i-download-the-latest-sm_hosties-beta)
 * [How can I change the models of prisoners & guards?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-can-i-change-the-models-of-prisoners--guards)
 * [The warden math quiz don't recognize the chat answer](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-warden-math-quiz-dont-recognise-the-chat-answer)
@@ -101,6 +102,12 @@ You have a problem with your FastDL files.
 ### How could I add own menu items?
 * Until I finished a configurable menu, you have to edit the source(*.sp) and compile it to a plugin(*.smx).  
 Here is a small tutorial [how to add a new menu item](https://github.com/shanapu/MyJailbreak/wiki/Add-Menu-Item).
+  
+<br><br>
+  
+
+### How could I make own overlays/icons?
+* Here is a small tutorial [how to make custom overlays/icons](https://github.com/shanapu/MyJailbreak/wiki/Custom-Overlays).
   
 <br><br>
   
