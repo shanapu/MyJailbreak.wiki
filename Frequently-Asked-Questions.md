@@ -48,6 +48,12 @@ If you still use SM 1.7.x you should update your sourcemod or [compile MyJailbre
   
 <br>
   
+`[SM] Failed to load plugin "MyJailbreak\warden - Kopie.smx": unexpected error 23 in AskPluginLoad callback. 
+* Seems you have two warden plugins installed (that uses same 'PluginLibrary'). Remove the old Warden version and use only MyJailbreak Warden.
+  
+  
+<br>
+  
 `[SM] Unable to load plugin "MyJailbreak/xxx.smx": Could not find required plugin "smartjaildoors"`  
 * You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [Smart Jail Doors](https://github.com/Kailo97/smartjaildoors) or the plugin has a problem to load.
   
