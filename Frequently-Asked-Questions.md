@@ -1,7 +1,7 @@
 * [MyJailbreak don't work for me](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#myjailbreak-dont-work-for-me)
 * [I have this error: "..."](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#i-have-this-error)
 * [Big red error boxes instead of player models](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#big-red-error-boxes-instead-of-player-models)
-* [Black Icons above players head](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#black-icons-above-players-head)
+* [Black icons above players head](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#black-icons-above-players-head)
 * [The config files are not getting generated](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-config-files-are-not-getting-generated)
 * [How could I add own menu items?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-add-own-menu-items)
 * [How could I make my own overlays/icons?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-make-own-overlaysicons)
@@ -91,7 +91,7 @@ You have a problem with your FastDL files.
 
 <br><br>
   
-### Black Icons above players head
+### Black icons above players head
 You have a problem with your FastDL files.  
 1. Check you have put all nessesary files to your game server([step 3](https://github.com/shanapu/MyJailbreak/wiki/Installation)) & FastDL server([step 4](https://github.com/shanapu/MyJailbreak/wiki/Installation)).  
 2. Check when you connecting on server that all nessesary files get downloaded. After connection open console and look for something like:  `Downloading http://YourFastDL.tld/csgo/materials/decals/MyJailbreak/ct.vmt.bz2` `Downloading http://YourFastDL.tld/csgo/materials/decals/MyJailbreak/ct.vtf.bz2` 
@@ -172,7 +172,7 @@ If **NOT**
 * You can [open a new issue](https://github.com/shanapu/MyJailbreak/issues) on github
 * You can make a post at Alliedmodders forums [Myjailbreak Thread](https://forums.alliedmods.net/showthread.php?t=283212)
 * You can send me a [private message](https://forums.alliedmods.net/private.php?do=newpm&u=259929) on Alliedmodders forums
-* You can [add me on steam](steamcommunity.com/id/shanapu) (no 24/7 or instant support, just send me your request. I answer when I've got time.)
+* You can [add me on steam](https://steamcommunity.com/id/shanapu) (no 24/7 or instant support, just send me your request. I answer when I've got time.)
 * [What should I consider if I open a issue or post on forum?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#what-should-i-consider-if-i-open-a-issue-or-post-on-forum)    
     
   <br><br>
