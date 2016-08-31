@@ -48,7 +48,7 @@ If you still use SM 1.7.x you should update your sourcemod or [compile MyJailbre
   
 <br>
   
-`[SM] Failed to load plugin "MyJailbreak\warden - Kopie.smx": unexpected error 23 in AskPluginLoad callback. 
+`[SM] Failed to load plugin "MyJailbreak\warden - Kopie.smx": unexpected error 23 in AskPluginLoad callback.` 
 * Seems you have two warden plugins installed (that uses same 'PluginLibrary'). Remove the old Warden version and use only MyJailbreak Warden.
   
   
