@@ -39,7 +39,7 @@
 * warden.inc https://github.com/shanapu/MyJailbreak/blob/master/addons/sourcemod/scripting/include/warden.inc (myjailbreak version)
 * smlib.inc https://github.com/bcserv/smlib
 * CustomPlayerSkins.inc https://forums.alliedmods.net/showthread.php?t=240703
-* voiceannounce_ex.inc https://forums.alliedmods.net/showthread.php?p=2177167
+* voiceannounce_ex.inc https://github.com/shanapu/MyJailbreak/blob/master/addons/sourcemod/scripting/include/voiceannounce_ex.inc (myjailbreak version)
 * lastrequest.inc https://github.com/dataviruset/sm-hosties 
 * hosties.inc https://github.com/dataviruset/sm-hosties 
   
