@@ -6,21 +6,23 @@ T are Chicken in Thirdperson. After trucetime the cells open and T got HE grenad
 ```
 sm_duckhunt - Allows players to vote for a duckhunt
 sm_setduckhunt - Allows the Admin or warden to set duckhunt as next round
++drop (drop weapon) - toggle fly and walk for ducks when sm_duckhunt_flymode 1
   
-set your own custom command. take a look at "sm_duckhunt_cmd"
+set your own custom command. take a look at "sm_duckhunt_cmds"
 ```
 
 **ConVars**
 
 ```
 sm_duckhunt_version - Shows the version of the SourceMod plugin MyJailbreak - duckhunt
-sm_duckhunt_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "duck" results in !duck /duck & sm_duck
+sm_duckhunt_cmds: Set your custom chat commands for !duckhunt(no 'sm_'/'!')(seperate with comma ',')(max. 12 commands)
 sm_duckhunt_setw: 0 - disabled, 1 - allow warden to set next round ffa. Default 1
 sm_duckhunt_seta: 0 - disabled, 1 - allow Admin to set next round ffa round. Default 1
 sm_duckhunt_flag: Set flag for admin/vip to set this Event Day. Default g
 sm_duckhunt_vote: 0 - disabled, 1 - allow player to vote for ffa. Default 1
 sm_duckhunt_enable: 0 - disabled, 1 - enable the duckhunt plugin. Default 1
 sm_duckhunt_rounds: Rounds to play in a row
+sm_duckhunt_flymode - 0 - Low gravity (old way), 1 - 'Flymode' (like a slow noclip with clipping). Bit difficult
 sm_duckhunt_allow_lr - enable, Last Request on last round
 sm_duckhunt_roundtime - Roundtime for a single duckhunt round in minutes. Default 5
 sm_duckhunt_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
