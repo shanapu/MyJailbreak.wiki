@@ -46,6 +46,7 @@ sm_refuse_color_blue: What color to turn the refusing Terror into (rgB): x - blu
 sm_refuse_sound: Path to the soundfile which should be played for a refusing
 sm_capitulation_enable: 0 - disabled, 1 - Enable Capitulation. Default 1
 sm_capitulation_cmd: Set your custom chat command for capitulation. no need for sm_ or ! . Default "capi" results in !capi /capi & sm_capi
+sm_capitulation_accept - 0 - disabled, 1 - the warden have to accept capitulation on menupopup Default 1
 sm_capitulation_timer: Time to decide to accept the capitulation
 sm_capitulation_rebel_timer: Time to give a rebel on not accepted capitulation his knife back
 sm_capitulation_color_red: What color to turn the capitulation Terror into (set R, G and B values to 255 to disable) (Rgb): x - red value
@@ -82,6 +83,7 @@ sm_freekill_freeday_cmd - Set your custom chat command for give a freeday. no ne
 sm_freekill_freeday_color_red - What color to turn the warden into (set R, G and B values to 255 to disable) (Rgb): x - red value
 sm_freekill_freeday_color_green - What color to turn the warden into (rGb): x - green value
 sm_freekill_freeday_color_blue - What color to turn the warden into (rgB): x - blue value
+sm_freekill_freeday_victim_deputy - 0 - disabled, 1 - Allow the deputy to set a personal freeday next round
 sm_killreason_enable - CT can answer with a menu the kill reason
 ```
 
