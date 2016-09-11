@@ -7,11 +7,11 @@ Can be used with CTBans to block joining queue/guard when CTBanned.
 
 ```
 sm_guard - Allows the prisoners to queue to CT
-sm_viewqueue / sm_vq - Allows a player to show queue to CT.
-sm_leavequeue / sm_lq - Allows a player to leave queue to CT.
+sm_viewqueue - Allows a player to show queue to CT.
+sm_leavequeue - Allows a player to leave queue to CT.
 sm_ratio - Allows the admin toggle the ratio check and player to see if ratio is enabled
 ```
-set your own custom command. take a look at "sm_warden_cmd"
+set your own custom command. take a look at "sm_ratio_cmds_FEATURENAME"
 
 **AdminCommands // ADMFLAG_GENERIC**  
 
@@ -23,6 +23,9 @@ sm_ratio_T_per_CT - How many prisoners for each guard. Default 2
 sm_ratio_flag - 0 - disabled, 1 - enable VIPs moved to front of queue. Default 1
 sm_ratio_vipflag - Set the flag for VIP. Default "a"
 sm_ratio_adsvip - 0 - disabled, 1 - enable adverstiment for 'VIPs moved to front of queue' when player types !quard. Default 1
+sm_ratio_balance_terror - 0 = Could result in unbalanced teams. 1 = Switch a random T, when nobody is in guardqueue to balance the teams.
+sm_ratio_balance_guard - Mode to choose a guard to be switch to T on balance the teams. 1 = Last In First Out / 0 = Random Guard
+sm_ratio_balance_warden - Prevent warden & deputy to be switch to T on balance the teams. Could result in unbalanced teams
 sm_ratio_join_mode - 0 - instandly join ct/queue, no confirmation / 1 - confirm rules / 2 - Qualification questions
 sm_ratio_questions - How many question a player have to answer before join ct/queue. need sm_ratio_join_mode 2
 sm_ratio_force_t 0 - disabled, 1 - force player on connect to join T side
