@@ -16,7 +16,7 @@ set your own custom command. take a look at "sm_freeday_cmds"
 ```
 sm_freeday_version - Shows the version of the SourceMod plugin MyJailbreak - freeday
 sm_freeday_enable: 0 - disabled, 1 - enable the freeday plugin. Default 1
-sm_freeday_cmds: Set your custom chat command for Event voting. no need for sm_ or ! . Default "fd" results in !fd /fd & sm_fd
+sm_freeday_cmds: Set your custom chat commands for !freeday(no 'sm_'/'!')(seperate with comma ',')(max. 12 commands)
 sm_freeday_setw: 0 - disabled, 1 - allow warden to set next round freeday. Default 1
 sm_freeday_seta: 0 - disabled, 1 - allow Admin to set next round freeday round. Default 1
 sm_freeday_flag: Set flag for admin/vip to set this Event Day. Default g
