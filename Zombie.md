@@ -8,14 +8,14 @@ Zombies freezed for 35sec (default) so T can hide &/or climb. Zombies got wallha
 sm_zombie - Allows players to vote for a Zombie 
 sm_setzombie - Allows the Admin or warden to set Zombie as next round
 ```
-set your own custom command. take a look at "sm_zombie_cmd"
+set your own custom command. take a look at "sm_zombie_cmds"
 
 
 **ConVars**
 
 ```
 sm_zombie_version - Shows the version of the SourceMod plugin MyJailbreak - Zombie
-sm_zombie_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "zd" results in !zd /zd & sm_zd
+sm_zombie_cmds: Set your custom chat command for Event voting(!zombie (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 sm_zombie_setw: 0 - disabled, 1 - allow warden to set next round zombie. Default 1
 sm_zombie_seta: 0 - disabled, 1 - allow Admin to set next round zombie round. Default 1
 sm_zombie_flag: Set flag for admin/vip to set this Event Day. Default g
@@ -27,8 +27,10 @@ sm_zombie_allow_lr - enable, Last Request on last round
 sm_zombie_roundtime - Roundtime for a single zombie round in minutes. Default 5
 sm_zombie_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
 sm_zombie_freezetime - Time in seconds Zombies freezed. Default 35
-sm_zombie_glow: 0 - disabled, 1 - enable Glow effect for humans", _, true,  0.0, true, 1.0);
-sm_zombie_glow_mode: 1 - human contours with wallhack for zombies, 2 - human glow effect without wallhack for zombiessm_zombie_hp: HP the Zombies got on Spawn. Default 8500
+sm_zombie_glow: 0 - disabled, 1 - enable Glow effect for humans
+sm_zombie_glow_mode: 1 - human contours with wallhack for zombies, 2 - human glow effect without wallhack for zombies
+sm_zombie_hp: HP the Zombies got on Spawn. Default 4000
+sm_zombie_zombie_hp_extra - HP the zombie get additional per extra human. Default 1000
 sm_zombie_human_hp: HP the Humans got on Spawn. Default 65
 sm_zombie_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_zombie_cooldown_day - Rounds until event can be started again. Default 3
