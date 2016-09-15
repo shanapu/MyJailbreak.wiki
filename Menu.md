@@ -4,12 +4,12 @@ It will show different menus for Terrorists, Counter-Terrorists, admin & warden.
 **Commands**
 
 ```
-sm_menu / sm_menus - opens the menu depends on players team/rank
-sm_days / sm_eventdays - open a vote EventDays menu for player
-sm_setdays / sm_seteventdays - open a set EventDays menu for warden or admins
-sm_voteday / sm_votedays / sm_voteeventdays - opens/start the vote a eventday menu for all player
+sm_menu - opens the menu depends on players team/rank
+sm_eventdays - open a vote EventDays menu for player
+sm_setdays - open a set EventDays menu for warden or admins
+sm_voteday - opens/start the vote a eventday menu for all player
  
-set your own custom command. take a look at "sm_menu_cmd"
+set your own custom command. take a look at "sm_menu_cmds_***"
 ```
 
 **ConVars**
@@ -30,6 +30,11 @@ sm_menu_voteday_warden - 0 - disabled, 1 - allow warden to start a voting
 sm_menu_voteday_admin - 0 - disabled, 1 - allow admin/vip  to start a voting
 sm_menu_voteday_cooldown_day" - Rounds cooldown after a voting until voting can be start again
 sm_menu_voteday_cooldown_start - Rounds until voting can be start after mapchange.
+
+sm_menu_cmds_menu - Set your custom chat command for open menu(!menu (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default panel, menus, m
+sm_menu_cmds_days - Set your custom chat command for open menu(!eventdays (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default days, day, ed
+sm_menu_cmds_setday - Set your custom chat command for open menu(!menu (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default sd, setdays
+sm_menu_cmds_voting - Set your custom chat command for open menu(!menu (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default vd, votedays
 ```
 
 **Menu Structure**
@@ -42,6 +47,7 @@ Warden Menu (Mute Menu missing on picture)
 * Weapon Menu
 * Open Cells
 * Close Cells
+* Set deputy
 * Countdown
     *    Beginn a Start Countdown
     *    Beginn a Stop Countdown
@@ -54,7 +60,6 @@ Warden Menu (Mute Menu missing on picture)
         *    2 Minutes
         *    3 Minutes
         *    5 Minutes
-
 * Count nearby prisoner
 * Give player freeday
 * Mark/Unmark rebel
@@ -79,9 +84,9 @@ Warden Menu (Mute Menu missing on picture)
     *    Cowboy
     *    Freeday
 * Toggle Bullet sparks
-* Drawer Menu
-    *    Enable Drawer for terrors
-    *    Disable Drawer
+* Painter Menu
+    *    Enable Painter for terrors
+    *    Disable Painter
     *    Rainbow
     *    White
     *    Red
@@ -101,6 +106,7 @@ Warden Menu (Mute Menu missing on picture)
     *    Cyan
     *    Magenta
     *    Orange
+* Extend round time
 * Mute Menu
     *    Mute a Terrorists
     *    Unute a Terrorists
@@ -112,6 +118,67 @@ Warden Menu (Mute Menu missing on picture)
         *    Yes
         *    No
 * Leave warden
+* Rules
+
+
+***DeputyMenu***
+
+* Weapon Menu
+* Open Cells
+* Close Cells
+* Countdown
+    *    Beginn a Start Countdown
+    *    Beginn a Stop Countdown
+    *    Set a Start/Stop Countdown
+        *    15 seconds
+        *    30 seconds
+        *    45 seconds
+        *    1 Minute
+        *    1 Minute 30 seconds
+        *    2 Minutes
+        *    3 Minutes
+        *    5 Minutes
+* Count nearby prisoner
+* Give player freeday
+* Mark/Unmark rebel
+* TeamGames Menu (if installed)
+* TeamGames Games (if installed)
+* Math Quiz
+* Toggle Bullet sparks
+* Painter Menu
+    *    Enable Painter for terrors
+    *    Disable Painter
+    *    Rainbow
+    *    White
+    *    Red
+    *    Green
+    *    Blue
+    *    Yellow
+    *    Cyan
+    *    Magenta
+    *    Orange
+* Laser Pointer Menu
+    *    Rainbow
+    *    White
+    *    Red
+    *    Green
+    *    Blue
+    *    Yellow
+    *    Cyan
+    *    Magenta
+    *    Orange
+* Extend round time
+* Mute Menu
+    *    Mute a Terrorists
+    *    Unute a Terrorists
+* Checkplayer
+* Toggle Friendly Fire
+* Toggle No Block
+* Kill a random Player
+    *    Are you sure?
+        *    Yes
+        *    No
+* Leave deputy
 * Rules
 
 
