@@ -2,7 +2,7 @@
 
 *  [**Warden**](https://github.com/shanapu/MyJailbreak/wiki/Warden) - set/become warden,vote retire warden, model, icon, open cells,gun plant prevention, handcuffs, laser pointer, drawer, set marker/quiz/EventDays/countdown/FF/nobock/mute...
 *  [**Request**](https://github.com/shanapu/MyJailbreak/wiki/Request) - terror requests. refuse a game, request Capitulation/Pardon, healing or repeating, report freekill
-*  [**Last Guard Rule**](https://github.com/shanapu/MyJailbreak/wiki/LastGuardRule) - When Last Guard Rule is set the last CT get more HP and all terrors become rebel
+*  [**Last Guard Rule**](https://github.com/shanapu/MyJailbreak/wiki/Last-Guard-Rule) - When Last Guard Rule is set the last CT get more HP and all terrors become rebel
 *  [**Menu**](https://github.com/shanapu/MyJailbreak/wiki/Menu) - player menus for T, CT, warden & admin
 *  [**Weapons**](https://github.com/shanapu/MyJailbreak/wiki/Weapons) - weapon menus for CT &/or T(in event round)
 *  [**PlayerTags**](https://github.com/shanapu/MyJailbreak/wiki/Playertags) - add player tags for T, T.Admin, CT, CT.Admin, W, WA.Admin in chat &/or stats
