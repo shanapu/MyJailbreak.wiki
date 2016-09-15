@@ -8,7 +8,7 @@ On Round start cells open everybody got a zeus & knife. On kill you get a new ze
 sm_zeus - Allows players to vote for a zeus round
 sm_setzeus - Allows the Admin or warden to set zeus as next round
 ```
-set your own custom command. take a look at "sm_zeus_cmd"
+set your own custom command. take a look at "sm_zeus_cmds_***"
 
 
 **ConVars**
@@ -16,7 +16,6 @@ set your own custom command. take a look at "sm_zeus_cmd"
 ```
 sm_zeus_version - Shows the version of the SourceMod plugin MyJailbreak - zeus
 sm_zeus_enable: 0 - disabled, 1 - enable the zeus plugin. Default 1
-sm_zeus_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "taser" results in !taser /taser & sm_taser
 sm_zeus_setw: 0 - disabled, 1 - allow warden to set next round zeus. Default 1
 sm_zeus_seta: 0 - disabled, 1 - allow Admin to set next round zeus round. Default 1
 sm_zeus_flag: Set flag for admin/vip to set this Event Day. Default g
@@ -29,10 +28,13 @@ sm_zeus_beacon_time - Time in seconds until the beacon turned on (set to 0 to di
 sm_zeus_trucetime - Time in seconds damage is disbaled. Default 15
 sm_zeus_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_zeus_cooldown_day - Rounds until event can be started again. Default 3
+sm_zeus_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set zeus round
 sm_zeus_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
 sm_zeus_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
 sm_zeus_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_zeus_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+sm_zeus_cmds_vote - Set your custom chat command for Event voting(!zeus (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default taser
+sm_zeus_cmds_set - Set your custom chat command for set Event(!setzeus (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default szeus, staser
 ```
 
 **Files**
