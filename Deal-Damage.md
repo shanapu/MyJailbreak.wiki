@@ -7,7 +7,7 @@ On Round start cells open everybody got godmode. Damage will be shown in mid of 
 sm_dealdamage - Allows players to vote for a dealdamage 
 sm_setdealdamage - Allows the Admin or warden to set dealdamage as next round
   
-set your own custom command. take a look at "sm_dealdamage_cmd"
+set your own custom command. take a look at "sm_dealdamage_cmds_***"
 ```
 
 **ConVars**
@@ -16,7 +16,6 @@ set your own custom command. take a look at "sm_dealdamage_cmd"
 sm_setdealdamage: Allows the Admin or Warden to set dealdamage as next round
 sm_dealdamage: Allows players to vote for a dealdamage
 sm_dealdamage_enable: 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin. Default 1
-sm_dealdamage_cmd: Set your custom chat command for Event voting. no need for sm_ or ! Default "dd" results in !dd /dd sm_dd
 sm_dealdamage_warden: 0 - disabled, 1 - allow warden to set dealdamage round. Default 1
 sm_dealdamage_admin: 0 - disabled, 1 - allow admin/vip to set dealdamage round. Default 1
 sm_dealdamage_flag: Set flag for admin/vip to set this Event Day. Default g
@@ -30,12 +29,16 @@ sm_dealdamage_rounds: Rounds to play in a row. Default 2
 sm_dealdamage_roundtime: Round time in minutes for a single dealdamage round. Default 2
 sm_dealdamage_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
 sm_dealdamage_trucetime: Time in seconds players can't deal damage. Default 15
-sm_dealdamage_cooldown_day", "3", "Rounds cooldown after a event until event can be start again. Default 3
-sm_dealdamage_cooldown_start", "3", "Rounds until event can be start after mapchange. Default 3
+sm_dealdamage_cooldown_day - Rounds cooldown after a event until event can be start again. Default 3
+sm_dealdamage_cooldown_start - Rounds until event can be start after mapchange. Default 3
+sm_dealdamage_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set dealdamage round
 sm_dealdamage_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
 sm_dealdamage_sounds_start: Path to the soundfile which should be played for a start. Default "music/MyJailbreak/start.mp3"
 sm_dealdamage_overlays_enable: 0 - disabled, 1 - enable overlays. Default 1
 sm_dealdamage_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+
+sm_dealdamage_cmds_vote - Set your custom chat command for Event voting(!dealdamage (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default dd, damage, deal
+sm_dealdamage_cmds_set - Set your custom chat command for set Event(!setdealdamage (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default sdd, sdeal, sdamage
 ```
 
 ![](http://shanapu.de/myjb/deal.jpg)
