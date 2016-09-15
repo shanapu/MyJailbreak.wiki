@@ -32,7 +32,6 @@ sm_duckhunt_hunter_hp - HP the hunters got on Spawn
 sm_duckhunt_hunter_hp_extra - HP the Hunter get additional per extra duck
 sm_duckhunt_chicken_hp - HP the chicken got on Spawn
 sm_duckhunt_trucetime - Time in seconds until cells open / players can't deal damage
-	
 sm_duckhunt_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_duckhunt_cooldown_day - Rounds until event can be started again. Default 3
 sm_duckhunt_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
