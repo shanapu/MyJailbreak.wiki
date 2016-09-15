@@ -5,12 +5,12 @@ You can choose between automatic when there is only one CT alive, or T can start
 ```
 sm_lastguard - Allows terrors to vote and last CT to set Last Guard Rule
    
-set your own custom command. take a look at "sm_lastguard_cmd"
+set your own custom command. take a look at "sm_lastguard_cmds"
 ```
 **ConVars**
 ```
 sm_lastguard_enable: 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
-sm_lastguard_cmd: Set your custom chat command for Last Guard Rule. no need for sm_ or !. Default "lg" results in !lg /lg & sm_lg
+sm_lastguard_cmds: - Set your custom chat command for Last Guard Rule(!lastguard (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default lg, lgr, lastguardrule
 sm_lastguard_ct: 0 - disabled, 1 - allow last CT to set Last Guard Rule
 sm_lastguard_vote: 0 - disabled, 1 - allow alive player to vote for Last Guard Rule
 sm_lastguard_auto: 0 - disabled, 1 - Last Guard Rule will start automatic if there is only 1 ct. Disables sm_lastguard_vote & sm_lastguard_ct
