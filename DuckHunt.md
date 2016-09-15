@@ -8,7 +8,7 @@ sm_duckhunt - Allows players to vote for a duckhunt
 sm_setduckhunt - Allows the Admin or warden to set duckhunt as next round
 +drop (drop weapon) - toggle fly and walk for ducks when sm_duckhunt_flymode 1
   
-set your own custom command. take a look at "sm_duckhunt_cmds"
+set your own custom command. take a look at "sm_duckhunt_cmds_***"
 ```
 
 **ConVars**
