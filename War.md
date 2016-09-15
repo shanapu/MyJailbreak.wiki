@@ -29,6 +29,7 @@ sm_war_freezetime- Time in seconds Ts are freezed. time to hide on map for CT (n
 sm_war_trucetime - Time in seconds after freezetime damage is disbaled. Default 30
 sm_war_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_war_cooldown_day - Rounds until event can be started again. Default 3
+sm_war_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set war round
 sm_war_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
 sm_war_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
 sm_war_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
