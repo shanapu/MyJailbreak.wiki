@@ -39,7 +39,7 @@ sm_menu_cmds_voting - Set your custom chat command for open menu(!menu (no 'sm_'
 **Menu Structure**
 
 ![](http://shanapu.de/myjb/menu.png)    
-Warden Menu (Mute Menu missing on picture)
+Warden Menu (picture not uptodate)
 
 ***WardenMenu***
 
