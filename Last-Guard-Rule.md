@@ -5,7 +5,7 @@ You can choose between automatic when there is only one CT alive, or T can start
 ```
 sm_lastguard - Allows terrors to vote and last CT to set Last Guard Rule
    
-set your own custom command. take a look at "sm_lastguard_cmds"
+set your own custom commands. take a look at "sm_lastguard_cmds"
 ```
 **ConVars**
 ```
