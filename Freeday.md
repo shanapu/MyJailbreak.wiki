@@ -8,7 +8,7 @@ On Round start cells open for freeday and enabled damage (Default).
 sm_freeday - Allows players to vote for a freeday 
 sm_setfreeday - Allows the Admin or warden to set freeday as next round
   
-set your own custom command. take a look at "sm_freeday_cmds"
+set your own custom command. take a look at "sm_freeday_cmds_***"
 ```
 
 **ConVars**
@@ -16,7 +16,6 @@ set your own custom command. take a look at "sm_freeday_cmds"
 ```
 sm_freeday_version - Shows the version of the SourceMod plugin MyJailbreak - freeday
 sm_freeday_enable: 0 - disabled, 1 - enable the freeday plugin. Default 1
-sm_freeday_cmds: Set your custom chat commands for !freeday(no 'sm_'/'!')(seperate with comma ',')(max. 12 commands)
 sm_freeday_setw: 0 - disabled, 1 - allow warden to set next round freeday. Default 1
 sm_freeday_seta: 0 - disabled, 1 - allow Admin to set next round freeday round. Default 1
 sm_freeday_flag: Set flag for admin/vip to set this Event Day. Default g
@@ -28,6 +27,9 @@ sm_freeday_roundtime - Roundtime for a single freeday round in minutes (not on s
 sm_freeday_firstround - auto freeday first round after mapstart. Default 1
 sm_freeday_damage: 0 - disabled, 1 - enable damage on freedays. Default 1
 sm_freeday_cooldown_day - Rounds until event can be started again. Default 0
+
+sm_freeday_cmds_vote - Set your custom chat command for Event voting(!freeday (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default fd, free
+sm_freeday_cmds_set - Set your custom chat command for set Event(!setfreeday (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default sfreeday, sfd
 ```
 
 **Files**
