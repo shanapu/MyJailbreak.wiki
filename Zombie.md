@@ -8,14 +8,13 @@ Zombies freezed for 35sec (default) so T can hide &/or climb. Zombies got wallha
 sm_zombie - Allows players to vote for a Zombie 
 sm_setzombie - Allows the Admin or warden to set Zombie as next round
 ```
-set your own custom command. take a look at "sm_zombie_cmds"
+set your own custom command. take a look at "sm_zombie_cmds_***"
 
 
 **ConVars**
 
 ```
 sm_zombie_version - Shows the version of the SourceMod plugin MyJailbreak - Zombie
-sm_zombie_cmds: Set your custom chat command for Event voting(!zombie (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 sm_zombie_setw: 0 - disabled, 1 - allow warden to set next round zombie. Default 1
 sm_zombie_seta: 0 - disabled, 1 - allow Admin to set next round zombie round. Default 1
 sm_zombie_flag: Set flag for admin/vip to set this Event Day. Default g
@@ -34,11 +33,15 @@ sm_zombie_zombie_hp_extra - HP the zombie get additional per extra human. Defaul
 sm_zombie_human_hp: HP the Humans got on Spawn. Default 65
 sm_zombie_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_zombie_cooldown_day - Rounds until event can be started again. Default 3
+sm_zombie_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set zombie round
 sm_zombie_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
 sm_zombie_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/zombie.mp3"
 sm_zombie_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_zombie_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/zombie"
 sm_zombie_model: Path to the model for zombies. Default "models/player/custom_player/zombie/revenant/revenant_v2.mdl"
+
+sm_zombie_cmds_vote - Set your custom chat command for Event voting(!zombie (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default zd, zomb, z
+sm_zombie_cmds_set - Set your custom chat command for set Event(!setzombie (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default sz, szd, szombie
 ```
 
 ![](http://shanapu.de/myjb/zombie-2.jpg )![](http://shanapu.de/myjb/zombie-1.jpg )
