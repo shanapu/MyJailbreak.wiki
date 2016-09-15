@@ -10,7 +10,7 @@ sm_setsuicidebomber - Allows the Admin or warden to set Suicide Bomber as next r
 sm_sprint - Start sprinting!
 sm_makeboom - Suicide with bomb.
 ```  
-set your own custom command. take a look at "sm_suicidebomber_cmd"
+set your own custom command. take a look at "sm_suicidebomber_cmds_***"
 
 
 **ConVars**
@@ -18,7 +18,6 @@ set your own custom command. take a look at "sm_suicidebomber_cmd"
 ```
 sm_suicidebomber_version - Shows the version of the SourceMod plugin MyJailbreak - Suicide Bomber
 sm_suicidebomber_enable: 0 - disabled, 1 - enable the plugin. Default 1
-sm_suicidebomber_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "suicide" results in !suicide /suicide & sm_suicide
 sm_suicidebomber_setw: 0 - disabled, 1 - allow warden to set next round ffa. Default 1
 sm_suicidebomber_seta: 0 - disabled, 1 - allow Admin to set next round ffa round. Default 1
 sm_suicidebomber_flag: Set flag for admin/vip to set this Event Day. Default g
@@ -37,12 +36,16 @@ sm_suicidebomber_beacon_time - Time in seconds until the beacon turned on (set t
 sm_suicidebomber_hidetime - Time to hide. Default 20
 sm_suicidebomber_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_suicidebomber_cooldown_day - Rounds until event can be started again. Default 3
+sm_suicidebomber_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set suicide round
 sm_suicidebomber_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
 sm_suicidebomber_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
 sm_suicidebomber_sounds_suicidebomber - Path to the soundfile which should be played on activate bomb. Default "music/MyJailbreak/suicidebomber.mp3"
 sm_suicidebomber_sounds_boom - Path to the soundfile which should be played on detonation. Default "music/MyJailbreak/boom.mp3"
 sm_suicidebomber_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_suicidebomber_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+
+sm_suicidebomber_cmds_vote - Set your custom chat commands for Event voting(!suicidebomber (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default suicide, jihad, bomber
+sm_suicidebomber_cmds_set - Set your custom chat commands for set Event(!setsuicidebomber (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default ssuicidebomber, ssuicide, sbomber, sjihad, setjihad
 ```
 
 **Files**
