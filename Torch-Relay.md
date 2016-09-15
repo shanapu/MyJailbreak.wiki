@@ -6,13 +6,12 @@ On Round start after 10 sec (default) one random player gets burned. he got more
 sm_torch - Allows players to vote for a torch 
 sm_settorch - Allows the Admin or warden to set torch as next round
 ```
-set your own custom command. take a look at "sm_torch_cmd"
+set your own custom command. take a look at "sm_torch_cmds_***"
 
 **ConVars**
 ```
 sm_torch_version - Shows the version of the SourceMod plugin MyJailbreak - torch
 sm_torch_enable: 0 - disabled, 1 - enable the torch plugin. Default 1
-sm_torch_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "knife" results in !knife /knife & sm_knife
 sm_torch_setw: 0 - disabled, 1 - allow warden to set next round torch. Default 1
 sm_torch_seta: 0 - disabled, 1 - allow Admin to set next round torch round. Default 1
 sm_torch_flag: Set flag for admin/vip to set this Event Day. Default g
@@ -23,6 +22,7 @@ sm_torch_roundtime - Roundtime for a single torch round in minutes. Default 5
 sm_torch_trucetime - Time in seconds damage is disbaled. Default 15
 sm_torch_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_torch_cooldown_day - Rounds until event can be started again. Default 3
+sm_torch_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set torch round
 sm_torch_overlays_enable: 0 - disabled, 1 - enable  overlays. Default 1
 sm_torch_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 sm_torch_trucetime: Time in seconds players can't deal damage. Default 10
@@ -37,6 +37,9 @@ sm_torch_sprint_button: 0 - disabled, 1 - enable +use button support. Default 1
 sm_torch_sprint_cooldown: Time in seconds the player must wait for the next sprint. Default 10
 sm_torch_sprint_speed: Ratio for how fast the player will sprint. Default 1.25
 sm_torch_sprint_time: Time in seconds the player will sprint. Default 3.0
+
+sm_torch_cmds_vote - Set your custom chat command for Event voting(!torch (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default tor
+sm_torch_cmds_set - Set your custom chat command for set Event(!settorch (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default stor storch
 ```
 
 **Files**
