@@ -10,14 +10,13 @@ sm_catch - Allows players to vote for a catch
 sm_setcatch - Allows the Admin or warden to set catch as next round
 sm_sprint - Start sprinting!
   
-set your own custom command. take a look at "sm_catch_cmds"
+set your own custom command. take a look at "sm_catch_cmds_***"
 ```
 
 **ConVars**
 
 ```
 sm_catch_version - Shows the version of the SourceMod plugin MyJailbreak - catch
-sm_catch_cmds: Set your custom chat commands for !catch(no 'sm_'/'!')(seperate with comma ',')(max. 12 commands)
 sm_catch_setw: 0 - disabled, 1 - allow warden to set next round ffa. Default 1
 sm_catch_seta: 0 - disabled, 1 - allow Admin to set next round ffa round. Default 1
 sm_catch_flag: Set flag for admin/vip to set this Event Day. Default g
@@ -39,12 +38,16 @@ sm_catch_sprint_time: Time in seconds the player will sprint. Default 3.5
 sm_catch_roundtime - Roundtime for a single catch round in minutes. Default 5
 sm_catch_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_catch_cooldown_day - Rounds until event can be started again. Default 3
+sm_catch_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set catch round
 sm_catch_overlays_enable: 0 - disabled, 1 - enable freezed overlays. Default 1
 sm_catch_stayoverlay: 0 - overlays will removed after 3sec. , 1 - overlays will stay until unfreeze. Default 1
 sm_catch_overlayfreeze_path: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/freeze"
 sm_catch_sounds_enable: 0 - disabled, 1 - enable un/-Freeze sounds. Default 1
 sm_catch_sounds_freeze: Path to the soundfile which should be played on freeze. Default "music/MyJailbreak/freeze.mp3"
 sm_catch_sounds_unfreeze: Path to the soundfile which should be played on unfreeze. Default "music/MyJailbreak/unfreeze.mp3"
+
+sm_catch_cmds_vote - Set your custom chat command for Event voting(!catch (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default cat, catchfreeze
+sm_catch_cmds_set - Set your custom chat command for set Event(!setcatch (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default  Default
 ```
 
 **Files**
