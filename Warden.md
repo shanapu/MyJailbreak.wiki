@@ -43,7 +43,7 @@ sm_math - Allows the warden to start a MathQuiz. Show player with first right An
 sm_wmute - Allows the warden to mute a terrorist
 sm_wunmute - Allows the warden to unmute a muted terrorist
 sm_markrebel - Allows Warden to mark/unmark prisoner as rebel
-sm_count - Allows Warden to count the prisoners in his radius
+sm_count - Allows Warden to count the prisoners in his field of view
 ```
 set your own custom command. take a look at "sm_warden_cmds_FEATURENAME"
   
