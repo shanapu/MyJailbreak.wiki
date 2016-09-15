@@ -1,3 +1,5 @@
+maybe some missing. the wikipage for each plugin are uptodate
+
 # Console Variables
 
 * sm_warden_version - Shows the version of the SourceMod plugin MyJailbreak warden
