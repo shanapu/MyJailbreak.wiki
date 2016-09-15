@@ -7,7 +7,7 @@ On Round start cells open everybody KnifeOnly with thirdperson, low gravity(Defa
 sm_knifefight - Allows players to vote for a knifefight 
 sm_setknifefight - Allows the Admin or warden to set knifefight as next round
 ```
-set your own custom command. take a look at "sm_knifefight_cmd"
+set your own custom command. take a look at "sm_knifefight_cmds_***"
 
 
 **ConVars**
@@ -15,7 +15,6 @@ set your own custom command. take a look at "sm_knifefight_cmd"
 ```
 sm_knifefight_version - Shows the version of the SourceMod plugin MyJailbreak - knifefight
 sm_knifefight_enable: 0 - disabled, 1 - enable the knifefight plugin. Default 1
-sm_knifefight_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "knife" results in !knife /knife & sm_knife
 sm_knifefight_setw: 0 - disabled, 1 - allow warden to set next round knifefight. Default 1
 sm_knifefight_seta: 0 - disabled, 1 - allow Admin to set next round knifefight round. Default 1
 sm_knifefight_flag: Set flag for admin/vip to set this Event Day. Default g
@@ -32,10 +31,14 @@ sm_knifefight_roundtime - Roundtime for a single knifefight round in minutes. De
 sm_knifefight_trucetime - Time in seconds damage is disbaled. Default 15
 sm_knifefight_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_knifefight_cooldown_day - Rounds until event can be started again. Default 3
+sm_knifefight_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set knife fight round
 sm_knifefight_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
 sm_knifefight_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
 sm_knifefight_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_knifefight_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+
+sm_knifefight_cmds_vote - Set your custom chat command for Event voting(!knifefight (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default knifeday
+sm_knifefight_cmds_set - Set your custom chat command for set Event(!setknifefight (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default sknifefight, sknife
 ```
 
 **Files**
