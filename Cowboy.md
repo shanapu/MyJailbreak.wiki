@@ -7,14 +7,13 @@ On Round start cells open everybody got revolver or dual barettas. Nodamage time
 sm_cowboy - Allows players to vote for a cowboy
 sm_setcowboy - Allows the Admin or warden to set cowboy as next round
   
-set your own custom command. take a look at "sm_cowboy_cmd"
+set your own custom command. take a look at "sm_cowboy_cmds_***"
 ```
 
 **ConVars**
 
 ```
 sm_cowboy_version - Shows the version of the SourceMod plugin MyJailbreak - cowboy
-sm_cowboy_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "scope" results in !scope /scope & sm_scope
 sm_cowboy_enable: 0 - disabled, 1 - enable the cowboy plugin. Default 1
 sm_cowboy_setw: 0 - disabled, 1 - allow warden to set next round cowboy. Default 1
 sm_cowboy_seta: 0 - disabled, 1 - allow Admin to set next round cowboy round. Default 1
@@ -32,11 +31,15 @@ sm_cowboy_beacon_time - Time in seconds until the beacon turned on (set to 0 to 
 sm_cowboy_trucetime - Time in seconds damage is disbaled. Default 15
 sm_cowboy_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_cowboy_cooldown_day - Rounds until event can be started again. Default 3
+sm_cowboy_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set cowboy round
 sm_cowboy_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
 sm_cowboy_sounds_bling: 0 - disabled, 1 - enable  bling hitsound sounds like tf2. Default 1
 sm_cowboy_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/Yeehaw.mp3"
 sm_cowboy_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_cowboy_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+
+sm_cowboy_cmds_vote - Set your custom chat command for Event voting(!cowboy (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default cow
+sm_cowboy_cmds_set - Set your custom chat command for set Event (!setcowboy (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default scow, setcow
 ```
 
 **Files**
