@@ -8,14 +8,13 @@ Or on Round start Ts spawn in open cells with weapons and weaponmenu. No Freeze/
 sm_war - Allows players to vote for a war
 sm_setwar - Allows the Admin or warden to set a war for next rounds
 ```
-set your own custom command. take a look at "sm_war_cmd"
+set your own custom command. take a look at "sm_war_cmds_***"
 
 
 **ConVars**
 
 ```
 sm_war_version - Shows the version of the SourceMod plugin MyJailbreak - War
-sm_war_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "TDM" results in !TDM /TDM & sm_TDM
 sm_war_enable: 0 - disabled, 1 - enable the war plugin. Default 1
 sm_war_setw: 0 - disabled, 1 - allow warden to set next round war. Default 1
 sm_war_seta: 0 - disabled, 1 - allow Admin to set next round war round. Default 1
@@ -34,6 +33,8 @@ sm_war_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
 sm_war_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
 sm_war_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_war_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+sm_war_cmds_vote - Set your custom chat command for Event voting(!war (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+sm_war_cmds_set - Set your custom chat command for set Event(!setwar (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 ```
 
 **Files**
