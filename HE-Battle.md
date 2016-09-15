@@ -8,7 +8,7 @@ On Round start cells open everybody got HE grenate with low gravity(Default) and
 sm_hebattle - Allows players to vote for a hebattle
 sm_sethebattle - Allows the Admin or warden to set hebattle as next round
 ```
-set your own custom command. take a look at "sm_hebattle_cmd"
+set your own custom command. take a look at "sm_hebattle_cmds_***"
 
 
 **ConVars**
@@ -16,7 +16,6 @@ set your own custom command. take a look at "sm_hebattle_cmd"
 ```
 sm_hebattle_version - Shows the version of the SourceMod plugin MyJailbreak - hebattle
 sm_hebattle_enable: 0 - disabled, 1 - enable the hebattle plugin. Default 1
-sm_hebattle_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "he" results in !he /he & sm_he
 sm_hebattle_setw: 0 - disabled, 1 - allow warden to set next round HEbattle. Default 1
 sm_hebattle_seta: 0 - disabled, 1 - allow Admin to set next round HEbattle round. Default 1
 sm_hebattle_flag: Set flag for admin/vip to set this Event Day. Default g
@@ -32,10 +31,14 @@ sm_hebattle_beacon_time - Time in seconds until the beacon turned on (set to 0 t
 sm_hebattle_trucetime - Time in seconds damage is disbaled. Default 15
 sm_hebattle_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_hebattle_cooldown_day - Rounds until event can be started again. Default 3
+sm_hebattle_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set hebattle round
 sm_hebattle_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
 sm_hebattle_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
 sm_hebattle_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_hebattle_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+
+sm_hebattle__cmds_vote: Set your custom chat command for Event voting(!hebattle_ (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default he, heb
+sm_hebattle__cmds_set: Set your custom chat command for set Event(!sethebattle_ (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default shebattle, she
 ```
 
 **Files**
