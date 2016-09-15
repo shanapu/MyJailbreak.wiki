@@ -15,7 +15,6 @@ set your own custom command. take a look at "sm_noscope_cmd"
 
 ```
 sm_noscope_version - Shows the version of the SourceMod plugin MyJailbreak - noscope
-sm_noscope_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "scope" results in !scope /scope & sm_scope
 sm_noscope_enable: 0 - disabled, 1 - enable the noscope plugin. Default 1
 sm_noscope_setw: 0 - disabled, 1 - allow warden to set next round noscope. Default 1
 sm_noscope_seta: 0 - disabled, 1 - allow Admin to set next round noscope round. Default 1
@@ -33,10 +32,14 @@ sm_noscope_beacon_time - Time in seconds until the beacon turned on (set to 0 to
 sm_noscope_trucetime - Time in seconds damage is disbaled. Default 15
 sm_noscope_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_noscope_cooldown_day - Rounds until event can be started again. Default 3
+sm_noscope_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set no scope round
 sm_noscope_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
 sm_noscope_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
 sm_noscope_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_noscope_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+
+sm_noscope_cmds_vote - Set your custom chat command for Event voting(!noscope (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default scope, ns
+sm_noscope_cmds_set - Set your custom chat command for set Event(!setnoscope (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default sscope, sns
 ```
 
 **Files**
