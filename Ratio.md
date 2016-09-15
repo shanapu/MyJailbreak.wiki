@@ -16,6 +16,9 @@ sm_ratio - Allows the admin toggle the ratio check and player to see if ratio is
 set your own custom command. take a look at "sm_ratio_cmds_FEATURENAME"
 
 **AdminCommands // ADMFLAG_GENERIC**  
+```
+sm_removequeue- Allows the admin to remove player from queue to CT.
+```
 
 **ConVars**
 
