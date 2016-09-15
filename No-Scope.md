@@ -8,7 +8,7 @@ On Round start cells open everybody got sniper rifle with noscope and low gravit
 sm_noscope - Allows players to vote for a noscope
 sm_setnoscope - Allows the Admin or warden to set noscope as next round
 ```
-set your own custom command. take a look at "sm_noscope_cmd"
+set your own custom command. take a look at "sm_noscope_cmds_***"
 
 
 **ConVars**
