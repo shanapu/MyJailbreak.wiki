@@ -17,7 +17,6 @@ set your own custom command. take a look at "sm_menu_cmds_***"
 ```
 sm_menu_version - Shows the version of the SourceMod plugin MyJailbreak - Menu
 sm_menu_enable: 0 - disabled, 1 - enable Jailbreak menu
-sm_menu_cmd: Set your custom chat command for Last Guard Rule. no need for sm_ or !. Default "panel" results in !panel /panel & sm_panel
 sm_menu_ct: 0 - disabled, 1 - enable Jailbreak menu for CT
 sm_menu_t: 0 - disabled, 1 - enable Jailbreak menu for Terrorists
 sm_menu_warden: disabled, 1 - enable Jailbreak menu for warden
