@@ -37,8 +37,8 @@ sm_hebattle_sounds_start: Path to the soundfile which should be played on start.
 sm_hebattle_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_hebattle_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
 
-sm_hebattle__cmds_vote: Set your custom chat command for Event voting(!hebattle_ (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default he, heb
-sm_hebattle__cmds_set: Set your custom chat command for set Event(!sethebattle_ (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default shebattle, she
+sm_hebattle_cmds_vote: Set your custom chat command for Event voting(!hebattle_ (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default he, heb
+sm_hebattle_cmds_set: Set your custom chat command for set Event(!sethebattle_ (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default shebattle, she
 ```
 
 **Files**
