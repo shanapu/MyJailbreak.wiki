@@ -8,14 +8,13 @@ When CT unfreezed (30sec. default) Ts get freezed (default).
 sm_hide - Allows players to vote for a hide
 sm_sethide - Allows the Admin or warden to set hide as next round
 ```
-set your own custom command. take a look at "sm_hide_cmd"
+set your own custom command. take a look at "sm_hide_cmds_***"
 
 
 **ConVars**
 
 ```
 sm_hide_version - Shows the version of the SourceMod plugin MyJailbreak - hide
-sm_hide_cmd: Set your custom chat command for Event voting. no need for sm_ or ! . Default "seek" results in !seek /seek & sm_seek
 sm_hide_setw: 0 - disabled, 1 - allow warden to set next round ffa. Default 1
 sm_hide_seta: 0 - disabled, 1 - allow Admin to set next round ffa round. Default 1
 sm_hide_flag: Set flag for admin/vip to set this Event Day. Default g
@@ -29,10 +28,14 @@ sm_hide_freezehider: 0 - disabled, 1 - enable freeze hider when hidetime gone. D
 sm_hide_tagrenades: how many tagrenades a guard have? Default 3
 sm_hide_cooldown_start - Rounds until event can be start after mapchange. Default 3
 sm_hide_cooldown_day - Rounds until event can be started again. Default 3
+sm_hide_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set hide round
 sm_hide_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
 sm_hide_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
 sm_hide_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
 sm_hide_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+
+sm_hide_cmds_vote - Set your custom chat command for Event voting(!hide (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+sm_hide_cmds_set - Set your custom chat command for set Event(!hide (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 ```
 
 **Files**
