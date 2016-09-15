@@ -13,8 +13,6 @@ set your own custom command. take a look at "sm_dealdamage_cmds_***"
 **ConVars**
 
 ```
-sm_setdealdamage: Allows the Admin or Warden to set dealdamage as next round
-sm_dealdamage: Allows players to vote for a dealdamage
 sm_dealdamage_enable: 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin. Default 1
 sm_dealdamage_warden: 0 - disabled, 1 - allow warden to set dealdamage round. Default 1
 sm_dealdamage_admin: 0 - disabled, 1 - allow admin/vip to set dealdamage round. Default 1
