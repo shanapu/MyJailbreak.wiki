@@ -3,6 +3,8 @@ Supports priority queue to allow players with a certain flag to skip all players
 If wanted the player has to accept a agreement or answer a some questions before join the queue.  
 Force Player to join T on connect. Bypass for admins/VIPs.  
 Can be used with CTBans to block joining queue/guard when CTBanned.
+
+  
 **Commands**
 
 ```
@@ -18,7 +20,6 @@ set your own custom command. take a look at "sm_ratio_cmds_FEATURENAME"
 **ConVars**
 
 ```
-sm_ratio_cmd - Set your custom chat command for become guard. no need for sm_ or ! Default  "gua"
 sm_ratio_T_per_CT - How many prisoners for each guard. Default 2
 sm_ratio_flag - 0 - disabled, 1 - enable VIPs moved to front of queue. Default 1
 sm_ratio_vipflag - Set the flag for VIP. Default "a"
@@ -32,6 +33,12 @@ sm_ratio_force_t 0 - disabled, 1 - force player on connect to join T side
 sm_ratio_disabled - Allow the admin to toggle 'ratio check & autoswap' on/off with !ratio
 sm_ratio_disbaled_announce - Announce in a chatmessage on every roundend when ratio is disabled
 sm_ratio_vip_bypass - Bypass Admin/VIP though agreement / question
+
+sm_ratio_cmds_guard - Set your custom chat command for become guard(!guard (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default g, ct, guards
+sm_ratio_cmds_queue - Set your custom chat command for view guard queue (!viewqueue (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default vq, queue
+sm_ratio_cmds_leave - Set your custom chat command for view leave queue (!leavequeue (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default lq, stay
+sm_ratio_cmds_ratio - Set your custom chat command for view/toggle ratio (!ratio (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default balance
+sm_ratio_cmds_remove - Set your custom chat command for admins to remove a player from guard queue (!removequeue (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default rq
 ```
 
 **Files**
