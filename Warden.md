@@ -210,7 +210,7 @@ sm_warden_cmds_countdown - Set your custom chat commands for countdown menu(!cdm
   
 ![](http://shanapu.de/myjb/sparks.jpg)  
 
-![](http://shanapu.de/myjb/icons.jpg)
+![](http://shanapu.de/myjb/icons-fix.jpg)
   
 [![marker video](http://shanapu.de/myjb/marker.jpg)](http://www.youtube.com/watch?v=tp6k_Q6K37c)  
   
