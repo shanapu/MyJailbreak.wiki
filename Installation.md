@@ -16,7 +16,7 @@
 * SM hosties 2 https://github.com/dataviruset/sm-hosties/ use the Beta branch (version 2.2.3)
 * Smart Jail Doors https://github.com/Kailo97/smartjaildoors
 * SM File/Folder Downloader and Precacher https://forums.alliedmods.net/showthread.php?p=602270 for zombie/warden model download
-* Simple Chat Prozessor https://bitbucket.org/minimoney1/simple-chat-processor
+* [ANY] Chat Prozessor https://forums.alliedmods.net/showthread.php?t=286913
 * CustomPlayerSkins https://forums.alliedmods.net/showthread.php?t=240703
 * [ANY] VoiceannounceEX (VoiceHook) https://forums.alliedmods.net/showthread.php?p=2177167
 * DHooks (Dynamic Hooks - Dev Preview) https://forums.alliedmods.net/showthread.php?t=180114
@@ -34,7 +34,7 @@
 * colors.inc https://forums.alliedmods.net/showthread.php?t=96831
 * emitsoundany.inc https://forums.alliedmods.net/showthread.php?t=237045
 * myjailbreak.inc https://github.com/shanapu/MyJailbreak/blob/master/addons/sourcemod/scripting/include/myjailbreak.inc
-* scp.inc https://forums.alliedmods.net/showthread.php?t=198501
+* chat-prozessor.inc https://forums.alliedmods.net/showthread.php?t=286913
 * smartjaildoors.inc https://forums.alliedmods.net/showthread.php?p=2306289
 * warden.inc https://github.com/shanapu/MyJailbreak/blob/master/addons/sourcemod/scripting/include/warden.inc (myjailbreak version)
 * smlib.inc https://github.com/bcserv/smlib
