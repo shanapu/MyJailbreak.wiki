@@ -136,7 +136,7 @@ Use this: [sm_skinchooser](https://forums.alliedmods.net/showthread.php?p=780243
   
   
 ### The warden math quiz don't recognise the chat answer
-* Check you have installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [Simple Chat Prozessor](https://forums.alliedmods.net/showthread.php?p=1820365) or if plugin has a problem to load.
+* Check you have installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [Chat Prozessor](https://forums.alliedmods.net/showthread.php?t=286913) or if plugin has a problem to load.
 * Remember: If you using ["Zephyrus store"](https://github.com/dvarnai/store-plugin/). Player with message color will be ignored. Player should disable message color for this game.
   
   
