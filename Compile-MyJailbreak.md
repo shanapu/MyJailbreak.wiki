@@ -23,7 +23,8 @@ You need a windows PC & if you want to edit the plugins an editor like [SPEdit](
 * colors.inc https://forums.alliedmods.net/showthread.php?t=96831
 * emitsoundany.inc https://forums.alliedmods.net/showthread.php?t=237045
 * myjailbreak.inc https://github.com/shanapu/MyJailbreak/blob/master/addons/sourcemod/scripting/include/myjailbreak.inc
-* scp.inc https://forums.alliedmods.net/showthread.php?t=198501
+* mystocks.inc https://github.com/shanapu/MyJailbreak/blob/master/addons/sourcemod/scripting/include/mystocks.inc
+* chat-processor.inc https://forums.alliedmods.net/showthread.php?t=286913
 * smartjaildoors.inc https://forums.alliedmods.net/showthread.php?p=2306289
 * warden.inc https://github.com/shanapu/MyJailbreak/blob/master/addons/sourcemod/scripting/include/warden.inc (myjailbreak version)
 * smlib.inc https://github.com/bcserv/smlib
