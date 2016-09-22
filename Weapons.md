@@ -18,6 +18,8 @@ sm_weapons_ct: 0 - disabled, 1 - enable weapons menu for CT - you shouldn't touc
 sm_weapons_t: 0 - disabled, 1 - enable weapons menu for T - you shouldn't touch these, cause events days will handle them
 sm_weapons_spawnmenu: disabled, 1 - enable autoopen weapon menu on spawn if enabled
 sm_weapons_kevlar - 0 - disabled, 1 - CT get Kevlar & helm on Spawn
+sm_weapons_negev - 0 - disabled, 1 - enable negev in weapon menu
+sm_weapons_m249 - 0 - disabled, 1 - enable m249 in weapon menu
 sm_weapons_awp: 0 - disabled, 1 - enable AWP in weapon menu
 sm_weapons_autosniper: 0 - disabled, 1 - enable scar20 & g3sg1 in menu
 sm_weapons_tagrenade: 0 - disabled, 1 - warden get a TA grenade with weapons
