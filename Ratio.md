@@ -32,6 +32,7 @@ sm_ratio_balance_guard - Mode to choose a guard to be switch to T on balance the
 sm_ratio_balance_warden - Prevent warden & deputy to be switch to T on balance the teams. Could result in unbalanced teams
 sm_ratio_join_mode - 0 - instandly join ct/queue, no confirmation / 1 - confirm rules / 2 - Qualification questions
 sm_ratio_questions - How many question a player have to answer before join ct/queue. need sm_ratio_join_mode 2
+sm_ratio_stamm - 0 - disabled, how many stamm points a player need to join ct? (only if stamm is available)
 sm_ratio_force_t 0 - disabled, 1 - force player on connect to join T side
 sm_ratio_disabled - Allow the admin to toggle 'ratio check & autoswap' on/off with !ratio
 sm_ratio_disbaled_announce - Announce in a chatmessage on every roundend when ratio is disabled
