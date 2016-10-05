@@ -1,5 +1,5 @@
 This plugin allows players to vote and warden to set next rounds to zombie escape.  
-On Round start Ts spawn in open cells with weapons & weaponmenu. CT are zombies with a zombie model, and with 8500 HP.  
+On Round start Ts spawn in open cells with weapons & weaponmenu. CT are zombies with a zombie model, and increased HP per enemey.  
 Zombies freezed for 35sec (default) so T can hide &/or climb. Zombies got wallhack and nightvision. 
 
 **Commands**
