@@ -42,6 +42,8 @@ sm_zombie_model: Path to the model for zombies. Default "models/player/custom_pl
 
 sm_zombie_cmds_vote - Set your custom chat command for Event voting(!zombie (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default zd, zomb, z
 sm_zombie_cmds_set - Set your custom chat command for set Event(!setzombie (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default sz, szd, szombie
+
+recomment for sm_zombie_glow "1", put sv_force_transmit_players "1" to your .cfg
 ```
 
 ![](http://shanapu.de/myjb/zombie-2.jpg )![](http://shanapu.de/myjb/zombie-1.jpg )
