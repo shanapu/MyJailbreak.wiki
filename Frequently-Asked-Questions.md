@@ -192,7 +192,7 @@ If **NOT**
     * ...error logs from `.../csgo/addons/sourcemod/logs` directory
     * ...all other things that could **help us helping you**!
     * Tell us if you have read the FAQ & search in issue list and forum before.
-* **Please open one Issue on github per request. Split many requests to different Issues. Thanks!** 
+* **Please open one Issue on github per request/errors/problems. Split many requests/errors/problems to different Issues. Thanks!** 
 
 
 
