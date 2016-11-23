@@ -80,7 +80,7 @@ If you still use SM 1.7.x you should update your sourcemod or [compile MyJailbre
 <br><br>
   
 ### I get kicked with reason: "Disconnect: Pure server: file [GAME]\materials/overlays\myjailbreak\XXX does not match the server's file"
-set sv_pure 0 in your server.cfg or much better: edit your "pure_server_whitelist.txt"
+set `sv_pure 0` in your `server.cfg` or **much better: edit your "pure_server_whitelist.txt"**
 take a look here: https://developer.valvesoftware.com/wiki/Pure_Servers
   
   
