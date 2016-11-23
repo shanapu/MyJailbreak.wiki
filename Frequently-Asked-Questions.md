@@ -1,5 +1,6 @@
 * [MyJailbreak don't work for me](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#myjailbreak-dont-work-for-me)
 * [I have this error: "..."](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#i-have-this-error)
+* [I get kicked with reason: "Disconnect: Pure server: file..."](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#i-get-kicked-with-reason-disconnect-pure-server-file-gamematerialsoverlaysmyjailbreakxxx-does-not-match-the-servers-file)
 * [Big red error boxes instead of player models](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#big-red-error-boxes-instead-of-player-models)
 * [Black icons above players head](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#black-icons-above-players-head)
 * [The config files are not getting generated](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-config-files-are-not-getting-generated)
@@ -74,6 +75,13 @@ If you still use SM 1.7.x you should update your sourcemod or [compile MyJailbre
   
 `[SM] Unable to load plugin "MyJailbreak/XXX.smx": Could not find required plugin "CustomPlayerSkins"`  
 * You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [Custom Player Skins](https://github.com/dataviruset/sm-hosties/) or the plugin has a problem to load.
+  
+  
+<br><br>
+  
+### I get kicked with reason: "Disconnect: Pure server: file [GAME]\materials/overlays\myjailbreak\XXX does not match the server's file"
+set sv_pure 0 in your server.cfg or much better: edit your "pure_server_whitelist.txt"
+take a look here: https://developer.valvesoftware.com/wiki/Pure_Servers
   
   
 <br><br>
