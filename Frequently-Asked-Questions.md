@@ -186,7 +186,7 @@ If **NOT**
   <br><br>
     
 ### What should I consider if I open a issue or post on forum?
-* Take a look to the [url=https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions]FAQ[/url].
+* Take a look to the [FAQ](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions).
 * Read all [issues](https://github.com/shanapu/MyJailbreak/issues) & take a look to [Alliedmodders forum](https://forums.alliedmods.net/showthread.php?t=283212) if your request was already posted there.  
 * Use descriptive topic titles & descriptions.  `i have idea`, `need Help`, `Suggestion` or `don't work` isn't helpful & pleasant.
 * Try to explain your request with **so many details as you can**. 
