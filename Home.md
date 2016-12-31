@@ -41,7 +41,7 @@
   
   
 ***Download Latest***  
-https://github.com/shanapu/MyJailbreak/releases
+https://shanapu.de/MyJailbreak/
 
 ***Report Bugs, Ideas & Requests:***  
 https://github.com/shanapu/MyJailbreak/issues  
