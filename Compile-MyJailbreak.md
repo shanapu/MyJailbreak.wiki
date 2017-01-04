@@ -4,7 +4,7 @@ You need a windows PC & if you want to edit the plugins an editor like [SPEdit](
 
 1. Download the [sourcemod release for windows that runs on your server](https://www.sourcemod.net/downloads.php?branch=stable) to your PC (even when your server runs Linux. Your PC is windows)
 1. Extract the .zip to a new folder. In this example `C:\myjb-sourcemod`
-1. Download a [MyJailbreak release](https://github.com/shanapu/MyJailbreak/releases) to your PC
+1. Download the [source code of MyJailbreak](https://github.com/shanapu/MyJailbreak/archive/master.zip) ([dev](https://github.com/shanapu/MyJailbreak/archive/dev.zip) to your PC
 1. Open the .zip and copy the `\MyJailbreak-MyJB-x.x\addons` directory to your folder from step 2
 1. Make your edits in the sourcefiles at `C:\myjb-sourcemod\addons\sourcemod\scripting\MyJailbreak` with your editor
 1. Save your work
