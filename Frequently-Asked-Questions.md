@@ -93,7 +93,7 @@ Maybe you have a problem with your FastDL files.
 4. Check when you connecting on server that all nessesary files get downloaded. After connection open console and look for something like:  `Downloading http://YourFastDL.tld/csgo/models/player/custom_player/legacy/security/security.mdl.bz2` 
 `Download finished! `  
 5. If download failed. Try your FastDL URL in a Browser. Files should be downloadable.  
-6. If you inadvertently installed ["Random Player Models (CPS) (1.0.2) by Mitchell"](https://forums.alliedmods.net/showthread.php?p=2140485) together with [CustomPlayerSkins](https://forums.alliedmods.net/showthread.php?t=240703). You don't need it for MyJailbreak. Remove it.  
+6. If you inadvertently installed ["Random Player Models (CPS) (1.0.2) by Mitchell"](https://forums.alliedmods.net/showthread.php?p=2140485) together with [CustomPlayerSkins](https://forums.alliedmods.net/showthread.php?t=240703). You don't need it for MyJailbreak. Remove "Random Player Models (CPS) (1.0.2) by Mitchell".  
 
 
 <br><br>
