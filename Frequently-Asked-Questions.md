@@ -86,7 +86,7 @@ take a look here: https://developer.valvesoftware.com/wiki/Pure_Servers
 <br><br>
   
 ### Big red error boxes instead of player models
-You have a problem with your FastDL files.  
+Maybe you have a problem with your FastDL files.  
 1. Check you have put all nessesary files to your game server([step 3](https://github.com/shanapu/MyJailbreak/wiki/Installation)) & FastDL server([step 4](https://github.com/shanapu/MyJailbreak/wiki/Installation)).  
 2. Does the custom sounds and overlays work? If yes, there is a problem with sm_downloader or `downloads.ini`. If not, there is a problem with your FastDL(-Url).  
 3. Check you have add the content of `downloads.txt` to your servers `csgo/addons/sourcemod/configs/downloads.ini`([step 5](https://github.com/shanapu/MyJailbreak/wiki/Installation)).  
