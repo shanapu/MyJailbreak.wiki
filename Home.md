@@ -14,7 +14,7 @@
     *    [**Zombie**](https://github.com/shanapu/MyJailbreak/wiki/Zombie) - CT(zombie) vs T(Human) stripped down zombiereloaded
     *    [**NoScope**](https://github.com/shanapu/MyJailbreak/wiki/Noscope) - No Scope Deathmatch with low gravity & configurable or random sniper
     *    [**HE Battle**](https://github.com/shanapu/MyJailbreak/wiki/Hebattle) - Grenade Deathmatch with low gravity
-    *    [**Hide in the Dark**](https://github.com/shanapu/MyJailbreak/wiki/Hideinthedark) - CT(Seeker) vs T(Hider) kind of HideNseek
+    *    [**Hide in the Dark**](https://github.com/shanapu/MyJailbreak/wiki/Hide-in-the-dark) - CT(Seeker) vs T(Hider) kind of HideNseek
     *    [**Catch & Freeze**](https://github.com/shanapu/MyJailbreak/wiki/Catchfreeze) - CT must catch all T (freeze tag)
     *    [**DuckHunt**](https://github.com/shanapu/MyJailbreak/wiki/DuckHunt) - CT(hunter) with nova vs T(chicken in 3th person) with 'nades
     *    [**Deal Damage**](https://github.com/shanapu/MyJailbreak/wiki/DealDamage) - Deal so much damage as you can to enemy team. Team with most damage dealed wins
