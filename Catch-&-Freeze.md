@@ -16,38 +16,189 @@ set your own custom command. take a look at "sm_catch_cmds_***"
 **ConVars**
 
 ```
-sm_catch_version - Shows the version of the SourceMod plugin MyJailbreak - catch
-sm_catch_setw: 0 - disabled, 1 - allow warden to set next round ffa. Default 1
-sm_catch_seta: 0 - disabled, 1 - allow Admin to set next round ffa round. Default 1
-sm_catch_flag: Set flag for admin/vip to set this Event Day. Default g
-sm_catch_vote: 0 - disabled, 1 - allow player to vote for ffa. Default 1
-sm_catch_rounds: Rounds to play in a row
-sm_catch_enable: 0 - disabled, 1 - enable the catch plugin. Default 1
-sm_catch_freezetime - Time in seconds CTs are freezed. Default 15
-sm_catch_overlays_start - Path to the start Overlay DONT TYPE .vmt or .vft
-sm_catch_sound_start - Path to the soundfile which should be played for a start.
-sm_catch_wallhack - 0 - disabled, 1 - enable wallhack for CT to see freezed enemeys
-sm_catch_count - How many times a terror can be catched before he get killed. 0 = T dont get killed ever all T must be catched- Default 0
-sm_catch_allow_lr - 0 - disabled, 1 - enable LR for last round and end eventday (need sm_catch_count min 1)
-sm_catch_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
-sm_catch_sprint_enable: 0 - disabled, 1 - enable ShortSprint. Default 1
-sm_catch_sprint_button: 0 - disabled, 1 - enable +use button support. Default 1
-sm_catch_sprint_cooldown: Time in seconds the player must wait for the next sprint. Default 10
-sm_catch_sprint_speed: Ratio for how fast the player will sprint. Default 1.25
-sm_catch_sprint_time: Time in seconds the player will sprint. Default 3.5
-sm_catch_roundtime - Roundtime for a single catch round in minutes. Default 5
-sm_catch_cooldown_start - Rounds until event can be start after mapchange. Default 3
-sm_catch_cooldown_day - Rounds until event can be started again. Default 3
-sm_catch_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set catch round
-sm_catch_overlays_enable: 0 - disabled, 1 - enable freezed overlays. Default 1
-sm_catch_stayoverlay: 0 - overlays will removed after 3sec. , 1 - overlays will stay until unfreeze. Default 1
-sm_catch_overlayfreeze_path: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/freeze"
-sm_catch_sounds_enable: 0 - disabled, 1 - enable un/-Freeze sounds. Default 1
-sm_catch_sounds_freeze: Path to the soundfile which should be played on freeze. Default "music/MyJailbreak/freeze.mp3"
-sm_catch_sounds_unfreeze: Path to the soundfile which should be played on unfreeze. Default "music/MyJailbreak/unfreeze.mp3"
+// 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_enable "1"
 
-sm_catch_cmds_vote - Set your custom chat command for Event voting(!catch (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default cat, catchfreeze
-sm_catch_cmds_set - Set your custom chat command for set Event(!setcatch (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default  Default
+// Set your custom chat command for Event voting(!catch (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "cat, catchfreeze"
+sm_catch_cmds_vote "cat, catchfreeze"
+
+// Set your custom chat command for set Event(!setcatch (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "scat, scatchfreeze"
+sm_catch_cmds_set "scat, scatchfreeze"
+
+// 0 - disabled, 1 - allow warden to set catch round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_warden "1"
+
+// 0 - disabled, 1 - allow admin/vip to set catch round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_admin "1"
+
+// Set flag for admin/vip to set this Event Day.
+// -
+// Default: "g"
+sm_catch_flag "g"
+
+// 0 - disabled, 1 - allow player to vote for catch
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_vote "1"
+
+// How many times a terror can be catched before he get killed. 0 = T dont get killed ever all T must be catched
+// -
+// Default: "0"
+// Minimum: "0.000000"
+sm_catch_count "0"
+
+// Time in seconds until the beacon turned on (set to 0 to disable)
+// -
+// Default: "240"
+// Minimum: "0.000000"
+sm_catch_beacon_time "240"
+
+// 0 - disabled, 1 - enable wallhack for CT to see freezed enemeys
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_wallhack "1"
+
+// Rounds to play in a row
+// -
+// Default: "1"
+// Minimum: "1.000000"
+sm_catch_rounds "1"
+
+// Round time in minutes for a single catch round
+// -
+// Default: "5"
+// Minimum: "1.000000"
+sm_catch_roundtime "5"
+
+// Rounds cooldown after a event until event can be start again
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_catch_cooldown_day "3"
+
+// Rounds until event can be start after mapchange.
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_catch_cooldown_start "3"
+
+// 0 - disabled, 1 - ignore the cooldown when admin/vip set catch round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_cooldown_admin "1"
+
+// 0 - disabled, 1 - enable overlays
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_overlays_enable "1"
+
+// Path to the start Overlay DONT TYPE .vmt or .vft
+// -
+// Default: "overlays/MyJailbreak/start"
+sm_catch_overlays_start "overlays/MyJailbreak/start"
+
+// Path to the Freeze Overlay DONT TYPE .vmt or .vft
+// -
+// Default: "overlays/MyJailbreak/frozen"
+sm_catch_overlayfreeze_path "overlays/MyJailbreak/frozen"
+
+// 0 - overlays will removed after 3sec., 1 - overlays will stay until unfreeze
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_stayoverlay "1"
+
+// Time in seconds CTs are freezed
+// -
+// Default: "15"
+// Minimum: "0.000000"
+sm_catch_freezetime "15"
+
+// 0 - disabled, 1 - enable sounds 
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_sounds_enable "1"
+
+// Path to the soundfile which should be played for a start.
+// -
+// Default: "music/MyJailbreak/start.mp3"
+sm_catch_sounds_start "music/MyJailbreak/start.mp3"
+
+// Path to the soundfile which should be played on freeze.
+// -
+// Default: "music/MyJailbreak/freeze.mp3"
+sm_catch_sounds_freeze "music/MyJailbreak/freeze.mp3"
+
+// Path to the soundfile which should be played on unfreeze.
+// -
+// Default: "music/MyJailbreak/unfreeze.mp3"
+sm_catch_sounds_unfreeze "music/MyJailbreak/unfreeze.mp3"
+
+// 0 - disabled, 1 - enable ShortSprint
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_sprint_enable "1"
+
+// 0 - disabled, 1 - enable +use button for sprint
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_sprint_button "1"
+
+// Time in seconds the player must wait for the next sprint
+// -
+// Default: "10"
+// Minimum: "0.000000"
+sm_catch_sprint_cooldown "10"
+
+// Ratio for how fast the player will sprint
+// -
+// Default: "1.25"
+// Minimum: "1.009999"
+sm_catch_sprint_speed "1.25"
+
+// Time in seconds the player will sprint
+// -
+// Default: "3.0"
+// Minimum: "1.000000"
+sm_catch_sprint_time "3.0"
+
+// 0 - disabled, 1 - enable LR for last round and end eventday
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_allow_lr "0"
 ```
 
 **Files**
