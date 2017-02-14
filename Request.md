@@ -33,62 +33,298 @@ set your own custom command. take a look at "sm_refuse_cmd" "sm_repeat_cmd" "sm_
 **ConVars**
 
 ```
-sm_request_enable: 0 - disabled, 1 - enable Request Plugin. Default 1
-sm_request_sounds_enable: 0 - disabled, 1 -  enable sounds. Default 1
-sm_refuse_enable: 0 - disabled, 1 - Enable Refuse. Default 1
-sm_refuse_limit: Сount how many times you can use the command
-sm_refuse_time: Time after the player gets his normal colors back
-sm_refuse_flag: Set flag for VIP to get one more refuse. No flag = feature is available for all players! Default a
-sm_refuse_color_red: What color to turn the refusing Terror into (set R, G and B values to 255 to disable) (Rgb): x - red value
-sm_refuse_color_green: What color to turn the refusing Terror into (rGb): x - green value
-sm_refuse_color_blue: What color to turn the refusing Terror into (rgB): x - blue value
-sm_refuse_sound: Path to the soundfile which should be played for a refusing
-sm_capitulation_enable: 0 - disabled, 1 - Enable Capitulation. Default 1
-sm_capitulation_accept - 0 - disabled, 1 - the warden have to accept capitulation on menupopup Default 1
-sm_capitulation_damage - 0 - disabled, 1 - enable Terror make no damage after capitulation
-sm_capitulation_timer: Time to decide to accept the capitulation
-sm_capitulation_rebel_timer: Time to give a rebel on not accepted capitulation his knife back
-sm_capitulation_color_red: What color to turn the capitulation Terror into (set R, G and B values to 255 to disable) (Rgb): x - red value
-sm_capitulation_color_green: What color to turn the capitulation Terror into (rGb): x - green value
-sm_capitulation_color_blue: What color to turn the capitulation Terror into (rgB): x - blue value
-sm_capitulation_sound: Path to the soundfile which should be played for a capitulation
-sm_heal_enable: 0 - disabled, 1 - Enable heal. Default 1
-sm_heal_limit: Сount how many times you can use the command
-sm_heal_check: 0 - disabled, 1 - enable check if player is already full health
-sm_heal_flag: Set flag for VIP to get one more heal. No flag = feature is available for all players! Default a
-sm_heal_time: Time after the player gets his normal colors back
-sm_heal_color_red: What color to turn the heal Terror into (set R, G and B values to 255 to disable) (Rgb): x - red value
-sm_heal_color_green: What color to turn the heal Terror into (rGb): x - green value
-sm_heal_color_blue: What color to turn the heal Terror into (rgB): x - blue value
-sm_repeat_enable: 0 - disabled, 1 -  enable repeat
-sm_repeat_flag: Set flag for VIP to get one more repeat. No flag = feature is available for all players! Default a
-sm_repeat_limit: Сount how many times you can use the command. Default 2
-sm_repeat_sound: Path to the soundfile which should be played for a repeat. Default "music/MyJailbreak/repeat.mp3"
-sm_freekill_enable: 0 - disabled, 1 - Enable freekill report. Default 1
-sm_freekill_limit: Сount how many times you can report a freekill. Default 2
-sm_freekill_respawn: 0 - disabled, 1 - Allow the warden to respawn a Freekill victim. Default 1
-sm_freekill_respawn_cell: 0 - cells are still open on respawn, 1 - cells will close on respawn in cell. Default 1
-sm_freekill_kill: 0 - disabled, 1 - Allow the warden to Kill a Freekiller. Default 1
-sm_freekill_freeday: 0 - disabled, 1 - Allow the admin/warden to set a freeday next round as pardon. Default 1
-sm_freekill_swap: 0 - disabled, 1 - Allow the admin/warden to swap a freekiller to terrorist. Default 1
-sm_freekill_admin: 0 - disabled, 1 - Report will be send to admins - if there is no admin its send to warden. Default 1
-sm_freekill_flag: Set flag for admin/vip get reported freekills to decide. Default g
-sm_freekill_warden: 0 - disabled, 1 - Report will be send to Warden if there is no admin. Default 1
-sm_freekill_freeday_victim - Allow the warden to set a personal freeday next round as pardon for the victim
-sm_freekill_freeday_cmd - Set your custom chat command for give a freeday. no need for sm_ or !
-sm_freekill_freeday_color_red - What color to turn the player with freeday into (set R, G and B values to 255 to disable) (Rgb): x - red value
-sm_freekill_freeday_color_green - What color to turn the player with freeday into (rGb): x - green value
-sm_freekill_freeday_color_blue - What color to turn the player with freeday into (rgB): x - blue value
-sm_freekill_freeday_victim_deputy - 0 - disabled, 1 - Allow the deputy to set a personal freeday next round
-sm_killreason_enable - CT can answer with a menu the kill reason
+// 0 - disabled, 1 - enable Request Plugin
+// -
+// Default: "1"
+sm_request_enable "1"
 
-sm_request_cmds - Set your custom chat command for requestmenu (!request (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default: req, requestmenu
-sm_capitulation_cmds - Set your custom chat command for requestmenu (!capitulate (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default: sur, surrender, capi, capitulate, pardon, p
-sm_freekill_cmds_freeday - Set your custom chat command for give a freeday(!givefreeday (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default gfd, setfreeday, sfd
-sm_freekill_cmds - Set your custom chat commands for freekill(!freekill (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default fk, reportfk, rfk
-sm_heal_cmds - Set your custom chat command for Heal(!heal (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default cure, h, ouch
-sm_refuse_cmds - Set your custom chat commands for Refuse(!refuse (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default ref, r
-sm_repeat_cmds - Set your custom chat command for Repeat.(!repeat (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default what, rep, again
+// 0 - disabled, 1 - enable sounds 
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_request_sounds_enable "1"
+
+// Set your custom chat command for requestmenu (!request (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "req, requestmenu"
+sm_request_cmds "req, requestmenu"
+
+// 0 - disabled, 1 - enable Refuse
+// -
+// Default: "1"
+sm_refuse_enable "1"
+
+// Set your custom chat commands for Refuse(!refuse (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "ref, r"
+sm_refuse_cmds "ref, r"
+
+// 0 - disabled, 1 - Warden must allow !refuse before T can use it
+// -
+// Default: "0"
+sm_refuse_allow "0"
+
+// Сount how many times you can use the command
+// -
+// Default: "1"
+sm_refuse_limit "1"
+
+// Time the player gets to refuse after warden open refuse with !refuse / colortime
+// -
+// Default: "5.0"
+sm_refuse_time "5.0"
+
+// What color to turn the refusing Terror into (set R, G and B values to 255 to disable) (Rgb): x - red value
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_refuse_color_red "0"
+
+// What color to turn the refusing Terror into (rGb): x - green value
+// -
+// Default: "250"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_refuse_color_green "250"
+
+// What color to turn the refusing Terror into (rgB): x - blue value
+// -
+// Default: "250"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_refuse_color_blue "250"
+
+// Path to the soundfile which should be played for a refusing.
+// -
+// Default: "music/MyJailbreak/refuse.mp3"
+sm_refuse_sound "music/MyJailbreak/refuse.mp3"
+
+// Path to the soundfile which should be played after a refusing.
+// -
+// Default: "music/MyJailbreak/stop.mp3"
+sm_refuse_stop_sound "music/MyJailbreak/stop.mp3"
+
+// Set flag for admin/vip to get one more refuse. No flag = feature is available for all players!
+// -
+// Default: "a"
+sm_refuse_flag "a"
+
+// 0 - disabled, 1 - enable repeat
+// -
+// Default: "1"
+sm_repeat_enable "1"
+
+// Set your custom chat command for Repeat.(!repeat (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "what, rep, again"
+sm_repeat_cmds "what, rep, again"
+
+// Сount how many times you can use the command
+// -
+// Default: "2"
+sm_repeat_limit "2"
+
+// Path to the soundfile which should be played for a repeat.
+// -
+// Default: "music/MyJailbreak/repeat.mp3"
+sm_repeat_sound "music/MyJailbreak/repeat.mp3"
+
+// Set flag for admin/vip to get one more repeat. No flag = feature is available for all players!
+// -
+// Default: "a"
+sm_repeat_flag "a"
+
+// 0 - disabled, 1 - enable heal
+// -
+// Default: "1"
+sm_heal_enable "1"
+
+// Set your custom chat command for Heal(!heal (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "cure, h, ouch"
+sm_heal_cmds "cure, h, ouch"
+
+// 0 - disabled, 1 - enable give healthshot on accept to terror
+// -
+// Default: "1"
+sm_heal_healthshot "1"
+
+// 0 - disabled, 1 - enable check if player is already full health
+// -
+// Default: "1"
+sm_heal_check "1"
+
+// Сount how many times you can use the command
+// -
+// Default: "2"
+sm_heal_limit "2"
+
+// Time after the player gets his normal colors back
+// -
+// Default: "10.0"
+sm_heal_time "10.0"
+
+// What color to turn the heal Terror into (set R, G and B values to 255 to disable) (Rgb): x - red value
+// -
+// Default: "240"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_heal_color_red "240"
+
+// What color to turn the heal Terror into (rGb): x - green value
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_heal_color_green "0"
+
+// What color to turn the heal Terror into (rgB): x - blue value
+// -
+// Default: "100"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_heal_color_blue "100"
+
+// Set flag for admin/vip to get one more heal. No flag = feature is available for all players!
+// -
+// Default: "a"
+sm_heal_flag "a"
+
+// 0 - disabled, 1 - enable Capitulation
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_capitulation_enable "1"
+
+// Set your custom chat commands for Capitulation(!capitulation (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)
+// -
+// Default: "sur, surrender, capi, capitulate, pardon, p"
+sm_capitulation_cmds "sur, surrender, capi, capitulate, pardon, p"
+
+// Time to decide to accept the capitulation
+// -
+// Default: "10.0"
+sm_capitulation_timer "10.0"
+
+// Time to give a rebel on not accepted capitulation his knife back
+// -
+// Default: "10.0"
+sm_capitulation_rebel_timer "10.0"
+
+// 0 - disabled, 1 - the warden have to accept capitulation on menu popup
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_capitulation_accept "1"
+
+// 0 - disabled, 1 - enable Terror make no damage after capitulation
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_capitulation_damage "1"
+
+// 0 - disabled, 1 - enable Terror can not pick up weapons after capitulation
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_capitulation_weapons "1"
+
+// What color to turn the capitulation Terror into (set R, G and B values to 255 to disable) (Rgb): x - red value
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_capitulation_color_red "0"
+
+// What color to turn the capitulation Terror into (rGb): x - green value
+// -
+// Default: "250"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_capitulation_color_green "250"
+
+// What color to turn the capitulation Terror into (rgB): x - blue value
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_capitulation_color_blue "0"
+
+// Path to the soundfile which should be played for a capitulation.
+// -
+// Default: "music/MyJailbreak/capitulation.mp3"
+sm_capitulation_sound "music/MyJailbreak/capitulation.mp3"
+
+// 0 - disabled, 1 - enable freekill report
+// -
+// Default: "1"
+sm_freekill_enable "1"
+
+// Set your custom chat commands for freekill(!freekill (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "fk, reportfk, rfk"
+sm_freekill_cmds "fk, reportfk, rfk"
+
+// Сount how many times you can report a freekill
+// -
+// Default: "2"
+sm_freekill_limit "2"
+
+// 0 - disabled, 1 - Allow the warden to respawn a Freekill victim
+// -
+// Default: "1"
+sm_freekill_respawn "1"
+
+// 0 - cells are still open, 1 - cells will close on respawn in cell - need smartjaildoors
+// -
+// Default: "1"
+sm_freekill_respawn_cell "1"
+
+// 0 - disabled, 1 - Allow the warden to Kill a Freekiller
+// -
+// Default: "1"
+sm_freekill_kill "1"
+
+// 0 - disabled, 1 - Allow the warden to set a freeday next round as pardon for all player
+// -
+// Default: "1"
+sm_freekill_freeday "1"
+
+// 0 - disabled, 1 - Allow the warden to set a personal freeday next round as pardon for the victim
+// -
+// Default: "1"
+sm_freekill_freeday_victim "1"
+
+// 0 - disabled, 1 - Allow the warden to swap a freekiller to terrorist
+// -
+// Default: "1"
+sm_freekill_swap "1"
+
+// 0 - disabled, 1 - Report will be send to admins - if there is no admin its send to warden
+// -
+// Default: "1"
+sm_freekill_admin "1"
+
+// Set flag for admin/vip get reported freekills to decide.
+// -
+// Default: "g"
+sm_freekill_flag "g"
+
+// 0 - disabled, 1 - Report will be send to Warden if there is no admin
+// -
+// Default: "1"
+sm_freekill_warden "1"
+
+// 0 - disabled, 1 - enable - CT can answer a menu with the kill reason
+// -
+// Default: "1"
+sm_killreason_enable "1"
 ```
 
 **Files**
