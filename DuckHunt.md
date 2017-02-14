@@ -14,30 +14,147 @@ set your own custom command. take a look at "sm_duckhunt_cmds_***"
 **ConVars**
 
 ```
-sm_duckhunt_version - Shows the version of the SourceMod plugin MyJailbreak - duckhunt
-sm_duckhunt_cmds_vote - Set your custom chat command for Event voting(!duckhunt (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
-sm_duckhunt_cmds_set - Set your custom chat command for set Event(!setduckhunt (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
-sm_duckhunt_setw: 0 - disabled, 1 - allow warden to set next round ffa. Default 1
-sm_duckhunt_seta: 0 - disabled, 1 - allow Admin to set next round ffa round. Default 1
-sm_duckhunt_flag: Set flag for admin/vip to set this Event Day. Default g
-sm_duckhunt_vote: 0 - disabled, 1 - allow player to vote for ffa. Default 1
-sm_duckhunt_enable: 0 - disabled, 1 - enable the duckhunt plugin. Default 1
-sm_duckhunt_rounds: Rounds to play in a row
-sm_duckhunt_flymode - 0 - Low gravity (old way), 1 - 'Flymode' (like a slow noclip with clipping). Bit difficult
-sm_duckhunt_allow_lr - enable, Last Request on last round
-sm_duckhunt_roundtime - Roundtime for a single duckhunt round in minutes. Default 5
-sm_duckhunt_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
-sm_duckhunt_trucetime - Time in seconds damage is disbaled. Default 15
-sm_duckhunt_hunter_hp - HP the hunters got on Spawn
-sm_duckhunt_hunter_hp_extra - HP the Hunter get additional per extra duck
-sm_duckhunt_chicken_hp - HP the chicken got on Spawn
-sm_duckhunt_trucetime - Time in seconds until cells open / players can't deal damage
-sm_duckhunt_cooldown_start - Rounds until event can be start after mapchange. Default 3
-sm_duckhunt_cooldown_day - Rounds until event can be started again. Default 3
-sm_duckhunt_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
-sm_duckhunt_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
-sm_duckhunt_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
-sm_duckhunt_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+// 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_enable "1"
+
+// Set your custom chat command for Event voting(!duckhunt (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "duck, hunt"
+sm_duckhunt_cmds_vote "duck, hunt"
+
+// Set your custom chat command for set Event(!setduckhunt (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "sduck, shunt, sduckhunt"
+sm_duckhunt_cmds_set "sduck, shunt, sduckhunt"
+
+// 0 - disabled, 1 - allow warden to set duckhunt round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_warden "1"
+
+// 0 - disabled, 1 - allow admin/vip to set duckhunt round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_admin "1"
+
+// Set flag for admin/vip to set this Event Day.
+// -
+// Default: "g"
+sm_duckhunt_flag "g"
+
+// 0 - disabled, 1 - allow player to vote for duckhunt
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_vote "1"
+
+// Rounds to play in a row
+// -
+// Default: "1"
+// Minimum: "1.000000"
+sm_duckhunt_rounds "1"
+
+// Round time in minutes for a single duckhunt round
+// -
+// Default: "5"
+// Minimum: "1.000000"
+sm_duckhunt_roundtime "5"
+
+// Time in seconds until the beacon turned on (set to 0 to disable)
+// -
+// Default: "240"
+// Minimum: "0.000000"
+sm_duckhunt_beacon_time "240"
+
+// 0 - Low gravity, 1 - 'Flymode' (like a slow noclip with clipping). Bit difficult
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_flymode "1"
+
+// HP the hunters got on Spawn
+// -
+// Default: "850"
+// Minimum: "1.000000"
+sm_duckhunt_hunter_hp "850"
+
+// HP the Hunter get additional per extra duck
+// -
+// Default: "100"
+// Minimum: "1.000000"
+sm_duckhunt_hunter_hp_extra "100"
+
+// HP the chicken got on Spawn
+// -
+// Default: "100"
+// Minimum: "1.000000"
+sm_duckhunt_chicken_hp "100"
+
+// Time in seconds until cells open / players can't deal damage
+// -
+// Default: "15"
+// Minimum: "0.000000"
+sm_duckhunt_trucetime "15"
+
+// Rounds cooldown after a event until event can be start again
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_duckhunt_cooldown_day "3"
+
+// Rounds until event can be start after mapchange.
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_duckhunt_cooldown_start "3"
+
+// 0 - disabled, 1 - ignore the cooldown when admin/vip set duckhunt round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_cooldown_admin "1"
+
+// 0 - disabled, 1 - enable sounds 
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_sounds_enable "1"
+
+// Path to the soundfile which should be played for start
+// -
+// Default: "music/MyJailbreak/duckhunt.mp3"
+sm_duckhunt_sounds_start "music/MyJailbreak/duckhunt.mp3"
+
+// 0 - disabled, 1 - enable overlays
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_overlays_enable "1"
+
+// Path to the start Overlay DONT TYPE .vmt or .vft
+// -
+// Default: "overlays/MyJailbreak/start"
+sm_duckhunt_overlays_start "overlays/MyJailbreak/start"
+
+// 0 - disabled, 1 - enable LR for last round and end eventday
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_allow_lr "0"
 ```
 
 **Files**
