@@ -14,31 +14,149 @@ set your own custom command. take a look at "sm_hebattle_cmds_***"
 **ConVars**
 
 ```
-sm_hebattle_version - Shows the version of the SourceMod plugin MyJailbreak - hebattle
-sm_hebattle_enable: 0 - disabled, 1 - enable the hebattle plugin. Default 1
-sm_hebattle_setw: 0 - disabled, 1 - allow warden to set next round HEbattle. Default 1
-sm_hebattle_seta: 0 - disabled, 1 - allow Admin to set next round HEbattle round. Default 1
-sm_hebattle_flag: Set flag for admin/vip to set this Event Day. Default g
-sm_hebattle_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
-sm_hebattle_vote: 0 - disabled, 1 - allow player to vote for HEbattle. Default 1
-sm_hebattle_hp: HP a Player get on Spawn. Default 85
-sm_hebattle_rounds: Rounds to play in a row
-sm_hebattle_allow_lr - enable, Last Request on last round
-sm_hebattle_gravity: 0 - disabled, 1 - enable low Gravity for hebattle. Default 1
-sm_hebattle_gravity_value - Ratio for Gravity 1.0 earth 0.5 moon. Default 0.3
-sm_hebattle_roundtime - Roundtime for a single hebattle round in minutes. Default 5
-sm_hebattle_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
-sm_hebattle_trucetime - Time in seconds damage is disbaled. Default 15
-sm_hebattle_cooldown_start - Rounds until event can be start after mapchange. Default 3
-sm_hebattle_cooldown_day - Rounds until event can be started again. Default 3
-sm_hebattle_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set hebattle round
-sm_hebattle_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
-sm_hebattle_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
-sm_hebattle_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
-sm_hebattle_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+// 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hebattle_enable "1"
 
-sm_hebattle_cmds_vote: Set your custom chat command for Event voting(!hebattle_ (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default he, heb
-sm_hebattle_cmds_set: Set your custom chat command for set Event(!sethebattle_ (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default shebattle, she
+// Set your custom chat command for Event voting(!hebattle_ (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "he, heb"
+sm_hebattle_cmds_vote "he, heb"
+
+// Set your custom chat command for set Event(!sethebattle_ (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "shebattle, she"
+sm_hebattle_cmds_set "shebattle, she"
+
+// 0 - disabled, 1 - allow warden to set hebattle round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hebattle_warden "1"
+
+// 0 - disabled, 1 - allow admin/vip to set hebattle round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hebattle_admin "1"
+
+// Set flag for admin/vip to set this Event Day.
+// -
+// Default: "g"
+sm_hebattle_flag "g"
+
+// 0 - disabled, 1 - allow player to vote for hebattle
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hebattle_vote "1"
+
+// 0 - T teleport to CT spawn, 1 - cell doors auto open
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hebattle_spawn "0"
+
+// HP a Player get on Spawn
+// -
+// Default: "85"
+// Minimum: "1.000000"
+sm_hebattle_hp "85"
+
+// 0 - disabled, 1 - enable low gravity
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hebattle_gravity "1"
+
+// Ratio for gravity 0.5 moon / 1.0 earth 
+// -
+// Default: "0.3"
+// Minimum: "0.100000"
+// Maximum: "1.000000"
+sm_hebattle_gravity_value "0.3"
+
+// Rounds to play in a row
+// -
+// Default: "1"
+// Minimum: "1.000000"
+sm_hebattle_rounds "1"
+
+// Round time in minutes for a single hebattle round
+// -
+// Default: "5"
+// Minimum: "1.000000"
+sm_hebattle_roundtime "5"
+
+// Time in seconds until the beacon turned on (set to 0 to disable)
+// -
+// Default: "240"
+// Minimum: "0.000000"
+sm_hebattle_beacon_time "240"
+
+// Time in seconds players can't deal damage
+// -
+// Default: "15"
+// Minimum: "0.000000"
+sm_hebattle_trucetime "15"
+
+// Rounds cooldown after a event until event can be start again
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_hebattle_cooldown_day "3"
+
+// Rounds until event can be start after mapchange.
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_hebattle_cooldown_start "3"
+
+// 0 - disabled, 1 - ignore the cooldown when admin/vip set hebattle round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hebattle_cooldown_admin "1"
+
+// 0 - disabled, 1 - enable sounds 
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hebattle_sounds_enable "1"
+
+// Path to the soundfile which should be played for start
+// -
+// Default: "music/MyJailbreak/start.mp3"
+sm_hebattle_sounds_start "music/MyJailbreak/start.mp3"
+
+// 0 - disabled, 1 - enable overlays
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hebattle_overlays_enable "1"
+
+// Path to the start Overlay DONT TYPE .vmt or .vft
+// -
+// Default: "overlays/MyJailbreak/start"
+sm_hebattle_overlays_start "overlays/MyJailbreak/start"
+
+// 0 - disabled, 1 - enable LR for last round and end eventday
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hebattle_allow_lr "0"
 ```
 
 **Files**
