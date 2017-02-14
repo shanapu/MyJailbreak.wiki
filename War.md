@@ -14,28 +14,135 @@ set your own custom command. take a look at "sm_war_cmds_***"
 **ConVars**
 
 ```
-sm_war_version - Shows the version of the SourceMod plugin MyJailbreak - War
-sm_war_enable: 0 - disabled, 1 - enable the war plugin. Default 1
-sm_war_setw: 0 - disabled, 1 - allow warden to set next round war. Default 1
-sm_war_seta: 0 - disabled, 1 - allow Admin to set next round war round. Default 1
-sm_war_flag: Set flag for admin/vip to set this Event Day. Default g
-sm_war_rounds: Rounds to play in a row
-sm_war_allow_lr - enable, Last Request on last round
-sm_war_vote: 0 - disabled, 1 - allow player to vote for war. Default 1
-sm_war_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
-sm_war_roundtime - Roundtime for a single war round in minutes. Default 5
-sm_war_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
-sm_war_freezetime- Time in seconds Ts are freezed. time to hide on map for CT (need sm_war_spawn: 0). Default 30
-sm_war_trucetime - Time in seconds after freezetime damage is disbaled. Default 30
-sm_war_cooldown_start - Rounds until event can be start after mapchange. Default 3
-sm_war_cooldown_day - Rounds until event can be started again. Default 3
-sm_war_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set war round
-sm_war_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
-sm_war_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
-sm_war_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
-sm_war_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
-sm_war_cmds_vote - Set your custom chat command for Event voting(!war (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
-sm_war_cmds_set - Set your custom chat command for set Event(!setwar (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_enable "1"
+
+// Set your custom chat command for Event voting(!war (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "warfare"
+sm_war_cmds_vote "warfare"
+
+// Set your custom chat command for set Event(!setwar (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "swar"
+sm_war_cmds_set "swar"
+
+// 0 - disabled, 1 - allow warden to set war round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_warden "1"
+
+// 0 - disabled, 1 - allow admin/vip to set war round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_admin "1"
+
+// Set flag for admin/vip to set this Event Day.
+// -
+// Default: "g"
+sm_war_flag "g"
+
+// 0 - disabled, 1 - allow player to vote for war
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_vote "1"
+
+// 0 - teleport to ct and freeze, 1 - standart spawn & cell doors auto open
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_spawn "0"
+
+// Rounds to play in a row
+// -
+// Default: "3"
+// Minimum: "1.000000"
+sm_war_rounds "3"
+
+// Time in seconds the Terrorists freezed - need sm_war_spawn 0
+// -
+// Default: "30"
+// Minimum: "0.000000"
+sm_war_freezetime "30"
+
+// Time after freezetime damage disbaled
+// -
+// Default: "15"
+// Minimum: "0.000000"
+sm_war_trucetime "15"
+
+// Round time in minutes for a single war round
+// -
+// Default: "5"
+// Minimum: "1.000000"
+sm_war_roundtime "5"
+
+// Time in seconds until the beacon turned on (set to 0 to disable)
+// -
+// Default: "240"
+// Minimum: "0.000000"
+sm_war_beacon_time "240"
+
+// Rounds cooldown after a event until event can be start again
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_war_cooldown_day "3"
+
+// Rounds until event can be start after mapchange.
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_war_cooldown_start "3"
+
+// 0 - disabled, 1 - ignore the cooldown when admin/vip set war round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_cooldown_admin "1"
+
+// 0 - disabled, 1 - enable sounds 
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_sounds_enable "1"
+
+// Path to the soundfile which should be played for start.
+// -
+// Default: "music/MyJailbreak/start.mp3"
+sm_war_sounds_start "music/MyJailbreak/start.mp3"
+
+// 0 - disabled, 1 - enable overlays
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_overlays_enable "1"
+
+// Path to the start Overlay DONT TYPE .vmt or .vft
+// -
+// Default: "overlays/MyJailbreak/start"
+sm_war_overlays_start "overlays/MyJailbreak/start"
+
+// 0 - disabled, 1 - enable LR for last round and end eventday
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_allow_lr "0"
 ```
 
 **Files**
