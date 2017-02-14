@@ -15,25 +15,140 @@ set your own custom command. take a look at "sm_menu_cmds_***"
 **ConVars**
 
 ```
-sm_menu_version - Shows the version of the SourceMod plugin MyJailbreak - Menu
-sm_menu_enable: 0 - disabled, 1 - enable Jailbreak menu
-sm_menu_ct: 0 - disabled, 1 - enable Jailbreak menu for CT
-sm_menu_t: 0 - disabled, 1 - enable Jailbreak menu for Terrorists
-sm_menu_warden: disabled, 1 - enable Jailbreak menu for warden
-sm_menu_days: 0 - disabled, 1 - enable vote/set EventDays menu
-sm_menu_close: 0 - disabled, 1 - close menu after action
-sm_menu_start: 0 - disabled, 1 - open menu on every roundstart
-sm_menu_team: 0 - disabled, 1 - enable join team on menu
-sm_menu_flag - Set flag for admin/vip to start a voting & see admin menus. Default "g"
-sm_menu_voteday_warden - 0 - disabled, 1 - allow warden to start a voting
-sm_menu_voteday_admin - 0 - disabled, 1 - allow admin/vip  to start a voting
-sm_menu_voteday_cooldown_day" - Rounds cooldown after a voting until voting can be start again
-sm_menu_voteday_cooldown_start - Rounds until voting can be start after mapchange.
+// 0 - disabled, 1 - enable jailbrek menu
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_enable "1"
 
-sm_menu_cmds_menu - Set your custom chat command for open menu(!menu (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default panel, menus, m
-sm_menu_cmds_days - Set your custom chat command for open menu(!eventdays (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default days, day, ed
-sm_menu_cmds_setday - Set your custom chat command for open menu(!menu (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default sd, setdays
-sm_menu_cmds_voting - Set your custom chat command for open menu(!menu (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default vd, votedays
+// Set your custom chat command for open menu(!menu (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "panel, menus, m"
+sm_menu_cmds_menu "panel, menus, m"
+
+// Set your custom chat command for open menu(!eventdays (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "days, day, ed"
+sm_menu_cmds_days "days, day, ed"
+
+// Set your custom chat command for open menu(!menu (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "sd, setdays"
+sm_menu_cmds_setday "sd, setdays"
+
+// Set your custom chat command for open menu(!menu (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "vd, votedays"
+sm_menu_cmds_voting "vd, votedays"
+
+// 0 - disabled, 1 - enable ct jailbreak menu
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_ct "1"
+
+// 0 - disabled, 1 - enable t jailbreak menu
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_t "1"
+
+// 0 - disabled, 1 - enable warden jailbreak menu
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_warden "1"
+
+// 0 - disabled, 1 - enable deputy jailbreak menu
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_deputy "1"
+
+// 0 - disabled, 1 - enable vote/set eventdays menu
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_days "1"
+
+// 0 - disabled, 1 - enable close menu after action
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_close "0"
+
+// 0 - disabled, 1 - enable open menu on every roundstart
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_start "1"
+
+// 0 - disabled, 1 - enable join team on menu
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_team "1"
+
+// Show welcome message to newly connected users.
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_welcome "1"
+
+// 0 - disabled, 1 - enable voting for a eventday
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_voteday "1"
+
+// Set flag for admin/vip to start a voting & get admin menu
+// -
+// Default: "g"
+sm_menu_flag "g"
+
+// 0 - disable admin commands in all menus, 1 - show admin commands only in MyJailbreak menu, 2 - show admin commands only in !admin menu, 3 - show admin commands in all menus
+// -
+// Default: "2"
+// Minimum: "0.000000"
+// Maximum: "3.000000"
+sm_menu_admin "2"
+
+// 0 - disabled, 1 - allow warden to start a voting
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_voteday_warden "1"
+
+// 0 - disabled, 1 - allow admin/vip  to start a voting
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_voteday_admin "1"
+
+// Rounds cooldown after a voting until voting can be start again
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_menu_voteday_cooldown_day "3"
+
+// Rounds until voting can be start after mapchange.
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_menu_voteday_cooldown_start "3"
 ```
 
 **Menu Structure**
@@ -47,6 +162,7 @@ Warden Menu (picture not uptodate)
 * Open Cells
 * Close Cells
 * Set deputy
+* Orders
 * Countdown
     *    Beginn a Start Countdown
     *    Beginn a Stop Countdown
@@ -125,6 +241,7 @@ Warden Menu (picture not uptodate)
 * Weapon Menu
 * Open Cells
 * Close Cells
+* Orders
 * Countdown
     *    Beginn a Start Countdown
     *    Beginn a Stop Countdown
