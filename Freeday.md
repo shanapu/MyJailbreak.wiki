@@ -14,22 +14,101 @@ set your own custom command. take a look at "sm_freeday_cmds_***"
 **ConVars**
 
 ```
-sm_freeday_version - Shows the version of the SourceMod plugin MyJailbreak - freeday
-sm_freeday_enable: 0 - disabled, 1 - enable the freeday plugin. Default 1
-sm_freeday_setw: 0 - disabled, 1 - allow warden to set next round freeday. Default 1
-sm_freeday_seta: 0 - disabled, 1 - allow Admin to set next round freeday round. Default 1
-sm_freeday_flag: Set flag for admin/vip to set this Event Day. Default g
-sm_freeday_vote: 0 - disabled, 1 - allow player to vote for freeday. Default 1
-sm_freeday_noct: 0 - disabled, 1 - auto freeday when there is no CT. Default 1
-sm_freeday_respawn - 1 - respawn on AutoFreeday when no CTs / 2 - respawn on firstround/vote/set Freeday / 3 - Both
-sm_freeday_respawn_time - Time in seconds the player will respawn after round begin. Default 120
-sm_freeday_roundtime - Roundtime for a single freeday round in minutes (not on sm_freeday_noct). Default 5
-sm_freeday_firstround - auto freeday first round after mapstart. Default 1
-sm_freeday_damage: 0 - disabled, 1 - enable damage on freedays. Default 1
-sm_freeday_cooldown_day - Rounds until event can be started again. Default 0
+// 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_freeday_enable "1"
 
-sm_freeday_cmds_vote - Set your custom chat command for Event voting(!freeday (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default fd, free
-sm_freeday_cmds_set - Set your custom chat command for set Event(!setfreeday (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default sfreeday, sfd
+// Set your custom chat command for Event voting(!freeday (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "fd, free"
+sm_freeday_cmds_vote "fd, free"
+
+// Set your custom chat command for set Event(!setfreeday (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "sfreeday, sfd"
+sm_freeday_cmds_set "sfreeday, sfd"
+
+// 0 - disabled, 1 - allow warden to set freeday round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_freeday_warden "1"
+
+// 0 - disabled, 1 - allow admin/vip to set freeday round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_freeday_admin "1"
+
+// Set flag for admin/vip to set this Event Day.
+// -
+// Default: "g"
+sm_freeday_flag "g"
+
+// 0 - disabled, 1 - allow player to vote for freeday
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_freeday_vote "1"
+
+// 0 - disabled, 1 - auto freeday when there is no CT
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_freeday_noct "1"
+
+// 1 - respawn on NoCT Freeday / 2 - respawn on firstround/vote/set Freeday / 3 - Both
+// -
+// Default: "1"
+// Minimum: "1.000000"
+// Maximum: "3.000000"
+sm_freeday_respawn "1"
+
+// Time in seconds player will respawn after round begin
+// -
+// Default: "120"
+// Minimum: "1.000000"
+sm_freeday_respawn_time "120"
+
+// 0 - disabled, 1 - auto freeday first round after mapstart
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_freeday_firstround "1"
+
+// 0 - disabled, 1 - enable damage on freedays
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_freeday_damage "1"
+
+// Round time in minutes for a single freeday round
+// -
+// Default: "5"
+// Minimum: "1.000000"
+sm_freeday_roundtime "5"
+
+// Rounds until freeday can be started again.
+// -
+// Default: "0"
+// Minimum: "0.000000"
+sm_freeday_cooldown_day "0"
+
+// 0 - disabled, 1 - ignore the cooldown when admin/vip set freeday round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_freeday_cooldown_admin "1"
 ```
 
 **Files**
