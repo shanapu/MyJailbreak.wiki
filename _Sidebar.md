@@ -20,6 +20,7 @@
     *    [**DuckHunt**](https://github.com/shanapu/MyJailbreak/wiki/DuckHunt)
     *    [**Suicide Bomber**](https://github.com/shanapu/MyJailbreak/wiki/Suicide-Bomber)
     *    [**Drunken**](https://github.com/shanapu/MyJailbreak/wiki/Drunken)
+    *    [**Ghosts**](https://github.com/shanapu/MyJailbreak/wiki/Ghosts)
     *    [**Deal Damage**](https://github.com/shanapu/MyJailbreak/wiki/Deal-Damage)
     *    [**Zeus**](https://github.com/shanapu/MyJailbreak/wiki/Zeus)
     *    [**Torch Relay**](https://github.com/shanapu/MyJailbreak/wiki/Torch-Relay)
