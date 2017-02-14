@@ -14,28 +14,129 @@ set your own custom command. take a look at "sm_ffa_cmds_***"
 **ConVars**
 
 ```
-sm_ffa_version - Shows the version of the SourceMod plugin MyJailbreak - FFA
-sm_ffa_enable: 0 - disabled, 1 - enable the ffa plugin. Default 1
-sm_ffa_setw: 0 - disabled, 1 - allow warden to set next round ffa. Default 1
-sm_ffa_seta: 0 - disabled, 1 - allow Admin to set next round ffa round. Default 1
-sm_ffa_flag: Set flag for admin/vip to set this Event Day. Default g
-sm_ffa_rounds: Rounds to play in a row
-sm_ffa_allow_lr - enable, Last Request on last round
-sm_ffa_vote: 0 - disabled, 1 - allow player to vote for ffa. Default 1
-sm_ffa_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons (need smartjaildoors). Default 0
-sm_ffa_roundtime - Roundtime for a single ffa round in minutes. Default 5
-sm_ffa_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
-sm_ffa_trucetime - Time in seconds after freezetime damage is disbaled. Default 30
-sm_ffa_cooldown_start - Rounds until event can be start after mapchange. Default 3
-sm_ffa_cooldown_day - Rounds until event can be started again. Default 3
-sm_ffa_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set ffa round
-sm_ffa_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
-sm_ffa_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
-sm_ffa_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
-sm_ffa_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+// 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_enable "1"
 
-sm_ffa_cmds_vote - Set your custom chat command for Event voting(!ffa (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default freeforall, dm, deathmatch
-sm_ffa_cmds_set - Set your custom chat command for set Event(!ffa (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default sffa, sfreeforall, sdm
+// Set your custom chat command for Event voting(!ffa (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "freeforall, dm, deathmatch"
+sm_ffa_cmds_vote "freeforall, dm, deathmatch"
+
+// Set your custom chat command for set Event(!ffa (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "sffa, sfreeforall, sdm"
+sm_ffa_cmds_set "sffa, sfreeforall, sdm"
+
+// 0 - disabled, 1 - allow warden to set ffa round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_warden "1"
+
+// 0 - disabled, 1 - allow admin/vip to set ffa round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_admin "1"
+
+// Set flag for admin/vip to set this Event Day.
+// -
+// Default: "g"
+sm_ffa_flag "g"
+
+// 0 - disabled, 1 - allow player to vote for ffa
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_vote "1"
+
+// 0 - T teleport to CT spawn, 1 - cell doors auto open
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_spawn "0"
+
+// Rounds to play in a row
+// -
+// Default: "1"
+// Minimum: "1.000000"
+sm_ffa_rounds "1"
+
+// Round time in minutes for a single ffa round
+// -
+// Default: "5"
+// Minimum: "1.000000"
+sm_ffa_roundtime "5"
+
+// Time in seconds until the beacon turned on (set to 0 to disable)
+// -
+// Default: "240"
+// Minimum: "0.000000"
+sm_ffa_beacon_time "240"
+
+// Time in seconds players can't deal damage
+// -
+// Default: "30"
+// Minimum: "0.000000"
+sm_ffa_trucetime "30"
+
+// Rounds cooldown after a event until event can be start again
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_ffa_cooldown_day "3"
+
+// Rounds until event can be start after mapchange.
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_ffa_cooldown_start "3"
+
+// 0 - disabled, 1 - ignore the cooldown when admin/vip set ffa round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_cooldown_admin "1"
+
+// 0 - disabled, 1 - enable sounds
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_sounds_enable "1"
+
+// Path to the soundfile which should be played for a start.
+// -
+// Default: "music/MyJailbreak/start.mp3"
+sm_ffa_sounds_start "music/MyJailbreak/start.mp3"
+
+// 0 - disabled, 1 - enable overlays
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_overlays_enable "1"
+
+// Path to the start Overlay DONT TYPE .vmt or .vft
+// -
+// Default: "overlays/MyJailbreak/start"
+sm_ffa_overlays_start "overlays/MyJailbreak/start"
+
+// 0 - disabled, 1 - enable LR for last round and end eventday
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_allow_lr "0"
 ```
 
 **Files**
