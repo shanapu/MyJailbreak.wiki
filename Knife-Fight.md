@@ -13,32 +13,164 @@ set your own custom command. take a look at "sm_knifefight_cmds_***"
 **ConVars**
 
 ```
-sm_knifefight_version - Shows the version of the SourceMod plugin MyJailbreak - knifefight
-sm_knifefight_enable: 0 - disabled, 1 - enable the knifefight plugin. Default 1
-sm_knifefight_setw: 0 - disabled, 1 - allow warden to set next round knifefight. Default 1
-sm_knifefight_seta: 0 - disabled, 1 - allow Admin to set next round knifefight round. Default 1
-sm_knifefight_flag: Set flag for admin/vip to set this Event Day. Default g
-sm_knifefight_vote: 0 - disabled, 1 - allow player to vote for knifefight. Default 1
-sm_knifefight_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
-sm_knifefight_thirdperson: 0 - disabled, 1 - enable thirdperson for knifefight. Default 1
-sm_knifefight_rounds: Rounds to play in a row
-sm_knifefight_allow_lr - enable, Last Request on last round
-sm_knifefight_gravity: 0 - disabled, 1 - enable low Gravity for knifefight. Default 1
-sm_knifefight_gravity_value - Ratio for Gravity 1.0 earth 0.5 moon. Default 0.3
-sm_knifefight_iceskate: 0 - disabled, 1 - enable iceskate for knifefight. Default 1
-sm_knifefight_iceskate_value - Ratio iceskate (5.2 normal). Default 0.8
-sm_knifefight_roundtime - Roundtime for a single knifefight round in minutes. Default 5
-sm_knifefight_trucetime - Time in seconds damage is disbaled. Default 15
-sm_knifefight_cooldown_start - Rounds until event can be start after mapchange. Default 3
-sm_knifefight_cooldown_day - Rounds until event can be started again. Default 3
-sm_knifefight_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set knife fight round
-sm_knifefight_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
-sm_knifefight_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
-sm_knifefight_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
-sm_knifefight_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+// 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_enable "1"
 
-sm_knifefight_cmds_vote - Set your custom chat command for Event voting(!knifefight (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default knifeday
-sm_knifefight_cmds_set - Set your custom chat command for set Event(!setknifefight (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default sknifefight, sknife
+// Set your custom chat command for Event voting(!knifefight (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "knifeday"
+sm_knifefight_cmds_vote "knifeday"
+
+// Set your custom chat command for set Event(!setknifefight (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "sknifefight, sknife"
+sm_knifefight_cmds_set "sknifefight, sknife"
+
+// 0 - disabled, 1 - allow warden to set knifefight round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_warden "1"
+
+// 0 - disabled, 1 - allow admin/vip to set knifefight round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_admin "1"
+
+// Set flag for admin/vip to set this Event Day.
+// -
+// Default: "g"
+sm_knifefight_flag "g"
+
+// 0 - disabled, 1 - allow player to vote for knifefight
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_vote "1"
+
+// 0 - T teleport to CT spawn, 1 - cell doors auto open
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_spawn "0"
+
+// Rounds to play in a row
+// -
+// Default: "1"
+// Minimum: "1.000000"
+sm_knifefight_rounds "1"
+
+// 0 - disabled, 1 - enable thirdperson
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_thirdperson "1"
+
+// 0 - disabled, 1 - enable low gravity
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_gravity "1"
+
+// Ratio for Gravity 1.0 earth 0.5 moon
+// -
+// Default: "0.3"
+// Minimum: "0.100000"
+// Maximum: "1.000000"
+sm_knifefight_gravity_value "0.3"
+
+// 0 - disabled, 1 - enable iceskate
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_iceskate "1"
+
+// Ratio iceskate (5.2 normal)
+// -
+// Default: "c"
+// Minimum: "0.100000"
+// Maximum: "5.199999"
+sm_knifefight_iceskate_value "c"
+
+// Round time in minutes for a single knifefight round
+// -
+// Default: "5"
+// Minimum: "1.000000"
+sm_knifefight_roundtime "5"
+
+// Time in seconds until the beacon turned on (set to 0 to disable)
+// -
+// Default: "240"
+// Minimum: "0.000000"
+sm_knifefight_beacon_time "240"
+
+// Time in seconds players can't deal damage
+// -
+// Default: "15"
+// Minimum: "0.000000"
+sm_knifefight_trucetime "15"
+
+// Rounds cooldown after a event until event can be start again
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_knifefight_cooldown_day "3"
+
+// Rounds until event can be start after mapchange.
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_knifefight_cooldown_start "3"
+
+// 0 - disabled, 1 - ignore the cooldown when admin/vip set knifefight round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_cooldown_admin "1"
+
+// 0 - disabled, 1 - enable sounds 
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_sounds_enable "1"
+
+// Path to the soundfile which should be played for a start.
+// -
+// Default: "music/MyJailbreak/start.mp3"
+sm_knifefight_sounds_start "music/MyJailbreak/start.mp3"
+
+// 0 - disabled, 1 - enable overlays
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_overlays_enable "1"
+
+// Path to the start Overlay DONT TYPE .vmt or .vft
+// -
+// Default: "overlays/MyJailbreak/start"
+sm_knifefight_overlays_start "overlays/MyJailbreak/start"
+
+// 0 - disabled, 1 - enable LR for last round and end eventday
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_allow_lr "0"
 ```
 
 **Files**
