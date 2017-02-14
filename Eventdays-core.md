@@ -11,18 +11,92 @@ set your own custom command. take a look at "sm_myjb_cmds_endround"
 **ConVars**
 
 ```
-sm_myjb_shoot_buttons: 0 - disabled, 1 - allow player to trigger a map button by shooting it
-sm_myjb_beacon_radius - Sets the radius for the beacon's rings
-sm_myjb_beacon_width - Sets the thickness for the beacon's rings
-sm_myjb_beacon_CT_color_red - What color to turn the CT beacons into (set R, G and B values to 255 to disable) (Rgb): x - red value
-sm_myjb_beacon_CT_color_green - What color to turn the CT beacons into (rGb): x - green value
-sm_myjb_beacon_CT_color_blue - What color to turn the CT beacons into (rgB): x - blue value
-sm_myjb_beacon_T_color_red - What color to turn the T beacons  into (set R, G and B values to 255 to disable) (Rgb): x - red value
-sm_myjb_beacon_T_color_green - What color to turn the T beacons into (rGb): x - green value
-sm_myjb_beacon_T_color_blue - What color to turn the T beacons into (rgB): x - blue value
-sm_myjb_tag: 0 - disabled, 1 - Allow "MyJailbreak" to be added to your server tags. So player will find servers with MyJB faster. it dont touch youR sv_tags
-sm_myjb_log: 0 - disabled, 1 - Allow MyJailbreak to log events, freekills & eventdays in logs/MyJailbreak by day
-sm_myjb_cmds_endround - Set your custom chat commands for admins to end the current round(!endround (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands) Default er, stopround, end
+// Allow "MyJailbreak" to be added to the server tags? So player will find servers with MyJB faster. it dont touch you sv_tags
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_myjb_tag "1"
+
+// Allow MyJailbreak to log events, freekills & eventdays in logs/MyJailbreak
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_myjb_log "1"
+
+// 0 - disabled, 1 - allow player to trigger a map button by shooting it
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_myjb_shoot_buttons "1"
+
+// Set your custom chat commands for admins to end the current round(!endround (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)
+// -
+// Default: "er, stopround, end"
+sm_myjb_cmds_endround "er, stopround, end"
+
+// 0 - disabled, 1 - enable !endround command for testing (disable against abusing)
+// -
+// Default: "0"
+sm_myjb_allow_endround "0"
+
+// Sets the radius for the beacons rings.
+// -
+// Default: "850"
+// Minimum: "50.000000"
+// Maximum: "1500.000000"
+sm_myjb_beacon_radius "850"
+
+// Sets the thickness for the beacons rings.
+// -
+// Default: "25"
+// Minimum: "10.000000"
+// Maximum: "30.000000"
+sm_myjb_beacon_width "25"
+
+// What color to turn the CT beacons into (set R, G and B values to 255 to disable) (Rgb): x - red value
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_myjb_beacon_CT_color_red "0"
+
+// What color to turn the CT beacons into (rGb): x - green value
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_myjb_beacon_CT_color_green "0"
+
+// What color to turn the CT beacons into (rgB): x - blue value
+// -
+// Default: "255"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_myjb_beacon_CT_color_blue "255"
+
+// What color to turn the T beacons  into (set R, G and B values to 255 to disable) (Rgb): x - red value
+// -
+// Default: "255"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_myjb_beacon_T_color_red "255"
+
+// What color to turn the T beacons into (rGb): x - green value
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_myjb_beacon_T_color_green "0"
+
+// What color to turn the T beacons into (rgB): x - blue value
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "255.000000"
+sm_myjb_beacon_T_color_blue "0"
 ```
 
 **Files**
