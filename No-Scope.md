@@ -14,32 +14,157 @@ set your own custom command. take a look at "sm_noscope_cmds_***"
 **ConVars**
 
 ```
-sm_noscope_version - Shows the version of the SourceMod plugin MyJailbreak - noscope
-sm_noscope_enable: 0 - disabled, 1 - enable the noscope plugin. Default 1
-sm_noscope_setw: 0 - disabled, 1 - allow warden to set next round noscope. Default 1
-sm_noscope_seta: 0 - disabled, 1 - allow Admin to set next round noscope round. Default 1
-sm_noscope_flag: Set flag for admin/vip to set this Event Day. Default g
-sm_noscope_spawn: 0 - teleport Ts to CT and freeze, 1 - open cell doors an get weapons. Default 0
-sm_noscope_vote: 0 - disabled, 1 - allow player to vote for noscope. Default 1
-sm_noscope_rounds: Rounds to play in a row. Default 1
-sm_noscope_allow_lr - enable, Last Request on last round
-sm_noscope_weapon: 1 - ssg08 / 2 - awp / 3 - scar20 / 4 - g3sg1. Default 1
-sm_noscope_random: 0 - disabled, 1 - get a random weapon (ssg08,awp,scar20,g3sg1) ignore: sm_noscope_weapon. Default 1
-sm_noscope_gravity: 0 - disabled, 1 - enable low Gravity for noscope. Default 1
-sm_noscope_gravity_value - Ratio for Gravity 1.0 earth 0.5 moon. Default 0.3
-sm_noscope_roundtime - Roundtime for a single noscope round in minutes. Default 5
-sm_noscope_beacon_time - Time in seconds until the beacon turned on (set to 0 to disable)
-sm_noscope_trucetime - Time in seconds damage is disbaled. Default 15
-sm_noscope_cooldown_start - Rounds until event can be start after mapchange. Default 3
-sm_noscope_cooldown_day - Rounds until event can be started again. Default 3
-sm_noscope_cooldown_admin: 0 - disabled, 1 - ignore the cooldown when admin/vip set no scope round
-sm_noscope_sounds_enable: 0 - disabled, 1 - enable sounds. Default 1
-sm_noscope_sounds_start: Path to the soundfile which should be played on start. Default "music/MyJailbreak/start.mp3"
-sm_noscope_overlays_enable: 0 - disabled, 1 - enable start overlay. Default 1
-sm_noscope_overlays_start: Path to the start Overlay DONT TYPE .vmt or .vft. Default "overlays/MyJailbreak/start"
+// 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_enable "1"
 
-sm_noscope_cmds_vote - Set your custom chat command for Event voting(!noscope (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default scope, ns
-sm_noscope_cmds_set - Set your custom chat command for set Event(!setnoscope (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default sscope, sns
+// Set your custom chat command for Event voting(!noscope (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "scope, ns"
+sm_noscope_cmds_vote "scope, ns"
+
+// Set your custom chat command for set Event(!setnoscope (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "sscope, sns"
+sm_noscope_cmds_set "sscope, sns"
+
+// 0 - disabled, 1 - allow warden to set noscope round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_warden "1"
+
+// 0 - disabled, 1 - allow admin/vip to set noscope round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_admin "1"
+
+// Set flag for admin/vip to set this Event Day.
+// -
+// Default: "g"
+sm_noscope_flag "g"
+
+// 0 - disabled, 1 - allow player to vote for noscope
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_vote "1"
+
+// 0 - T teleport to CT spawn, 1 - cell doors auto open
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_spawn "0"
+
+// Rounds to play in a row
+// -
+// Default: "1"
+// Minimum: "1.000000"
+sm_noscope_rounds "1"
+
+// 1 - ssg08 / 2 - awp / 3 - scar20 / 4 - g3sg1
+// -
+// Default: "1"
+// Minimum: "1.000000"
+// Maximum: "4.000000"
+sm_noscope_weapon "1"
+
+// get a random weapon (ssg08, awp, scar20, g3sg1) ignore: sm_noscope_weapon
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_random "1"
+
+// 0 - disabled, 1 - enable low Gravity for noscope
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_gravity "1"
+
+// Ratio for Gravity 1.0 earth 0.5 moon
+// -
+// Default: "0.3"
+// Minimum: "0.100000"
+// Maximum: "1.000000"
+sm_noscope_gravity_value "0.3"
+
+// Round time in minutes for a single noscope round
+// -
+// Default: "5"
+// Minimum: "1.000000"
+sm_noscope_roundtime "5"
+
+// Time in seconds until the beacon turned on (set to 0 to disable)
+// -
+// Default: "240"
+// Minimum: "0.000000"
+sm_noscope_beacon_time "240"
+
+// Time in seconds players can't deal damage
+// -
+// Default: "15"
+// Minimum: "0.000000"
+sm_noscope_trucetime "15"
+
+// Rounds cooldown after a event until event can be start again
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_noscope_cooldown_day "3"
+
+// Rounds until event can be start after mapchange.
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_noscope_cooldown_start "3"
+
+// 0 - disabled, 1 - ignore the cooldown when admin/vip set noscope round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_cooldown_admin "1"
+
+// 0 - disabled, 1 - enable sounds 
+// -
+// Default: "1"
+// Minimum: "0.100000"
+// Maximum: "1.000000"
+sm_noscope_sounds_enable "1"
+
+// Path to the soundfile which should be played for a start.
+// -
+// Default: "music/MyJailbreak/start.mp3"
+sm_noscope_sounds_start "music/MyJailbreak/start.mp3"
+
+// 0 - disabled, 1 - enable overlays
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_overlays_enable "1"
+
+// Path to the start Overlay DONT TYPE .vmt or .vft
+// -
+// Default: "overlays/MyJailbreak/start"
+sm_noscope_overlays_start "overlays/MyJailbreak/start"
+
+// 0 - disabled, 1 - enable LR for last round and end eventday
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_allow_lr "0"
 ```
 
 **Files**
