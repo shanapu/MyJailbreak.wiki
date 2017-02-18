@@ -20,6 +20,7 @@
 * CustomPlayerSkins https://forums.alliedmods.net/showthread.php?t=240703
 * [ANY] VoiceannounceEX (VoiceHook) https://forums.alliedmods.net/showthread.php?p=2177167
 * DHooks (Dynamic Hooks - Dev Preview) https://forums.alliedmods.net/showthread.php?t=180114
+* SteamWorks - https://forums.alliedmods.net/showthread.php?t=229556
   
     
  
