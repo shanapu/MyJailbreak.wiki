@@ -22,7 +22,8 @@
     *    [**Drunken**](https://github.com/shanapu/MyJailbreak/wiki/Drunken) - Deathmatch under bad condisions
     *    [**Zeus**](https://github.com/shanapu/MyJailbreak/wiki/Zeus) - Taser Deathmatch and get a new Zeus on Kill
     *    [**Torch Relay**](https://github.com/shanapu/MyJailbreak/wiki/TorchRelay) - Random player set on fire. He must burn other to extinguish the fire
-    *    [**Cowboy**](https://github.com/shanapu/MyJailbreak/wiki/Cowboy) - Deatmacth with revolver or dual barettas
+    *    [**Ghost War**](https://github.com/shanapu/MyJailbreak/wiki/Cowboy) - Deathmatch - you can see the enemy just for seconds
+    *    [**Cowboy**](https://github.com/shanapu/MyJailbreak/wiki/Cowboy) - Deathmatch with revolver or dual barettas
     *    [**Knife**](https://github.com/shanapu/MyJailbreak/wiki/Knifefight) - Knife Deathmatch with configurable gravity, iceskate, and thirdperson
     *    [**Freeday**](https://github.com/shanapu/MyJailbreak/wiki/Freeday) - Auto freeday on first round &/or if there is no CT
 
