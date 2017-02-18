@@ -195,6 +195,7 @@ Warden Menu (picture not uptodate)
     *    Zombie
     *    Hide
     *    Catch & Freeze
+    *    Ghosts War
     *    Suicide Bomber
     *    HEbattle
     *    NoScope
@@ -315,6 +316,7 @@ Warden Menu (picture not uptodate)
     *    Zombie
     *    Hide
     *    Catch & Freeze
+    *    Ghosts War
     *    Suicide Bomber
     *    HEbattle
     *    NoScope
@@ -349,6 +351,7 @@ Warden Menu (picture not uptodate)
     *    Zombie
     *    Hide
     *    Catch & Freeze
+    *    Ghosts War
     *    Suicide Bomber
     *    HEbattle
     *    NoScope
@@ -377,6 +380,7 @@ or
     *    Zombie
     *    Hide
     *    Catch & Freeze
+    *    Ghosts War
     *    Suicide Bomber
     *    HEbattle
     *    NoScope
