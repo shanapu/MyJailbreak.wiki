@@ -60,6 +60,12 @@
 <br>
   
   
+`[SM] Exception reported: Language phrase "xxxxx_xxxxxx" not found`  
+* You have not installed MyJailbreak translations correctly. Recheck every single step of the installation guide.
+  
+<br>
+  
+  
 `[SM] Unable to load plugin "MyJailbreak/XXX.smx": Native "warden_iswarden" was not found`  
 * You have a problem with MyJailbreaks Warden plugin. Check the complete errorlog why warden couldn't load.
   
