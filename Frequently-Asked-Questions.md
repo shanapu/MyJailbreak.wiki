@@ -86,7 +86,7 @@
   
 ### I get kicked with reason: "Disconnect: Pure server: file [GAME]\materials/overlays\myjailbreak\XXX does not match the server's file"
 set `sv_pure 0` in your `server.cfg` or **much better: edit your "pure_server_whitelist.txt"**
-take a look here: https://developer.valvesoftware.com/wiki/Pure_Servers
+take a look here: https://developer.valvesoftware.com/wiki/Pure_Servers  
 Here is a sample [pure_server_whitelist.txt for MyJailbreak](https://gist.github.com/shanapu/c342c6e2e3ad105a15a203609d65165d#file-pure_server_whitelist-txt-L33-L47) 
   
   
