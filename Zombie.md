@@ -154,6 +154,20 @@ sm_zombie_vision "1"
 // Maximum: "100.000000"
 sm_zombie_knockback "20.0"
 
+// 0 - disabled, 1 - transform terrors into Zombie on death - experimental
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_zombie_terror "0"
+
+// 0 - all dead terrors become zombie, 1 - only terrors killed by zombie transform into Zombie
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_zombie_terror_infect "1"
+
 // Rounds cooldown after a event until event can be start again
 // -
 // Default: "3"
