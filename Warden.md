@@ -1059,6 +1059,20 @@ sm_warden_freeday_deputy "1"
 // Maximum: "1.000000"
 sm_warden_freeday_guards "0"
 
+// Set your custom chat command for give a freeday(!givefreeday (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "rfd, nofreeday"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_warden_cmds_freeday_remove "rfd, nofreeday"
+
+// 0 - disabled, 1 - Allow all the guards to set a personal freeday
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_warden_freeday_guards "0"
+
 // 0 - disabled, how many stamm points a player need to become warden (only if stamm is available)
 // -
 // Default: "0"
