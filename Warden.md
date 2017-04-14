@@ -44,6 +44,7 @@ sm_wmute - Allows the warden to mute a terrorist
 sm_wunmute - Allows the warden to unmute a muted terrorist
 sm_markrebel - Allows Warden to mark/unmark prisoner as rebel
 sm_count - Allows Warden to count the prisoners in his field of view
++beacons - bind "+beacons" for markers to use instead rightclick mouse
 ```
 set your own custom command. take a look at "sm_warden_cmds_FEATURENAME"
   
