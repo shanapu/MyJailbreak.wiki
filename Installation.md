@@ -5,7 +5,7 @@
 5. Open **your** ```downloads.ini``` in your ```csgo/addons/sourcemod/configs``` directory and add the content of ```downloads.txt```  
 6. Run plugin for the first time and **all necessary .cfg files will be generated**  
 7. Configure all settings in ```cfg/MyJailbreak``` to your needs
-8. OPTIONAL:** When using a supported third party plugin like TeamGames or any CTbans, move the corresponding support-plugin on your server from ```plugins/MyJailbreak/disabled``` folder to ```plugins/MyJailbreak/```**
+8. OPTIONAL: **When using a supported third party plugin like TeamGames or any CTbans, move the corresponding support-plugin on your server from ```plugins/MyJailbreak/disabled``` folder to ```plugins/MyJailbreak/```**
 9. Have fun! Give feedback!
   
 
