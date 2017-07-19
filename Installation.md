@@ -19,9 +19,9 @@
 
 ### Recommend/Optional plugins/extensions
 
-Smart Jail Doors - need for auto jail open on event days & toggle for warden https://forums.alliedmods.net/showthread.php?t=264100
-[ANY] VoiceannounceEX (VoiceHook) - needed for wardens voiceover https://forums.alliedmods.net/showthread.php?p=2177167
-DHooks (Dynamic Hooks - Dev Preview) - needed for wardens voiceover https://forums.alliedmods.net/showthread.php?t=180114
-[ANY] SteamWorks - needed for myjailbreak_steamgroups https://forums.alliedmods.net/showthread.php?t=229556
-[ANY] Chat Prozessor - needed for smoother wardens mathquiz & player chat tags https://forums.alliedmods.net/showthread.php?t=286913
-Custom Player Skins (Core) - need for wallhack feature on eventdays(catch,zombie,torch) https://forums.alliedmods.net/showthread.php?t=240703
+* Smart Jail Doors - need for auto jail open on event days & toggle for warden https://forums.alliedmods.net/showthread.php?t=264100
+* [ANY] VoiceannounceEX (VoiceHook) - needed for wardens voiceover https://forums.alliedmods.net/showthread.php?p=2177167
+* DHooks (Dynamic Hooks - Dev Preview) - needed for wardens voiceover https://forums.alliedmods.net/showthread.php?t=180114
+* [ANY] SteamWorks - needed for myjailbreak_steamgroups https://forums.alliedmods.net/showthread.php?t=229556
+* [ANY] Chat Prozessor - needed for smoother wardens mathquiz & player chat tags https://forums.alliedmods.net/showthread.php?t=286913
+* Custom Player Skins (Core) - need for wallhack feature on eventdays(catch,zombie,torch) https://forums.alliedmods.net/showthread.php?t=240703
