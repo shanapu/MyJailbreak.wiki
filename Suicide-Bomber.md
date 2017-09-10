@@ -1,4 +1,4 @@
-This plugin allows players to vote and warden to set next round to Suicide Bomber.  
+This plugin allows players to vote and warden or admin to start this or next round the event day Suicide Bomber.  
 On Round start CTs got time to hide before cells open and Ts got Suicide bombs to kill all CT.  
 CT and T can Sprint with USE-Key (default).  
 
@@ -78,6 +78,41 @@ sm_suicidebomber_standstill "1"
 // Default: "1"
 // Minimum: "1.000000"
 sm_suicidebomber_rounds "1"
+
+// When admin set event (!setsuicidebomber) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_suicidebomber_begin_admin "1"
+
+// When warden set event (!setsuicidebomber) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_suicidebomber_begin_warden "1"
+
+// When users vote for event (!suicidebomber) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_suicidebomber_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_suicidebomber_begin_daysvote "0"
+
+// 0 - start event in current round from current player positions, 1 - teleport players to spawn when start event on current round(only when sm_*_begin_admin, sm_*_begin_warden, sm_*_begin_vote or sm_*_begin_daysvote is on '1')
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_suicidebomber_teleport_spawn "0"
 
 // Radius for bomb damage
 // -

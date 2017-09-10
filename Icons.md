@@ -3,6 +3,13 @@ Shows a icon above the players head for guard, prisoner, warden, deputy, cuffed,
 **ConVars**
 
 ```
+// 0 - use the icons, 1 - disable icons on EventDays
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_icons_eventday "1"
+
 // 0 - disabled, 1 - enable the icon above the wardens head
 // -
 // Default: "1"

@@ -1,4 +1,4 @@
-This plugin allows players to vote and warden to set next round to deal damage  
+This plugin allows players to vote and warden or admin to start this or next round the event day deal damage  
 On Round start cells open everybody got godmode. Damage will be shown in mid of screen. Do so muhc damage as you can to enemy team. Team with most damage wins.
 
 **Commands**
@@ -70,6 +70,41 @@ sm_dealdamage_spawn "1"
 // Maximum: "1.000000"
 sm_dealdamage_randomspawn "1"
 
+// When admin set event (!setdealdamage) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_dealdamage_begin_admin "1"
+
+// When warden set event (!setdealdamage) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_dealdamage_begin_warden "1"
+
+// When users vote for event (!dealdamage) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_dealdamage_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_dealdamage_begin_daysvote "0"
+
+// 0 - start event in current round from current player positions, 1 - teleport players to spawn when start event on current round(only when sm_*_begin_admin, sm_*_begin_warden, sm_*_begin_vote or sm_*_begin_daysvote is on '1')
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_dealdamage_teleport_spawn "0"
+
 // 0 - disabled, 1 - enable show results on a Panel
 // -
 // Default: "1"
@@ -91,6 +126,23 @@ sm_dealdamage_chat "1"
 // Maximum: "1.000000"
 sm_dealdamage_console "1"
 
+// 0 - disabled, 1 - color the model of the players
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_dealdamage_color "1"
+
+// Path to the model for team blue.
+// -
+// Default: "models/player/prisoner/prisoner_new_blue.mdl"
+sm_dealdamage_model_blue "models/player/prisoner/prisoner_new_blue.mdl"
+
+// Path to the model for team red.
+// -
+// Default: "models/player/prisoner/prisoner_new_red.mdl"
+sm_dealdamage_model_red "models/player/prisoner/prisoner_new_red.mdl"
+
 // Rounds to play in a row
 // -
 // Default: "2"
@@ -105,9 +157,9 @@ sm_dealdamage_roundtime "2"
 
 // Time in seconds until the beacon turned on (set to 0 to disable)
 // -
-// Default: "90"
+// Default: "110"
 // Minimum: "0.000000"
-sm_dealdamage_beacon_time "90"
+sm_dealdamage_beacon_time "110"
 
 // Time in seconds players can't deal damage
 // -
@@ -157,6 +209,16 @@ sm_dealdamage_overlays_enable "1"
 // -
 // Default: "overlays/MyJailbreak/start"
 sm_dealdamage_overlays_start "overlays/MyJailbreak/start"
+
+// Path to the blue Overlay DONT TYPE .vmt or .vft
+// -
+// Default: "overlays/MyJailbreak/blue"
+sm_dealdamage_overlays_blue "overlays/MyJailbreak/blue"
+
+// Path to the red Overlay DONT TYPE .vmt or .vft
+// -
+// Default: "overlays/MyJailbreak/red"
+sm_dealdamage_overlays_red "overlays/MyJailbreak/red"
 ```
 
 ![](http://shanapu.de/myjb/deal.jpg)

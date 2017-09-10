@@ -1,4 +1,4 @@
-This plugin allows players to vote and warden to set next round to duckhunt.  
+This plugin allows players to vote and warden or admin to start this or next round the event day duckhunt.  
 T are Chicken in Thirdperson. After trucetime the cells open and T got HE grenade **but only secondary Attack!** CT as heavy with nova .  
 
 **Commands**
@@ -68,6 +68,41 @@ sm_duckhunt_rounds "1"
 // Default: "5"
 // Minimum: "1.000000"
 sm_duckhunt_roundtime "5"
+
+// When admin set event (!setduckhunt) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_begin_admin "1"
+
+// When warden set event (!setduckhunt) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_begin_warden "1"
+
+// When users vote for event (!duckhunt) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_begin_daysvote "0"
+
+// 0 - start event in current round from current player positions, 1 - teleport players to spawn when start event on current round(only when sm_*_begin_admin, sm_*_begin_warden, sm_*_begin_vote or sm_*_begin_daysvote is on '1')
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_duckhunt_teleport_spawn "0"
 
 // Time in seconds until the beacon turned on (set to 0 to disable)
 // -

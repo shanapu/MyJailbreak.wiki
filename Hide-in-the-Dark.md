@@ -1,4 +1,4 @@
-This plugin allows players to vote and warden to set next round to hide in the dark.  
+This plugin allows players to vote and warden or admin to start this or next round the event day hide in the dark.  
 Map is darken. CTs freezed, Cells open and Ts got time to hide on map. CT got a TA Grenade & more movement speed.  
 When CT unfreezed (30sec. default) Ts get freezed (default).  
 
@@ -69,6 +69,41 @@ sm_hide_freezehider "1"
 // Default: "3"
 // Minimum: "1.000000"
 sm_hide_tagrenades "3"
+
+// When admin set event (!sethide) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hide_begin_admin "1"
+
+// When warden set event (!sethide) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hide_begin_warden "1"
+
+// When users vote for event (!hide) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hide_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hide_begin_daysvote "0"
+
+// 0 - start event in current round from current player positions, 1 - teleport players to spawn when start event on current round(only when sm_*_begin_admin, sm_*_begin_warden, sm_*_begin_vote or sm_*_begin_daysvote is on '1')
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hide_teleport_spawn "0"
 
 // Rounds to play in a row
 // -

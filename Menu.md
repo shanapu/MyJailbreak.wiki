@@ -70,6 +70,13 @@ sm_menu_warden "1"
 // Maximum: "1.000000"
 sm_menu_deputy "1"
 
+// 0 - disabled, 1 - enable vote eventdays menu
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_votedays "1"
+
 // 0 - disabled, 1 - enable set eventdays menu
 // -
 // Default: "1"
@@ -77,12 +84,12 @@ sm_menu_deputy "1"
 // Maximum: "1.000000"
 sm_menu_setdays "1"
 
-// 0 - disabled, 1 - enable vote eventdays menu
+// remove 1. & 2. on first page, to avoid conflict with weapon switch
 // -
 // Default: "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-sm_menu_votedays "1"
+sm_menu_clean "1"
 
 // 0 - disabled, 1 - enable close menu after action
 // -

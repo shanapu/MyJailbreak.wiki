@@ -42,6 +42,21 @@ sm_myjb_cmds_endround "er, stopround, end"
 // Default: "0"
 sm_myjb_allow_endround "0"
 
+// Every x round could be an event day
+// -
+// Default: "6"
+sm_myjb_random_round "6"
+
+// Chance that the choosen round would be an event day
+// -
+// Default: "60"
+sm_myjb_random_chance "60"
+
+// Wait after mapchange x rounds before try first event day
+// -
+// Default: "6"
+sm_myjb_random_mapstart_delay "6"
+
 // Sets the radius for the beacons rings.
 // -
 // Default: "850"

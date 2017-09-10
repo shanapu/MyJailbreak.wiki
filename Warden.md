@@ -149,6 +149,13 @@ sm_warden_cooldown_remove "3"
 // Maximum: "1.000000"
 sm_warden_stay "1"
 
+// 0 - disabled, 1 - enable warden will be removed on last request
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_warden_remove_lr "0"
+
 // Time in seconds a the warden of last round must wait until become warden again, to give other player chance to be warden (need sm_warden_stay '0')
 // -
 // Default: "15.0"
@@ -218,6 +225,13 @@ sm_warden_deputy_set "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_warden_deputy_become "1"
+
+// 0 - disabled, 1 - enable deputy will be removed on last request
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_warden_deputy_remove_lr "0"
 
 // 0 - disabled, 1 - enable deputy model
 // -
@@ -456,6 +470,13 @@ sm_warden_math_mode "1"
 // Minimum: "3.000000"
 sm_warden_math_time "10"
 
+// 0 - disabled, 1 - cts answers will also reconized
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_warden_math_allow_ct "1"
+
 // 0 - disabled, 1 - enable sounds 
 // -
 // Default: "1"
@@ -598,6 +619,13 @@ sm_warden_ff_deputy "1"
 // -
 // Default: "isff, friendlyfire"
 sm_warden_cmds_ff "isff, friendlyfire"
+
+// 0 - disabled, 1 - announce remaining round time in chat & hud 3min, 2min, 1min, 30sec before roundend.
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_warden_roundtime_reminder "1"
 
 // 0 - disabled, 1 - enable kill a random t for warden
 // -
@@ -1011,6 +1039,11 @@ sm_warden_orders "1"
 // Maximum: "1.000000"
 sm_warden_orders_deputy "1"
 
+// Set your custom chat command for open menu(!menu (no 'sm_'/'!')(seperate with comma ',')(max. 12 commands))
+// -
+// Default: "orders,calls"
+sm_warden_cmds_orders "orders,calls"
+
 // 0 - disabled, 1 - Allow the warden to set a personal freeday
 // -
 // Default: "1"
@@ -1024,6 +1057,13 @@ sm_warden_freeday_enable "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_warden_cmds_freeday "gfd, setfreeday, sfd"
+
+// Set your custom chat command for give a freeday(!givefreeday (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "rfd, nofreeday"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_warden_cmds_freeday_remove "rfd, nofreeday"
 
 // What color to turn the player with freeday into (set R, G and B values to 255 to disable) (Rgb): x - red value
 // -
@@ -1059,43 +1099,6 @@ sm_warden_freeday_deputy "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_warden_freeday_guards "0"
-
-// Set your custom chat command for give a freeday(!givefreeday (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
-// -
-// Default: "rfd, nofreeday"
-// Minimum: "0.000000"
-// Maximum: "1.000000"
-sm_warden_cmds_freeday_remove "rfd, nofreeday"
-
-// 0 - disabled, 1 - Allow all the guards to set a personal freeday
-// -
-// Default: "0"
-// Minimum: "0.000000"
-// Maximum: "1.000000"
-sm_warden_freeday_guards "0"
-
-// 0 - disabled, how many stamm points a player need to become warden (only if stamm is available)
-// -
-// Default: "0"
-// Minimum: "0.000000"
-sm_warden_stamm "0"
-
-// 0 - disabled, how many rankem points a player need to  become warden (only if stamm is available)
-// -
-// Default: "0"
-// Minimum: "0.000000"
-sm_warden_rankme "0"
-
-// 0 - disabled, how many reputation points a player need to become warden (only if stamm is available)
-// -
-// Default: "0"
-// Minimum: "0.000000"
-sm_warden_reputation "0"
-
-// Steamgroup a player must be member before become warden (Find it on your steam groups edit page) (0000000 = disabled)
-// -
-// Default: "0000000"
-sm_warden_steamgroup "0000000"
 ```
 
 
@@ -1112,6 +1115,7 @@ sm_warden_steamgroup "0000000"
 **Files**
 
 > /addons/sourcemod/plugins/MyJailbreak/warden.smx  
+> /addons/sourcemod/configs/MyJailbreak/orders.cfg  
 > /addons/sourcemod/scripting/MyJailbreak/warden.sp  
 > /addons/sourcemod/scripting/MyJailbreak/Modules/Warden/backstab.sp  
 > /addons/sourcemod/scripting/MyJailbreak/Modules/Warden/bulletsparks.sp  

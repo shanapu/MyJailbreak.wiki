@@ -32,4 +32,5 @@ You need a windows PC & if you want to edit the plugins an editor like [SPEdit](
 * voiceannounce_ex.inc https://forums.alliedmods.net/showthread.php?p=2177167
 * lastrequest.inc https://github.com/dataviruset/sm-hosties 
 * hosties.inc https://github.com/dataviruset/sm-hosties 
+* smartdm.inc - https://forums.alliedmods.net/showthread.php?p=2364585#post2364585
   

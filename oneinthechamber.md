@@ -1,0 +1,188 @@
+This plugin allows players to vote and warden or admin to start this or next round the event day one in the chamber.  
+On Round start cells open everybody got a deagle with one bullet & knife. On kill you get a new bullet. Nodamage time (def. 30sec).
+
+**Commands**
+
+```
+sm_oneinthechamber - Allows players to vote for a oneinthechamber round
+sm_setoneinthechamber - Allows the Admin or warden to set oneinthechamber as next round
+```
+set your own custom command. take a look at "sm_oneinthechamber_cmds_***"
+
+
+**ConVars**
+
+```
+
+// 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_enable "1"
+
+// Set your custom chat command for Event voting(!oneinthechamber (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "oneinthechamber"
+sm_oneinthechamber_cmds_vote "oitc"
+
+// Set your custom chat command for set Event(!setoneinthechamber (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "soneinthechamber, soneinthechamber"
+sm_oneinthechamber_cmds_set "soneinthechamber, soneinthechamber"
+
+// 0 - disabled, 1 - allow warden to set oneinthechamber round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_warden "1"
+
+// 0 - disabled, 1 - allow admin/vip to set oneinthechamber round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_admin "1"
+
+// Set flag for admin/vip to set this Event Day.
+// -
+// Default: "g"
+sm_oneinthechamber_flag "g"
+
+// 0 - disabled, 1 - allow player to vote for oneinthechamber
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_vote "1"
+
+// 0 - T teleport to CT spawn, 1 - cell doors auto open
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_spawn "0"
+
+// 0 - Knife does normal damage, 1 - Knife one-hit
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_knife_onehit "1"
+
+// When admin set event (!setoneinthechamber) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_begin_admin "1"
+
+// When warden set event (!setoneinthechamber) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_begin_warden "1"
+
+// When users vote for event (!oneinthechamber) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_begin_daysvote "0"
+
+// 0 - start event in current round from current player positions, 1 - teleport players to spawn when start event on current round(only when sm_*_begin_admin, sm_*_begin_warden, sm_*_begin_vote or sm_*_begin_daysvote is on '1')
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_teleport_spawn "0"
+
+// Rounds to play in a row
+// -
+// Default: "3"
+// Minimum: "1.000000"
+sm_oneinthechamber_rounds "3"
+
+// Round time in minutes for a single oneinthechamber round
+// -
+// Default: "5"
+// Minimum: "1.000000"
+sm_oneinthechamber_roundtime "5"
+
+// Time in seconds until the beacon turned on (set to 0 to disable)
+// -
+// Default: "240"
+// Minimum: "0.000000"
+sm_oneinthechamber_beacon_time "240"
+
+// Time in seconds players can't deal damage
+// -
+// Default: "15"
+// Minimum: "0.000000"
+sm_oneinthechamber_trucetime "15"
+
+// Rounds cooldown after a event until event can be start again
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_oneinthechamber_cooldown_day "3"
+
+// Rounds until event can be start after mapchange.
+// -
+// Default: "3"
+// Minimum: "0.000000"
+sm_oneinthechamber_cooldown_start "3"
+
+// 0 - disabled, 1 - ignore the cooldown when admin/vip set oneinthechamber round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_cooldown_admin "1"
+
+// 0 - disabled, 1 - enable sounds 
+// -
+// Default: "1"
+// Minimum: "0.100000"
+// Maximum: "1.000000"
+sm_oneinthechamber_sounds_enable "1"
+
+// Path to the soundfile which should be played for a start.
+// -
+// Default: "music/MyJailbreak/start.mp3"
+sm_oneinthechamber_sounds_start "music/MyJailbreak/start.mp3"
+
+// 0 - disabled, 1 - enable overlays
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_overlays_enable "1"
+
+// Path to the start Overlay DONT TYPE .vmt or .vft
+// -
+// Default: "overlays/MyJailbreak/start"
+sm_oneinthechamber_overlays_start "overlays/MyJailbreak/start"
+
+// 0 - disabled, 1 - enable LR for last round and end eventday
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_oneinthechamber_allow_lr "0"
+```
+
+**Files**
+
+> /addons/sourcemod/plugins/MyJailbreak/oneinthechamber.smx  
+> /addons/sourcemod/scripting/MyJailbreak/oneinthechamber.sp  
+> /addons/sourcemod/translation/MyJailbreak.OneInTheChamber.phrases.txt  

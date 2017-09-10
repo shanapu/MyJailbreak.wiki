@@ -1,5 +1,5 @@
-This plugin allows to vote or set a FFA war for next rounds.  
-On Round start Ts spawn next to CT. CTs & Ts can get Weapon an Move. MapFog is on for better hiding. After nodamage time (def. 30sec) the war CT vs T starts and MapFog disabled.  
+This plugin allows players to vote and warden or admin to start this or next round the event day FFA.
+On Round start Ts spawn next to CT. All player can get weapon and move. MapFog is on for better hiding. After nodamage time (def. 30sec) the war all vs all starts and MapFog disabled.  
 Or on Round start Ts spawn in open cells with weapons & weaponmenu. (Default)  
 
 **Commands**
@@ -63,6 +63,41 @@ sm_ffa_vote "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_ffa_spawn "0"
+
+// When admin set event (!setffa) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_begin_admin "1"
+
+// When warden set event (!setffa) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_begin_warden "1"
+
+// When users vote for event (!ffa) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_begin_daysvote "0"
+
+// 0 - start event in current round from current player positions, 1 - teleport players to spawn when start event on current round(only when sm_*_begin_admin, sm_*_begin_warden, sm_*_begin_vote or sm_*_begin_daysvote is on '1')
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ffa_teleport_spawn "0"
 
 // Rounds to play in a row
 // -

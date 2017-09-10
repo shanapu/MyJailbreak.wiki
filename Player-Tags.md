@@ -30,6 +30,16 @@ sm_playertag_chat "1"
 // Default: "z"
 sm_playertag_ownerflag "z"
 
+// Set the flag for CoOwner
+// -
+// Default: "r"
+sm_playertag_coownerflag "r"
+
+// Set the flag for Super Admin
+// -
+// Default: "s"
+sm_playertag_superadminflag "s"
+
 // Set the flag for admin
 // -
 // Default: "d"

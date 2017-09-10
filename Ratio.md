@@ -65,6 +65,11 @@ sm_ratio_cmds_prisoner "t,terror"
 // Default: "spec"
 sm_ratio_cmds_spec "spec"
 
+// Set your custom chat command for player to move to spectator (!noguard (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "noct"
+sm_ratio_cmds_noct "noct"
+
 // How many prisoners for each guard.
 // -
 // Default: "2"
@@ -104,7 +109,7 @@ sm_ratio_disable "0"
 // Maximum: "1.000000"
 sm_ratio_disable_announce "0"
 
-// 0 - disabled, 1 - enable adverstiment for 'VIPs moved to front of queue' when player types !quard 
+// 0 - disabled, 1 - enable adverstiment for 'VIPs moved to front of queue' when player types !guard 
 // -
 // Default: "1"
 // Minimum: "0.000000"
@@ -160,38 +165,12 @@ sm_ratio_balance_warden "1"
 // Maximum: "1.000000"
 sm_ratio_respawn "1"
 
-// 0 - disabled, how many stamm points a player need to join ct? (only if stamm is available)
+// 0 - Don't do anything if a Spec join in queue / 1 - Swap to T the Spectators who join in queue
 // -
-// Default: "0"
+// Default: "1"
 // Minimum: "0.000000"
-sm_ratio_stamm "0"
-
-// 0 - disabled, how many rankem points a player need to join ct? (only if stamm is available)
-// -
-// Default: "0"
-// Minimum: "0.000000"
-sm_ratio_rankme "0"
-
-// 0 - disabled, how many reputation points a player need to join ct? (only if stamm is available)
-// -
-// Default: "0"
-// Minimum: "0.000000"
-sm_ratio_reputation "0"
-
-// Steamgroup a player must be member before join CT (Find it on your steam groups edit page) (0000000 = disabled)
-// -
-// Default: "0000000"
-sm_ratio_steamgroup "0000000"
-
-// Which tags you DO NOT trust for reported scammers. Input the tags here for any community whose bans you DO NOT TRUST.
-// -
-// Default: ""
-sm_ratio_steamrep_exclude ""
-
-// Include IP address of connecting players in query. Set to 0 to disable
-// -
-// Default: ""
-sm_ratio_steamrep_checkip ""
+// Maximum: "1.000000"
+sm_ratio_swap_spec_queue "1"
 ```
 
 **Files**

@@ -1,4 +1,4 @@
-This plugin allows players to vote and warden to set next round to torch relay.  
+This plugin allows players to vote and warden or admin to start this or next round the event day torch relay.  
 On Round start after 10 sec (default) one random player gets burned. he got more speed but lose hp. The torch must knife an other player to burn him & extinguish himself. The old torch is immune to be torch against until an other player war the torch. Round end when a player dies as torch.
 
 **Commands**
@@ -52,6 +52,41 @@ sm_torch_flag "g"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_torch_vote "1"
+
+// When admin set event (!settorch) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_torch_begin_admin "1"
+
+// When warden set event (!settorch) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_torch_begin_warden "1"
+
+// When users vote for event (!torch) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_torch_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_torch_begin_daysvote "0"
+
+// 0 - start event in current round from current player positions, 1 - teleport players to spawn when start event on current round(only when sm_*_begin_admin, sm_*_begin_warden, sm_*_begin_vote or sm_*_begin_daysvote is on '1')
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_torch_teleport_spawn "0"
 
 // Rounds to play in a row
 // -

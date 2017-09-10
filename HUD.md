@@ -14,9 +14,18 @@ sm_hud - Allows player to toggle the hud display.
 // 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
 // -
 // Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
 sm_hud_enable "1"
 
-// Set your custom chat commands for toggle HUD(!hud (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)) Default HUD
+// 0 - show hud only to alive player, 1 - show hud to dead & alive player
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_hud_alive "1"
+
+// Set your custom chat commands for toggle HUD(!hud (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "HUD"
 sm_hud_cmds "HUD"

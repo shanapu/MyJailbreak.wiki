@@ -1,4 +1,4 @@
-This plugin allows to vote or set a war CT vs T for next rounds.  
+This plugin allows players to vote and warden or admin to start this or next round the event day war
 On Round start Ts spawn freezed next to CT. CTs must leave the spawn and spread on map. After unfreeze time (def. 30sec) Ts can Move. After nodamage time (def. 30sec) the war CT vs T starts.  
 Or on Round start Ts spawn in open cells with weapons and weaponmenu. No Freeze/-time. (Default)  
 
@@ -63,6 +63,41 @@ sm_war_vote "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_war_spawn "0"
+
+// When admin set event (!setwar) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_begin_admin "1"
+
+// When warden set event (!setwar) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_begin_warden "1"
+
+// When users vote for event (!war) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_begin_daysvote "0"
+
+// 0 - start event in current round from current player positions, 1 - teleport players to spawn when start event on current round(only when sm_*_begin_admin, sm_*_begin_warden, sm_*_begin_vote or sm_*_begin_daysvote is on '1')
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_war_teleport_spawn "0"
 
 // Rounds to play in a row
 // -

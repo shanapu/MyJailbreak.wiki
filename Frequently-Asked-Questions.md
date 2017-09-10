@@ -4,6 +4,7 @@
 * [Big red error boxes instead of player models](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#big-red-error-boxes-instead-of-player-models)
 * [Black icons above players head](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#black-icons-above-players-head)
 * [The config files are not getting generated](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-config-files-are-not-getting-generated)
+* [How to disable kill reason menu after a guard kill a prisoner?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-to-disable-kill-reason-menu)
 * [How could I add own menu items?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-add-own-menu-items)
 * [How could I make my own overlays/icons?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-make-own-overlaysicons)
 * [Where do I download the latest Sm_hosties (beta)?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#where-do-i-download-the-latest-sm_hosties-beta)
@@ -36,12 +37,6 @@
 <br><br>
   
 ### I have this error: 
-`[SM] Unable to load plugin "MyJailbreak/warden.smx": Could not find required plugin "voiceannounce_ex"`  
-* You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [VoiceannounceEX (VoiceHook)](https://forums.alliedmods.net/showthread.php?p=2177167) or the plugin has a problem to load.
-  
-  
-<br>
-  
 `[SM] Unable to load plugin "voiceannounce_ex.smx": Required extension "dhooks" file("dhooks.ext") not running`  
 * You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [DHooks (Dynamic Hooks)](https://forums.alliedmods.net/showthread.php?t=180114) or the plugin has a problem to load.
   
@@ -51,11 +46,6 @@
 `[SM] Failed to load plugin "MyJailbreak\warden.smx": unexpected error 23 in AskPluginLoad callback.` 
 * Seems you have two warden plugins installed. Remove your old warden plugin and use only MyJailbreak Warden.
   
-  
-<br>
-  
-`[SM] Unable to load plugin "MyJailbreak/xxx.smx": Could not find required plugin "smartjaildoors"`  
-* You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [Smart Jail Doors](https://github.com/Kailo97/smartjaildoors) or the plugin has a problem to load.
   
 <br>
   
@@ -75,11 +65,6 @@
 `[SM] Unable to load plugin "MyJailbreak/XXX.smx": Could not find required plugin "lastrequest"`  
 * You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [SM Hosties v2](https://github.com/dataviruset/sm-hosties/) or the plugin has a problem to load.
   
-<br>
-  
-  
-`[SM] Unable to load plugin "MyJailbreak/XXX.smx": Could not find required plugin "CustomPlayerSkins"`  
-* You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [Custom Player Skins](https://github.com/dataviruset/sm-hosties/) or the plugin has a problem to load.
   
   
 <br><br>
@@ -117,6 +102,17 @@ You have a problem with your FastDL files.
   
 ### The config files are not getting generated
 * You must do a full server restart. Only map changing isn't enough.
+  
+<br><br>
+  
+### How to disable kill reason menu?
+* This is part of the [request plugin](https://github.com/shanapu/MyJailbreak/wiki/Request). cfg/MyJailbreak/Request.cfg 
+```
+// 0 - disabled, 1 - enable - CT can answer a menu with the kill reason
+// -
+// Default: "1"
+sm_killreason_enable "1"
+```
   
 <br><br>
   

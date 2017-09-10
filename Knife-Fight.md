@@ -1,4 +1,4 @@
-This plugin allows players to vote and warden to set next round to knifefight.  
+This plugin allows players to vote and warden or admin to start this or next round the event day knifefight.  
 On Round start cells open everybody KnifeOnly with thirdperson, low gravity(Default), Iceskates and reduced HP(Default).
 
 **Commands**
@@ -63,6 +63,41 @@ sm_knifefight_vote "1"
 // Maximum: "1.000000"
 sm_knifefight_spawn "0"
 
+// When admin set event (!setknifefight) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_begin_admin "1"
+
+// When warden set event (!setknifefight) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_begin_warden "1"
+
+// When users vote for event (!knifefight) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_begin_daysvote "0"
+
+// 0 - start event in current round from current player positions, 1 - teleport players to spawn when start event on current round(only when sm_*_begin_admin, sm_*_begin_warden, sm_*_begin_vote or sm_*_begin_daysvote is on '1')
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_knifefight_teleport_spawn "0"
+
 // Rounds to play in a row
 // -
 // Default: "1"
@@ -99,10 +134,10 @@ sm_knifefight_iceskate "1"
 
 // Ratio iceskate (5.2 normal)
 // -
-// Default: "c"
+// Default: "0.2"
 // Minimum: "0.100000"
 // Maximum: "5.199999"
-sm_knifefight_iceskate_value "c"
+sm_knifefight_iceskate_value "0.2"
 
 // Round time in minutes for a single knifefight round
 // -

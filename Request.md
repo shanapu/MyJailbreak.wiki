@@ -311,6 +311,11 @@ sm_freekill_swap "1"
 // Default: "1"
 sm_freekill_admin "1"
 
+// 0 - disabled, 1 - Report will be send to admins even if he is in spec
+// -
+// Default: "1"
+sm_freekill_admin_spec "1"
+
 // Set flag for admin/vip get reported freekills to decide.
 // -
 // Default: "g"

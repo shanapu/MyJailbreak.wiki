@@ -1,5 +1,4 @@
-
-This plugin allows players to vote and warden to set next rounds to noscope  
+This plugin allows players to vote and warden or admin to start this or next round the event day noscope  
 On Round start cells open everybody got sniper rifle with noscope and low gravity. Nodamage time (def. 30sec).
 
 **Commands**
@@ -63,6 +62,41 @@ sm_noscope_vote "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_noscope_spawn "0"
+
+// When admin set event (!setnoscope) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_begin_admin "1"
+
+// When warden set event (!setnoscope) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_begin_warden "1"
+
+// When users vote for event (!noscope) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_begin_daysvote "0"
+
+// 0 - start event in current round from current player positions, 1 - teleport players to spawn when start event on current round(only when sm_*_begin_admin, sm_*_begin_warden, sm_*_begin_vote or sm_*_begin_daysvote is on '1')
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_noscope_teleport_spawn "0"
 
 // Rounds to play in a row
 // -

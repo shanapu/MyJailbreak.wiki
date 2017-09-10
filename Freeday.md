@@ -1,4 +1,4 @@
-This plugin allows players to vote and warden to set next round to freeday.  
+This plugin allows players to vote and warden or admin to start this or next round the event day freeday.  
 Auto Freeday on first round after mapstart (Default).
 On Round start cells open for freeday and enabled damage (Default).
 
@@ -57,12 +57,47 @@ sm_freeday_flag "g"
 // Maximum: "1.000000"
 sm_freeday_vote "1"
 
+// When admin set event (!setfreeday) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_freeday_begin_admin "1"
+
+// When warden set event (!setfreeday) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_freeday_begin_warden "1"
+
+// When users vote for event (!freeday) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_freeday_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_freeday_begin_daysvote "0"
+
 // 0 - disabled, 1 - auto freeday when there is no CT
 // -
 // Default: "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_freeday_noct "1"
+
+// 0 - warden disabled, 1 - allow player to become warden
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_freeday_allow_warden "0"
 
 // 1 - respawn on NoCT Freeday / 2 - respawn on firstround/vote/set Freeday / 3 - Both
 // -
@@ -79,10 +114,10 @@ sm_freeday_respawn_time "120"
 
 // 0 - disabled, 1 - auto freeday first round after mapstart
 // -
-// Default: "1"
+// Default: "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-sm_freeday_firstround "1"
+sm_freeday_firstround "0"
 
 // 0 - disabled, 1 - enable damage on freedays
 // -

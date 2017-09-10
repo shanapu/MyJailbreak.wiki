@@ -66,6 +66,13 @@ sm_lastguard_trucetime "10"
 // Minimum: "0.000000"
 sm_lastguard_time "5"
 
+// 0 - disabled, 1 - enable wallhack for last guard
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_lastguard_wallhack "1"
+
 // Time in seconds until the beacon turned on (set to 0 to disable)
 // -
 // Default: "300"

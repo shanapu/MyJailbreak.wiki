@@ -57,6 +57,41 @@ sm_zombie_flag "g"
 // Maximum: "1.000000"
 sm_zombie_vote "1"
 
+// When admin set event (!setzombie) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_zombie_begin_admin "1"
+
+// When warden set event (!setzombie) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_zombie_begin_warden "1"
+
+// When users vote for event (!zombie) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_zombie_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_zombie_begin_daysvote "0"
+
+// 0 - start event in current round from current player positions, 1 - teleport players to spawn when start event on current round(only when sm_*_begin_admin, sm_*_begin_warden, sm_*_begin_vote or sm_*_begin_daysvote is on '1')
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_zombie_teleport_spawn "0"
+
 // 0 - T teleport to CT spawn, 1 - cell doors auto open
 // -
 // Default: "0"
@@ -154,9 +189,9 @@ sm_zombie_vision "1"
 // Maximum: "100.000000"
 sm_zombie_knockback "20.0"
 
-// 0 - disabled, 1 - transform terrors into Zombie on death - experimental
+// 0 - disabled, 1 - transform terrors into Zombie on death - experimental!
 // -
-// Default: "1"
+// Default: "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_zombie_terror "0"
@@ -166,7 +201,7 @@ sm_zombie_terror "0"
 // Default: "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-sm_zombie_terror_infect "1"
+sm_zombie_terror_infect "0"
 
 // Rounds cooldown after a event until event can be start again
 // -

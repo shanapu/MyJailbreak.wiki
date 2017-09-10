@@ -1,4 +1,4 @@
-This plugin allows players to vote and warden to set next round to catch.  
+This plugin allows players to vote and warden or admin to start this or next round the event day catch.  
 On Round start cells open an Ts must "runaway". CT must catch and freeze all Ts by knifing.  
 Ts can unfreeze Freezed Ts by knife them again.  
 CT and T can Sprint with USE-Key (default). 
@@ -77,6 +77,41 @@ sm_catch_beacon_time "240"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_catch_wallhack "1"
+
+// When admin set event (!setcatch) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_begin_admin "1"
+
+// When warden set event (!setcatch) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_begin_warden "1"
+
+// When users vote for event (!catch) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_begin_daysvote "0"
+
+// 0 - start event in current round from current player positions, 1 - teleport players to spawn when start event on current round(only when sm_*_begin_admin, sm_*_begin_warden, sm_*_begin_vote or sm_*_begin_daysvote is on '1')
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_teleport_spawn "0"
 
 // Rounds to play in a row
 // -

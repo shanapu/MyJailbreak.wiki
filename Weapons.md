@@ -11,7 +11,7 @@ set your own custom command. take a look at "sm_weapons_cmds"
 **ConVars**
 
 ```
-// 0 - disabled, 1 - enable g_hWeapons menu - you shouldn't touch these, cause events days will handle them
+// 0 - disabled, 1 - enable weapons menu
 // -
 // Default: "1"
 // Minimum: "0.000000"
@@ -20,22 +20,8 @@ sm_weapons_enable "1"
 
 // Set your custom chat command for weapon menu(!weapon (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
-// Default: "gun, guns, g_hWeapons, gunmenu, weaponmenu, giveweapon, arms"
-sm_weapons_cmds "gun, guns, g_hWeapons, gunmenu, weaponmenu, giveweapon, arms"
-
-// 0 - disabled, 1 - enable g_hWeapons menu for T - you shouldn't touch these, cause events days will handle them
-// -
-// Default: "0"
-// Minimum: "0.000000"
-// Maximum: "1.000000"
-sm_weapons_t "0"
-
-// 0 - disabled, 1 - enable g_hWeapons menu for CT - you shouldn't touch these, cause events days will handle them
-// -
-// Default: "1"
-// Minimum: "0.000000"
-// Maximum: "1.000000"
-sm_weapons_ct "1"
+// Default: "gun, guns, weapons, gunmenu, weaponmenu, giveweapon, arms"
+sm_weapons_cmds "gun, guns, weapons, gunmenu, weaponmenu, giveweapon, arms"
 
 // 0 - disabled, 1 -  enable autoopen weapon menu on spawn
 // -
@@ -43,6 +29,13 @@ sm_weapons_ct "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_weapons_spawnmenu "1"
+
+// 0 - disabled, 1 - enable the weapon menu on non-EventDays round (normal/simon rounds)
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_weapons_noeventday "1"
 
 // 0 - disabled, 1 - enable AWP in menu
 // -
@@ -72,14 +65,14 @@ sm_weapons_negev "1"
 // Maximum: "1.000000"
 sm_weapons_m249 "1"
 
-// 0 - disabled, 1 - warden get a g_bTA grenade with g_hWeapons - need MyJB warden
+// 0 - disabled, 1 - warden get a TA grenade with weapons - need MyJB warden
 // -
 // Default: "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_weapons_warden_tagrenade "1"
 
-// 0 - disabled, 1 - warden get a healthshot with g_hWeapons - need MyJB warden
+// 0 - disabled, 1 - warden get a healthshot with weapons - need MyJB warden
 // -
 // Default: "1"
 // Minimum: "0.000000"
@@ -106,6 +99,13 @@ sm_weapons_kevlar_eventdays "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_weapons_jbmenu "1"
+
+// remove 1. & 2. on first page, to avoid conflict with weapon switch
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_weapons_cleanmenu "1"
 ```
 
 ![](http://shanapu.de/myjb/weapons.jpg)

@@ -1,5 +1,4 @@
-
-This plugin allows players to vote and warden to set next round to zeus.  
+This plugin allows players to vote and warden or admin to start this or next round the event day zeus.  
 On Round start cells open everybody got a zeus & knife. On kill you get a new zeus. Nodamage time (def. 30sec).
 
 **Commands**
@@ -63,6 +62,41 @@ sm_zeus_vote "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_zeus_spawn "0"
+
+// When admin set event (!setzeus) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_zeus_begin_admin "1"
+
+// When warden set event (!setzeus) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_zeus_begin_warden "1"
+
+// When users vote for event (!zeus) = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_zeus_begin_vote "0"
+
+// When warden/admin start eventday voting (!sm_voteday) and event wins = 0 - start event next round, 1 - start event current round
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_zeus_begin_daysvote "0"
+
+// 0 - start event in current round from current player positions, 1 - teleport players to spawn when start event on current round(only when sm_*_begin_admin, sm_*_begin_warden, sm_*_begin_vote or sm_*_begin_daysvote is on '1')
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_zeus_teleport_spawn "0"
 
 // Rounds to play in a row
 // -
