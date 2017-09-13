@@ -49,7 +49,15 @@
   
 <br>
   
+`[SM] Fatal error encountered parsing translation file "MyJailbreak.XXXXXXX.phrases.txt"`  
+`[SM] Error (line 0, column 0): Stream failed to open`
+
+* You havn't copied all nessacary translation files to your .../addons/sourcemod/translation/ folder 
   
+  
+<br>
+  
+
 `[SM] Exception reported: Language phrase "xxxxx_xxxxxx" not found`  
 * You have not installed MyJailbreak translations correctly. Recheck every single step of the installation guide.
   
