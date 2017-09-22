@@ -27,7 +27,7 @@
 ### MyJailbreak don't work for me
 1. First check you have all [required plugins](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) in their latest versions installed correctly.
 1. Check (twice) you done all steps from [install instruction](https://github.com/shanapu/MyJailbreak/wiki/Installation) correct.
-1. Type `sm plugins list` in your server console and look after plugins loaded or failed.
+1. Type `sm plugins list` in your **server console** (**NOT** client console) and look after plugins loaded or failed.
 1. Go to your servers `.../csgo/addons/sourcemod/logs` directory and check your `error_YYYYmmDD.log` files.
 1. Take a look to the remaining FAQ listings.
 1. Read all [open issues](https://github.com/shanapu/MyJailbreak/issues) & take a look to [Alliedmodders forum](https://forums.alliedmods.net/showthread.php?t=283212) if the same problem was already posted there.
