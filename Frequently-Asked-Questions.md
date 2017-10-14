@@ -73,6 +73,12 @@
 `[SM] Unable to load plugin "MyJailbreak/XXX.smx": Could not find required plugin "lastrequest"`  
 * You have not installed the [required plugin](https://github.com/shanapu/MyJailbreak/wiki/Installation#requires-plugins) [SM Hosties v2](https://github.com/dataviruset/sm-hosties/) or the plugin has a problem to load.
   
+<br>
+  
+  
+`[SM] Exception reported: Invalid convar handle 0 (error 4): Blaming: MyJailbreak/myjailbreak_teamgames.smx  
+* You have not installed the latest & required version of TeamGames which is 1.1.0.7.
+  
   
   
 <br><br>
