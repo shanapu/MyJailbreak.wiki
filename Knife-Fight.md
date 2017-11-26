@@ -1,4 +1,3 @@
-This plugin allows players to vote and warden or admin to start this or next round the event day knifefight.  
 On Round start cells open everybody KnifeOnly with thirdperson, low gravity(Default), Iceskates and reduced HP(Default).
 
 **Commands**

@@ -44,6 +44,7 @@ sm_wmute - Allows the warden to mute a terrorist
 sm_wunmute - Allows the warden to unmute a muted terrorist
 sm_markrebel - Allows Warden to mark/unmark prisoner as rebel
 sm_count - Allows Warden to count the prisoners in his field of view
+sm_nolastrequest - Allows Warden to withheld the prisonerslast request
 +beacons - bind "+beacons" for markers to use instead rightclick mouse
 ```
 set your own custom command. take a look at "sm_warden_cmds_FEATURENAME"
@@ -359,6 +360,13 @@ sm_warden_disarm_mode "1"
 // Maximum: "2.000000"
 sm_warden_disarm_drop "1"
 
+// 0 - negate the knife disarm, 1 - disarm all weapons
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_warden_disarm_knife "1"
+
 // 0 - disabled, 1 - enable Warden bulletimpact sparks
 // -
 // Default: "1"
@@ -464,13 +472,20 @@ sm_warden_math_max "100"
 // Maximum: "1.000000"
 sm_warden_math_mode "1"
 
+// 0 - use chat trigger to recieve chat input e.g. answer = '!math 526'. This is forced when no chat-processor is installed / 1 - use a chat-processor to recieve chat input e.g. answer = '526' / use '0' when chat input of will not recognized cause conflics with chat manipulation plugins like 'CCC'
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_warden_math_input "1"
+
 // Time in seconds to give a answer to a question.
 // -
 // Default: "10"
 // Minimum: "3.000000"
 sm_warden_math_time "10"
 
-// 0 - disabled, 1 - cts answers will also reconized
+// 0 - disabled, 1 - cts answers will also recognized
 // -
 // Default: "1"
 // Minimum: "0.000000"
@@ -607,6 +622,13 @@ sm_warden_cmds_extend "extendtime, moretime"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_warden_ff "1"
+
+// 0 - disabled, 1 - enable ff for cts also
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_warden_ff_ct_enable "0"
 
 // 0 - disabled, 1 - enable switch ff for the deputy, too
 // -
@@ -1099,6 +1121,30 @@ sm_warden_freeday_deputy "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_warden_freeday_guards "0"
+
+// 0 - disabled, 1 - warden can witheld prisoners Last request commands (need sm_hosties_lr_autodisplay '0')
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_warden_withheld_lr_enable "1"
+
+// 0 - disabled, 1 - deputy can witheld prisoners Last request commands
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_warden_withheld_lr_deputy "1"
+
+// Set your custom chat commands for witheld Last request(!nolastrequest (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)
+// -
+// Default: "nolr, noLR"
+sm_warden_cmds_withheld_lr "nolr, noLR"
+
+// Set your last request commands (add custom !lr cmds)(no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands)
+// -
+// Default: "lr,lastrequest"
+sm_warden_cmds_lr "lr,lastrequest"
 ```
 
 

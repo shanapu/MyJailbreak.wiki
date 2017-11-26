@@ -8,6 +8,7 @@
 * [How could I add own menu items?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-add-own-menu-items)
 * [How could I make my own overlays/icons?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-make-own-overlaysicons)
 * [Where do I download the latest Sm_hosties (beta)?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#where-do-i-download-the-latest-sm_hosties-beta)
+* [Warden & deputy has no hands?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#warden-has-no-hands)
 * [How can I change the models of prisoners & guards?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-can-i-change-the-models-of-prisoners--guards)
 * [The warden math quiz don't recognize the chat answer](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-warden-math-quiz-dont-recognise-the-chat-answer)
 * [I want to help with MyJailbreak](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#i-want-to-help-with-myjailbreak)
@@ -142,6 +143,13 @@ Here is a small tutorial [how to add a new menu item](https://github.com/shanapu
 * Go to [https://github.com/dataviruset/sm-hosties/](https://github.com/dataviruset/sm-hosties/).  
 On the left side below the commits, change the branch to 'beta'.  
 On the right side push the green button 'clone or download' and then 'Download ZIP' 
+  
+<br><br>
+  
+  
+### Warden has no hands?
+* yeah, valve broke something. 
+here is a [temporary fix by franc1sco](https://forums.alliedmods.net/showpost.php?p=2525507&postcount=6)
   
 <br><br>
   

@@ -1,9 +1,11 @@
-This plugins is the "interface" between Eventdays. Need for cooldowns and disable other days on running Eventday. Handle config & natives for some modules
+This plugins is the "interface" between Eventdays. Need for cooldowns and disable other days on running Eventday.  
+Handle config & natives for some modules  
 
 **Admin commands**
 
 ```
 sm_endround - Allow the admin to force end the round as a draw.
+sm_resetevent - Allow the admin to force end the round as a draw.
 
 set your own custom command. take a look at "sm_myjb_cmds_endround"
 ```
@@ -40,22 +42,42 @@ sm_myjb_cmds_endround "er, stopround, end"
 // 0 - disabled, 1 - enable !endround command for testing (disable against abusing)
 // -
 // Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
 sm_myjb_allow_endround "0"
 
-// Every x round could be an event day
+// 0 - disabled / Every x round could be an event day or voting
 // -
 // Default: "6"
+// Minimum: "0.000000"
 sm_myjb_random_round "6"
+
+// 0 - Start an eventday voting / 1 - start an random eventday
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_myjb_random_type "1"
 
 // Chance that the choosen round would be an event day
 // -
 // Default: "60"
+// Minimum: "1.000000"
+// Maximum: "100.000000"
 sm_myjb_random_chance "60"
 
-// Wait after mapchange x rounds before try first event day
+// Wait after mapchange x rounds before try first random eventday or voting
 // -
 // Default: "6"
+// Minimum: "0.000000"
 sm_myjb_random_mapstart_delay "6"
+
+// 0 - disabled, 1 - disable medic room when event day running
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_myjb_medic "1"
 
 // Sets the radius for the beacons rings.
 // -
@@ -121,4 +143,5 @@ sm_myjb_beacon_T_color_blue "0"
 > /addons/sourcemod/scripting/MyJailbreak/Modules/fog.sp  
 > /addons/sourcemod/scripting/MyJailbreak/Modules/beacon.sp  
 > /addons/sourcemod/scripting/include/myjailbreak.inc  
+> /addons/sourcemod/configs/MyJailbreak/sorting_events.ini  
 

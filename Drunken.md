@@ -1,4 +1,3 @@
-This plugin allows players to vote and warden or admin to start this or next round the event day drunk day.  
 On Round start cells open everybody got a wiggle screen and inverted movement Keys. Nodamage time (def. 30sec).
 
 **Commands**

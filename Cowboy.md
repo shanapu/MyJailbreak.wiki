@@ -1,5 +1,5 @@
-This plugin allows players to vote and warden or admin to start this or next round the event day cowboy  
-On Round start cells open everybody got revolver or dual barettas. Nodamage time (def. 30sec).
+On Round start cells open everybody got revolver or dual barettas. Nodamage time (def. 30sec).  
+You hear a "Ping" sound when hurt somebody, like in tf2.  
 
 **Commands**
 

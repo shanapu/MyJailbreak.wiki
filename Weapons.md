@@ -108,7 +108,7 @@ sm_weapons_jbmenu "1"
 sm_weapons_cleanmenu "1"
 ```
 
-![](http://shanapu.de/myjb/weapons.jpg)
+![](http://shanapu.de/MyJailbreak/images/weapons.jpg)
 
 
 **Files**

@@ -8,7 +8,7 @@
 *  [**PlayerTags**](https://github.com/shanapu/MyJailbreak/wiki/Player-Tags) - add player tags for T, T.Admin, CT, CT.Admin, W, WA.Admin in chat &/or stats
 *  [**Ratio**](https://github.com/shanapu/MyJailbreak/wiki/Ratio) - Manage team ratios and a queue system for prisoners to join guard through
 *  [**HUD**](https://github.com/shanapu/MyJailbreak/wiki/HUD) - a Players HUD to display game informations
-*  [**EventDays**](https://github.com/shanapu/MyJailbreak/wiki/Eventdays-core) - vote/set a Event Day for next round with cooldowns, rounds in row, sounds & overlays
+*  [**MyJailbreak core**](https://github.com/shanapu/MyJailbreak/wiki/myjailbreak-core)
     *    [**War**](https://github.com/shanapu/MyJailbreak/wiki/War) - CT vs T Team Deathmatch
     *    [**Free For All**](https://github.com/shanapu/MyJailbreak/wiki/Free-for-all) - Deathmatch
     *    [**Zombie**](https://github.com/shanapu/MyJailbreak/wiki/Zombie) - CT(zombie) vs T(Human) stripped down zombiereloaded
@@ -53,13 +53,12 @@ https://forums.alliedmods.net/showthread.php?t=283212
 
 ***Code changes:***  
 https://github.com/shanapu/MyJailbreak/commits/master
+https://github.com/shanapu/MyJailbreak/commits/dev
   
   
   
 coded with ![](http://shanapu.de/githearth-small.png) free software
 
-**I would be happy and very pleased if you want to join this project as equal collaborator. 
+**We would be happy and very pleased if you want to join our project as equal collaborator. 
 Even if you are a beginner and willing to learn or you just want to help with translations.** 
 If you own a feature or extention for jail or have an idea that would fit in, i would be happy when you *share it with us*.
-
-This is my first public project. please note that the code may is messy, stupid and inconseqent or mix different coding styles.  

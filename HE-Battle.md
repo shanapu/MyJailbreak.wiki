@@ -1,5 +1,3 @@
-
-This plugin allows players to vote and warden or admin to start this or next round the event day HEbattle.  
 On Round start cells open everybody got HE grenate with low gravity(Default) and reduced HP.
 
 **Commands**

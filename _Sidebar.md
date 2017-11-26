@@ -9,7 +9,7 @@
 *  [**Ratio**](https://github.com/shanapu/MyJailbreak/wiki/Ratio)
 *  [**HUD**](https://github.com/shanapu/MyJailbreak/wiki/HUD)
 *  [**Icons**](https://github.com/shanapu/MyJailbreak/wiki/Icons)
-*  [**EventDays**](https://github.com/shanapu/MyJailbreak/wiki/Eventdays-core)
+*  [**MyJailbreak core**](https://github.com/shanapu/MyJailbreak/wiki/myjailbreak-core)
     *    [**War**](https://github.com/shanapu/MyJailbreak/wiki/War)
     *    [**Free For All**](https://github.com/shanapu/MyJailbreak/wiki/Free-for-all)
     *    [**Zombie**](https://github.com/shanapu/MyJailbreak/wiki/Zombie)
@@ -44,10 +44,8 @@
 ***
 
 *  [**Frequently Asked Questions**](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions)
-*  [**Add Menu Item**](https://github.com/shanapu/MyJailbreak/wiki/Add-Menu-Item)
 *  [**Compile MyJailbreak**](https://github.com/shanapu/MyJailbreak/wiki/Compile-MyJailbreak)
 *  [**Make Overlays/Icons**](https://github.com/shanapu/MyJailbreak/wiki/Custom-Overlays)
-*  [**EventDay Template**](https://github.com/shanapu/MyJailbreak/wiki/Eventdays-template)
 
 ***
 

@@ -1,4 +1,3 @@
-This plugin allows players to vote and warden or admin to start this or next round the event day teleport war.  
 On Round start all player get teleported to ct spawn. MapFog is on for better hiding. After nodamage time (def. 30sec) the war starts and MapFog disabled.  
 The when a player hit someone / get hit the attacker&victim will swap their positions.  
 

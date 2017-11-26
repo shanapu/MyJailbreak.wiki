@@ -13,7 +13,6 @@ set your own custom command. take a look at "sm_oneinthechamber_cmds_***"
 **ConVars**
 
 ```
-
 // 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
 // -
 // Default: "1"
@@ -23,22 +22,22 @@ sm_oneinthechamber_enable "1"
 
 // Set your custom chat command for Event voting(!oneinthechamber (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
-// Default: "oneinthechamber"
+// Default: "oitc"
 sm_oneinthechamber_cmds_vote "oitc"
 
 // Set your custom chat command for set Event(!setoneinthechamber (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
-// Default: "soneinthechamber, soneinthechamber"
-sm_oneinthechamber_cmds_set "soneinthechamber, soneinthechamber"
+// Default: "soitc, soneinthechamber"
+sm_oneinthechamber_cmds_set "soitc, soneinthechamber"
 
-// 0 - disabled, 1 - allow warden to set oneinthechamber round
+// 0 - disabled, 1 - allow warden to set one in the chamber round
 // -
 // Default: "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_oneinthechamber_warden "1"
 
-// 0 - disabled, 1 - allow admin/vip to set oneinthechamber round
+// 0 - disabled, 1 - allow admin/vip to set one in the chamber round
 // -
 // Default: "1"
 // Minimum: "0.000000"
@@ -50,7 +49,7 @@ sm_oneinthechamber_admin "1"
 // Default: "g"
 sm_oneinthechamber_flag "g"
 
-// 0 - disabled, 1 - allow player to vote for oneinthechamber
+// 0 - disabled, 1 - allow player to vote for one in the chamber
 // -
 // Default: "1"
 // Minimum: "0.000000"
@@ -71,21 +70,21 @@ sm_oneinthechamber_spawn "0"
 // Maximum: "1.000000"
 sm_oneinthechamber_knife_onehit "1"
 
-// When admin set event (!setoneinthechamber) = 0 - start event next round, 1 - start event current round
+// When admin set event (!setoitc) = 0 - start event next round, 1 - start event current round
 // -
 // Default: "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_oneinthechamber_begin_admin "1"
 
-// When warden set event (!setoneinthechamber) = 0 - start event next round, 1 - start event current round
+// When warden set event (!setoitc) = 0 - start event next round, 1 - start event current round
 // -
 // Default: "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_oneinthechamber_begin_warden "1"
 
-// When users vote for event (!oneinthechamber) = 0 - start event next round, 1 - start event current round
+// When users vote for event (!oitc) = 0 - start event next round, 1 - start event current round
 // -
 // Default: "0"
 // Minimum: "0.000000"
@@ -112,7 +111,7 @@ sm_oneinthechamber_teleport_spawn "0"
 // Minimum: "1.000000"
 sm_oneinthechamber_rounds "3"
 
-// Round time in minutes for a single oneinthechamber round
+// Round time in minutes for a single one in the chamber round
 // -
 // Default: "5"
 // Minimum: "1.000000"
@@ -142,7 +141,7 @@ sm_oneinthechamber_cooldown_day "3"
 // Minimum: "0.000000"
 sm_oneinthechamber_cooldown_start "3"
 
-// 0 - disabled, 1 - ignore the cooldown when admin/vip set oneinthechamber round
+// 0 - disabled, 1 - ignore the cooldown when admin/vip set one in the chamber round
 // -
 // Default: "1"
 // Minimum: "0.000000"

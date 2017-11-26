@@ -1,4 +1,3 @@
-This plugin allows players to vote and warden or admin to start this or next round the event day ghost war.  
 On Round start all players are invisible with godmode, every 5 seconds all players become visible & lose godemode for 3 seconds, after that become invisible again. and so on.
   
 **Commands**

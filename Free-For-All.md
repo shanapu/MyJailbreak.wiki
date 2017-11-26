@@ -1,5 +1,5 @@
-This plugin allows players to vote and warden or admin to start this or next round the event day FFA.
-On Round start Ts spawn next to CT. All player can get weapon and move. MapFog is on for better hiding. After nodamage time (def. 30sec) the war all vs all starts and MapFog disabled.  
+On Round start Ts spawn next to CT. All player can get weapon and move. MapFog is on for better hiding.  
+After nodamage time (def. 30sec) the war all vs all starts and MapFog disabled.  
 Or on Round start Ts spawn in open cells with weapons & weaponmenu. (Default)  
 
 **Commands**

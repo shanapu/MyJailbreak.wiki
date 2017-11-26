@@ -261,7 +261,7 @@ sm_zombie_allow_lr "0"
 recomment for sm_zombie_glow "1", put sv_force_transmit_players "1" to your .cfg
 
 
-![](http://shanapu.de/myjb/zombie-2.jpg )![](http://shanapu.de/myjb/zombie-1.jpg )
+![](http://shanapu.de/MyJailbreak/images/zombie-2.jpg )![](http://shanapu.de/MyJailbreak/images/zombie-1.jpg )
 
 
 **Files**

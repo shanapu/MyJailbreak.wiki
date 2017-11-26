@@ -63,6 +63,13 @@ sm_zeus_vote "1"
 // Maximum: "1.000000"
 sm_zeus_spawn "0"
 
+// 0 - disabled, 1 - allow player to drop their zeus
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_zeus_drop "0"
+
 // When admin set event (!setzeus) = 0 - start event next round, 1 - start event current round
 // -
 // Default: "1"

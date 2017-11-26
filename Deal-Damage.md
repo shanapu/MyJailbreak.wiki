@@ -1,5 +1,6 @@
-This plugin allows players to vote and warden or admin to start this or next round the event day deal damage  
-On Round start cells open everybody got godmode. Damage will be shown in mid of screen. Do so muhc damage as you can to enemy team. Team with most damage wins.
+
+On Round start cells open everybody got godmode. Damage will be shown in mid of screen.  
+Do so much damage as you can to enemy team. Team with most damage wins.
 
 **Commands**
 
@@ -104,6 +105,13 @@ sm_dealdamage_begin_daysvote "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_dealdamage_teleport_spawn "0"
+
+// 0 - disabled, 1 - Kill loserteam on event end
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_dealdamage_kill_loser "0"
 
 // 0 - disabled, 1 - enable show results on a Panel
 // -
@@ -221,7 +229,7 @@ sm_dealdamage_overlays_blue "overlays/MyJailbreak/blue"
 sm_dealdamage_overlays_red "overlays/MyJailbreak/red"
 ```
 
-![](http://shanapu.de/myjb/deal.jpg)
+![](http://shanapu.de/MyJailbreak/images/deal.jpg)
 
 
 **Files**

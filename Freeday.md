@@ -1,6 +1,4 @@
-This plugin allows players to vote and warden or admin to start this or next round the event day freeday.  
-Auto Freeday on first round after mapstart (Default).
-On Round start cells open for freeday and enabled damage (Default).
+On Round start cells open for freeday.
 
 **Commands**
 

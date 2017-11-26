@@ -1,4 +1,3 @@
-This plugin allows players to vote and warden or admin to start this or next round the event day catch.  
 On Round start cells open an Ts must "runaway". CT must catch and freeze all Ts by knifing.  
 Ts can unfreeze Freezed Ts by knife them again.  
 CT and T can Sprint with USE-Key (default). 
@@ -234,6 +233,13 @@ sm_catch_sprint_time "3.0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_catch_allow_lr "0"
+
+// 0 - disabled, 1 - Kill loserteam on event end / not for sm_catch_allow_lr '1'
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_catch_kill_loser "0"
 ```
 
 **Files**

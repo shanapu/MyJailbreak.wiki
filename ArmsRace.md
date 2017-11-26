@@ -1,6 +1,5 @@
-This plugin allows players to vote and warden or admin to start this or next round the event day armsrace.  
-All player start with same weapon & get new weapon on kill. When player get knifed the attacker don't get new weapon but victim get back to previous weapon.
-Player kill with last gun from config win match.
+All player start with same weapon & get a new weapon on every kill. When player get knifed the attacker don't get new weapon but victim get back to previous weapon.
+The player who make as fist a kill with last gun from armsrace.ini config (default golden knife) win the match.
 
 **Commands**
 
@@ -166,6 +165,13 @@ sm_armsrace_overlays_enable "1"
 // -
 // Default: "overlays/MyJailbreak/start"
 sm_armsrace_overlays_start "overlays/MyJailbreak/start"
+
+// 0 - disabled, 1 - Kill loserteam on event end / not for sm_armsrace_allow_lr '1'
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_armsrace_kill_loser "0"
 ```
 
 ```

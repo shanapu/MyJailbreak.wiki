@@ -1,4 +1,3 @@
-This plugin allows players to vote and warden or admin to start this or next round the event day hide in the dark.  
 Map is darken. CTs freezed, Cells open and Ts got time to hide on map. CT got a TA Grenade & more movement speed.  
 When CT unfreezed (30sec. default) Ts get freezed (default).  
 

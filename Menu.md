@@ -1,5 +1,7 @@
 This plugins allows players to open a menu with ","-Key (buyammo) or command.   
-It will show different menus for Terrorists, Counter-Terrorists, admin & warden. The menu shows only features that are enabled (e.g at EventDays no warden menu).
+It will show different menus for Terrorists, Counter-Terrorists, admin & warden.  
+The menu shows only features that are enabled (e.g at EventDays no warden menu).  
+Possibiliy to add custom menu item with extra support plugin.
   
 **Commands**
 
@@ -70,13 +72,6 @@ sm_menu_warden "1"
 // Maximum: "1.000000"
 sm_menu_deputy "1"
 
-// 0 - disabled, 1 - enable vote eventdays menu
-// -
-// Default: "1"
-// Minimum: "0.000000"
-// Maximum: "1.000000"
-sm_menu_votedays "1"
-
 // 0 - disabled, 1 - enable set eventdays menu
 // -
 // Default: "1"
@@ -84,12 +79,33 @@ sm_menu_votedays "1"
 // Maximum: "1.000000"
 sm_menu_setdays "1"
 
+// 0 - disabled, 1 - enable vote eventdays menu
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_votedays "1"
+
 // remove 1. & 2. on first page, to avoid conflict with weapon switch
 // -
 // Default: "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_menu_clean "1"
+
+// 0 - use 'config/sorting-eventdays.ini' on event day voting / 1 - Shuffle EventDays on voting
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_shuffle "1"
+
+// 0 - disabled, 1 - allow player vote for 'no Event Day' on eventday voting
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_menu_vote_noevent "1"
 
 // 0 - disabled, 1 - enable close menu after action
 // -
@@ -165,9 +181,52 @@ sm_menu_voteday_cooldown_day "3"
 sm_menu_voteday_cooldown_start "3"
 ```
 
+With extra plugin MyJailbreak - Custom Menu items - `plugins/MyJailbreak/disabled/menu_custom.smx` you can add your own items to the menus.  
+Check the config file for custom menu items `configs/MyJailbreak/menu_custom.cfg`  
+Example:
+```
+"CustomMenuItems" // You need to enable custom_menu.smx to use this!
+{
+	"SoccerBall" // unique ID
+	{
+		// https://forums.alliedmods.net/showthread.php?t=283311
+		"title"			"Soccer Ball" // title show in menu
+		"command"		"ball" // command to execute
+		"role"			"1,2" // 1 = warden, 2 = deputy, 3 = guard, 4 = prisoner, 5 = spec
+		"flags"			"a" // flags for admins/vip
+		"postion"		"top" // position in menu
+	}
+	"Store" // unique ID
+	{
+		"title"			"Store" // title show in menu
+		"command"		"sm_store" // command to execute
+		"role"			"3,4,5" // 1 = warden, 2 = deputy, 3 = guard, 4 = prisoner, 5 = spec
+		"flags"			"" // flags for admins/vip
+		"postion"		"top" // position in menu,
+	}
+	"Suicide" // unique ID
+	{
+		"title"			"Kill yourself" // title show in menu
+		"command"		"kill" // command to execute
+		"role"			"1,2,3,4,5" // 1 = warden, 2 = deputy, 3 = guard, 4 = prisoner, 5 = spec
+		"flags"			"" // flags for admins/vip
+		"postion"		"bottom" // position in menu
+	}
+	"CTBan" // unique ID
+	{
+		"title"			"CT Ban" // title show in menu
+		"command"		"sm_ctban" // command to execute
+		"role"			"1,2,3,4,5" // 1 = warden, 2 = deputy, 3 = guard, 4 = prisoner, 5 = spec
+		"flags"			"a,b,g" // flags for admins/vip
+		"postion"		"bottom" // position in menu
+	}
+}
+
+```
+
 **Menu Structure**
 
-![](http://shanapu.de/myjb/menu.png)    
+![](http://shanapu.de/MyJailbreak/images/menu.png)    
 Warden Menu (picture not uptodate)
 
 ***WardenMenu***
@@ -407,10 +466,13 @@ or
 * Admin menu
 
 
-![](http://shanapu.de/myjb/menu.png)
+![](http://shanapu.de/MyJailbreak/images/menu.png)
 
 **Files**
 
 > /addons/sourcemod/plugins/MyJailbreak/menu.smx  
 > /addons/sourcemod/scripting/MyJailbreak/menu.sp  
+> /addons/sourcemod/plugins/MyJailbreak/disabled/menu_custom.smx
+> /addons/sourcemod/scripting/MyJailbreak/Add-ons/menu_custom.sp
+> /addons/sourcemod/configs/MyJailbreak/menu_custom.cfg  
 > /addons/sourcemod/translation/MyJailbreak.Menu.phrases.txt  
