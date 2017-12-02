@@ -24,7 +24,7 @@
     *    [**ArmsRace**](https://github.com/shanapu/MyJailbreak/wiki/ArmsRace) - Deathmatch inspired by CSGOs arms race
     *    [**Drunken**](https://github.com/shanapu/MyJailbreak/wiki/Drunken) - Deathmatch under bad condisions
     *    [**Zeus**](https://github.com/shanapu/MyJailbreak/wiki/Zeus) - Taser Deathmatch and get a new Zeus on Kill
-    *    [**Torch Relay**](https://github.com/shanapu/MyJailbreak/wiki/TorchRelay) - Random player set on fire. He must burn other to extinguish the fire
+    *    [**Torch Relay**](https://github.com/shanapu/MyJailbreak/wiki/Torch-Relay) - Random player set on fire. He must burn other to extinguish the fire
     *    [**Ghost War**](https://github.com/shanapu/MyJailbreak/wiki/Cowboy) - Deathmatch - you can see the enemy just for seconds
     *    [**Cowboy**](https://github.com/shanapu/MyJailbreak/wiki/Cowboy) - Deathmatch with revolver or dual barettas
     *    [**Knife**](https://github.com/shanapu/MyJailbreak/wiki/Knifefight) - Knife Deathmatch with configurable gravity, iceskate, and thirdperson
