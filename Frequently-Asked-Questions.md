@@ -77,7 +77,7 @@
 <br>
   
   
-`[SM] Exception reported: Invalid convar handle 0 (error 4): Blaming: MyJailbreak/myjailbreak_teamgames.smx  
+`[SM] Exception reported: Invalid convar handle 0 (error 4): Blaming: MyJailbreak/myjailbreak_teamgames.smx` 
 * You have not installed the latest & required version of TeamGames which is 1.1.0.7.
   
   
