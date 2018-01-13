@@ -1080,7 +1080,7 @@ sm_warden_freeday_enable "1"
 // Maximum: "1.000000"
 sm_warden_cmds_freeday "gfd, setfreeday, sfd"
 
-// Set your custom chat command for give a freeday(!givefreeday (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// Set your custom chat command for remove a freeday(!removefreeday (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "rfd, nofreeday"
 // Minimum: "0.000000"
