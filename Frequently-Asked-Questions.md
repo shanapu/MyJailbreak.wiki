@@ -5,7 +5,7 @@
 * [Black icons above players head](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#black-icons-above-players-head)
 * [The config files are not getting generated](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#the-config-files-are-not-getting-generated)
 * [How to disable kill reason menu after a guard kill a prisoner?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-to-disable-kill-reason-menu)
-* [Prisoner can't hurt/kill each other on FFA events](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#Prisoner-cant-hurt-kill-each-other-on-FFA-events)
+* [Prisoner can't hurt/kill each other on FFA events](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#prisoner-cant-hurtkill-each-other-on-ffa-events)
 * [How could I add own menu items?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-add-own-menu-items)
 * [How could I make my own overlays/icons?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#how-could-i-make-own-overlaysicons)
 * [Where do I download the latest Sm_hosties (beta)?](https://github.com/shanapu/MyJailbreak/wiki/Frequently-Asked-Questions#where-do-i-download-the-latest-sm_hosties-beta)
