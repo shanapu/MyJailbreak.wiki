@@ -54,7 +54,7 @@
 `[SM] Fatal error encountered parsing translation file "MyJailbreak.XXXXXXX.phrases.txt"`  
 `[SM] Error (line 0, column 0): Stream failed to open`
 
-* You havn't copied all nessacary translation files to your .../addons/sourcemod/translation/ folder 
+* You haven't copied all necessary translation files to your .../addons/sourcemod/translation/ folder 
   
   
 <br>
