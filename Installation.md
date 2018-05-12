@@ -13,7 +13,7 @@
 ### Requires plugins
   
 * Sourcemod 1.8.0+
-* SM hosties 2 https://github.com/dataviruset/sm-hosties/ use the Beta branch (version 2.2.3)
+* SM hosties 2 https://github.com/dataviruset/sm-hosties/
 
 ### Recommend/Optional plugins/extensions
 
