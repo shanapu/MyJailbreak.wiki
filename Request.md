@@ -38,6 +38,11 @@ set your own custom command. take a look at "sm_refuse_cmd" "sm_repeat_cmd" "sm_
 // Default: "1"
 sm_request_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.Request{default}]"
+sm_request_prefix "[{green}MyJB.Request{default}]"
+
 // 0 - disabled, 1 - enable sounds 
 // -
 // Default: "1"
