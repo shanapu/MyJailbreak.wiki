@@ -1,5 +1,7 @@
 This plugins open a Gunmenu to players. Terrorists only on EventDays.  
 
+![](http://shanapu.de/MyJailbreak/images/weapons.jpg)
+
 **Commands**
 
 ```
@@ -17,6 +19,11 @@ set your own custom command. take a look at "sm_weapons_cmds"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_weapons_enable "1"
+
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.Weapons{default}]"
+sm_weapons_prefix "[{green}MyJB.Weapons{default}]"
 
 // Set your custom chat command for weapon menu(!weapon (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
@@ -106,9 +113,13 @@ sm_weapons_jbmenu "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_weapons_cleanmenu "1"
-```
 
-![](http://shanapu.de/MyJailbreak/images/weapons.jpg)
+// Max usages of !guns command allowed
+// -
+// Default: "0"
+// Minimum: "0.000000"
+sm_weapons_max_usages "0"
+```
 
 
 **Files**
