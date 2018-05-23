@@ -21,6 +21,11 @@ set your own custom command. take a look at "sm_war_cmds_***"
 // Maximum: "1.000000"
 sm_war_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.War{default}]"
+sm_war_prefix "[{green}MyJB.War{default}]"
+
 // Set your custom chat command for Event voting(!war (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "warfare"
@@ -62,7 +67,7 @@ sm_war_vote "1"
 // Default: "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-sm_war_spawn "0"
+sm_war_spawn "1"
 
 // When admin set event (!setwar) = 0 - start event next round, 1 - start event current round
 // -
