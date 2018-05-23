@@ -13,12 +13,18 @@ set your own custom command. take a look at "sm_armsrace_cmds_***"
 **ConVars**
 
 ```
+
 // 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
 // -
 // Default: "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_armsrace_enable "1"
+
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.ArmsRace{default}]"
+sm_armsrace_prefix "[{green}MyJB.ArmsRace{default}]"
 
 // Set your custom chat command for Event voting(!armsrace (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
@@ -61,7 +67,7 @@ sm_armsrace_vote "1"
 // Default: "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-sm_armsrace_spawn "0"
+sm_armsrace_spawn "1"
 
 // 0 - disabled, 1 - use random spawns on map (sm_armsrace_spawn 1)
 // -
