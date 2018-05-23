@@ -16,6 +16,11 @@ set your own custom commands. take a look at "sm_lastguard_cmds"
 // Maximum: "1.000000"
 sm_lastguard_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.LastGuardRule{default}]"
+sm_lastguard_prefix "[{green}MyJB.LastGuardRule{default}]"
+
 // Set your custom chat command for Last Guard Rule(!lastguard (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "lg, lgr, lastguardrule"
