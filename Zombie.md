@@ -2,6 +2,8 @@ This plugin allows players to vote and warden to set next rounds to zombie escap
 On Round start Ts spawn in open cells with weapons & weaponmenu. CT are zombies with a zombie model, and increased HP per enemey.  
 Zombies freezed for 35sec (default) so T can hide &/or climb. Zombies got wallhack and nightvision. 
 
+![](http://shanapu.de/MyJailbreak/images/zombie-2.jpg )![](http://shanapu.de/MyJailbreak/images/zombie-1.jpg )
+
 **Commands**
 
 ```
@@ -265,8 +267,6 @@ sm_zombie_allow_lr "0"
 ```
 recomment for sm_zombie_glow "1", put sv_force_transmit_players "1" to your .cfg
 
-
-![](http://shanapu.de/MyJailbreak/images/zombie-2.jpg )![](http://shanapu.de/MyJailbreak/images/zombie-1.jpg )
 
 
 **Files**
