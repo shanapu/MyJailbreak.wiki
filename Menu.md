@@ -24,6 +24,11 @@ set your own custom command. take a look at "sm_menu_cmds_***"
 // Maximum: "1.000000"
 sm_menu_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.Menu{default}]"
+sm_menu_prefix "[{green}MyJB.Menu{default}]"
+
 // Set your custom chat command for open menu(!menu (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "panel, menus, m"
@@ -230,6 +235,8 @@ Example:
 Warden Menu (picture not uptodate)
 
 ***WardenMenu***
+
+sturcture maybe not uptodate
 
 * Weapon Menu
 * Open Cells
