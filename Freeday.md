@@ -19,6 +19,11 @@ set your own custom command. take a look at "sm_freeday_cmds_***"
 // Maximum: "1.000000"
 sm_freeday_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.FreeDay{default}]"
+sm_freeday_prefix "[{green}MyJB.FreeDay{default}]"
+
 // Set your custom chat command for Event voting(!freeday (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "fd, free"
