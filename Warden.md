@@ -17,6 +17,16 @@ This plugins allows players to take control over the prison as warden/headguard/
 * Shoot weapons on ground to remove them.
 * Determine a deputy with various warden features.
   
+![](http://shanapu.de/MyJailbreak/images/warden2.jpg)  
+  
+![](http://shanapu.de/MyJailbreak/images/sparks.jpg)  
+
+![](http://shanapu.de/MyJailbreak/images/icons-fix.jpg)
+  
+[![marker video](http://shanapu.de/MyJailbreak/images/marker.jpg)](http://www.youtube.com/watch?v=tp6k_Q6K37c)  
+  
+[![handcuffs video](http://shanapu.de/MyJailbreak/images/cuffs.jpg)](http://www.youtube.com/watch?v=-KkQ3hs0dsU)  
+
 **Commands**  
 
 ```
@@ -66,6 +76,11 @@ set your own custom admin command. take a look at "sm_warden_cmds_FEATURENAME"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_warden_enable "1"
+
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.Warden{default}]"
+sm_warden_prefix "[{green}MyJB.Warden{default}]"
 
 // Set your custom chat commands for become warden(!warden (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
@@ -160,7 +175,7 @@ sm_warden_remove_lr "0"
 // Time in seconds a the warden of last round must wait until become warden again, to give other player chance to be warden (need sm_warden_stay '0')
 // -
 // Default: "15.0"
-// Minimum: "5.000000"
+// Minimum: "0.000000"
 sm_warden_cooldown_roundstart "15.0"
 
 // 0 - disabled, 1 - Will use hint and center text
@@ -189,10 +204,15 @@ sm_warden_model_path "models/player/custom_player/legacy/security/security.mdl"
 // Maximum: "1.000000"
 sm_warden_sounds_enable "1"
 
-// Path to the soundfile which should be played for a int warden.
+// Path to the soundfile which should be played to all player for new warden.
 // -
 // Default: "music/MyJailbreak/warden.mp3"
 sm_warden_sounds_warden "music/MyJailbreak/warden.mp3"
+
+// Path to the soundfile which should be played for the new warden.
+// -
+// Default: "music/MyJailbreak/youwarden.mp3"
+sm_warden_sounds_youwarden "music/MyJailbreak/youwarden.mp3"
 
 // Path to the soundfile which should be played when there is no warden anymore.
 // -
@@ -205,6 +225,11 @@ sm_warden_sounds_unwarden "music/MyJailbreak/unwarden.mp3"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_warden_overlays_enable "1"
+
+// Path to the warden Overlay DONT TYPE .vmt or .vft
+// -
+// Default: "overlays/MyJailbreak/warden"
+sm_warden_overlays_warden "overlays/MyJailbreak/warden"
 
 // 0 - disabled, 1 - enable this MyJailbreak SourceMod plugin
 // -
@@ -1147,16 +1172,6 @@ sm_warden_cmds_withheld_lr "nolr, noLR"
 sm_warden_cmds_lr "lr,lastrequest"
 ```
 
-
-![](http://shanapu.de/myjb/warden.jpg)  
-  
-![](http://shanapu.de/myjb/sparks.jpg)  
-
-![](http://shanapu.de/myjb/icons-fix.jpg)
-  
-[![marker video](http://shanapu.de/myjb/marker.jpg)](http://www.youtube.com/watch?v=tp6k_Q6K37c)  
-  
-[![handcuffs video](http://shanapu.de/myjb/cuffs.jpg)](http://www.youtube.com/watch?v=-KkQ3hs0dsU)  
 
 **Files**
 
