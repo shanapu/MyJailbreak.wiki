@@ -17,6 +17,11 @@ set your own custom command. take a look at "sm_teleport_cmds_***"
 // Maximum: "1.000000"
 sm_teleport_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.TeleportWar{default}]"
+sm_teleport_prefix "[{green}MyJB.TeleportWar{default}]"
+
 // Set your custom chat command for Event voting(!teleport (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "freeforall, dm, deathmatch"
