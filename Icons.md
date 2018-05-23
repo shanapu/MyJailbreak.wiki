@@ -1,4 +1,12 @@
 Shows a icon above the players head for guard, prisoner, warden, deputy, cuffed, rebel, freeday
+  
+![](http://shanapu.de/MyJailbreak/images/icons-fix.jpg)
+  
+**Commands**  
+
+```
+sm_icons - Allows player to toggle the player icons
+```
 
 **ConVars**
 
@@ -87,12 +95,22 @@ sm_icons_cuffs_path "decals/MyJailbreak/cuffed"
 // Default: "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-sm_warden_icons_freeday_enable "1"
+sm_icons_freeday_enable "1"
 
 // Path to the freeday icon DONT TYPE .vmt or .vft
 // -
 // Default: "decals/MyJailbreak/freeday"
-sm_warden_icons_freeday "decals/MyJailbreak/freeday"
+sm_icons_freeday "decals/MyJailbreak/freeday"
+
+// Set your custom chat commands for toggle Icons(!icons (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "icon"
+sm_icons_cmds "icon"
+
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.Icons{default}]"
+sm_icons_prefix "[{green}MyJB.Icons{default}]"
 ```
 
 **Files**
