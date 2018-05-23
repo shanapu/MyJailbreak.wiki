@@ -25,6 +25,11 @@ sm_removequeue- Allows the admin to remove player from queue to CT.
 **ConVars**
 
 ```
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.Ratio{default}]"
+sm_ratio_prefix "[{green}MyJB.Ratio{default}]"
+
 // Set your custom chat command for become guard(!guard (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "g, ct, guards"
@@ -171,10 +176,18 @@ sm_ratio_respawn "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_ratio_swap_spec_queue "1"
+
+// 1 - disabled guard queue, 0 - enable guard queue
+// -
+// Default: "0"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_ratio_disable_queue "0"
 ```
 
 **Files**
 
 > /addons/sourcemod/plugins/MyJailbreak/ratio.smx  
 > /addons/sourcemod/scripting/MyJailbreak/ratio.sp  
+> /addons/sourcemod/configs/MyJailbreak/questions.cfg 
 > /addons/sourcemod/translation/MyJailbreak.Ratio.phrases.txt  
