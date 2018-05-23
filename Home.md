@@ -7,27 +7,28 @@
 *  [**Weapons**](https://github.com/shanapu/MyJailbreak/wiki/Weapons) - weapon menus for CT &/or T(in event round)
 *  [**PlayerTags**](https://github.com/shanapu/MyJailbreak/wiki/Player-Tags) - add player tags for T, T.Admin, CT, CT.Admin, W, WA.Admin in chat &/or stats
 *  [**Ratio**](https://github.com/shanapu/MyJailbreak/wiki/Ratio) - Manage team ratios and a queue system for prisoners to join guard through
+*  [**Icons**](https://github.com/shanapu/MyJailbreak/wiki/Icons) - a Icon above players head with his role
 *  [**HUD**](https://github.com/shanapu/MyJailbreak/wiki/HUD) - a Players HUD to display game informations
 *  [**MyJailbreak core**](https://github.com/shanapu/MyJailbreak/wiki/myjailbreak-core)
     *    [**War**](https://github.com/shanapu/MyJailbreak/wiki/War) - CT vs T Team Deathmatch
     *    [**Free For All**](https://github.com/shanapu/MyJailbreak/wiki/Free-for-all) - Deathmatch
     *    [**Zombie**](https://github.com/shanapu/MyJailbreak/wiki/Zombie) - CT(zombie) vs T(Human) stripped down zombiereloaded
-    *    [**NoScope**](https://github.com/shanapu/MyJailbreak/wiki/Noscope) - No Scope Deathmatch with low gravity & configurable or random sniper
-    *    [**HE Battle**](https://github.com/shanapu/MyJailbreak/wiki/Hebattle) - Grenade Deathmatch with low gravity
+    *    [**NoScope**](https://github.com/shanapu/MyJailbreak/wiki/No-Scope) - No Scope Deathmatch with low gravity & configurable or random sniper
+    *    [**HE Battle**](https://github.com/shanapu/MyJailbreak/wiki/HE-Battle) - Grenade Deathmatch with low gravity
     *    [**Hide in the Dark**](https://github.com/shanapu/MyJailbreak/wiki/Hide-in-the-dark) - CT(Seeker) vs T(Hider) kind of HideNseek
     *    [**Teleport**](https://github.com/shanapu/MyJailbreak/wiki/TeleportWar) - Deathmatch where all player are only visible for seconds in interval
-    *    [**Catch & Freeze**](https://github.com/shanapu/MyJailbreak/wiki/Catchfreeze) - CT must catch all T (freeze tag)
+    *    [**Catch & Freeze**](https://github.com/shanapu/MyJailbreak/wiki/Catch-&-Freeze) - CT must catch all T (freeze tag)
     *    [**DuckHunt**](https://github.com/shanapu/MyJailbreak/wiki/DuckHunt) - CT(hunter) with nova vs T(chicken in 3th person) with 'nades
     *    [**Deal Damage**](https://github.com/shanapu/MyJailbreak/wiki/DealDamage) - Deal so much damage as you can to enemy team. Team with most damage dealed wins
-    *    [**Suicide Bomber**](https://github.com/shanapu/MyJailbreak/wiki/SuicideBomber) - Ts got suicide bombs to kill all CTs
+    *    [**Suicide Bomber**](https://github.com/shanapu/MyJailbreak/wiki/Suicide-Bomber) - Ts got suicide bombs to kill all CTs
     *    [**One In the Chamber**](https://github.com/shanapu/MyJailbreak/wiki/oneinthechamber) - Deathmatch inspired by CODs One inthe chamber game mode
     *    [**ArmsRace**](https://github.com/shanapu/MyJailbreak/wiki/ArmsRace) - Deathmatch inspired by CSGOs arms race
     *    [**Drunken**](https://github.com/shanapu/MyJailbreak/wiki/Drunken) - Deathmatch under bad condisions
     *    [**Zeus**](https://github.com/shanapu/MyJailbreak/wiki/Zeus) - Taser Deathmatch and get a new Zeus on Kill
     *    [**Torch Relay**](https://github.com/shanapu/MyJailbreak/wiki/Torch-Relay) - Random player set on fire. He must burn other to extinguish the fire
-    *    [**Ghost War**](https://github.com/shanapu/MyJailbreak/wiki/Cowboy) - Deathmatch - you can see the enemy just for seconds
+    *    [**Ghost War**](https://github.com/shanapu/MyJailbreak/wiki/Ghosts) - Deathmatch - you can see the enemy just for seconds
     *    [**Cowboy**](https://github.com/shanapu/MyJailbreak/wiki/Cowboy) - Deathmatch with revolver or dual barettas
-    *    [**Knife**](https://github.com/shanapu/MyJailbreak/wiki/Knifefight) - Knife Deathmatch with configurable gravity, iceskate, and thirdperson
+    *    [**Knife**](https://github.com/shanapu/MyJailbreak/wiki/Knife-Fight) - Knife Deathmatch with configurable gravity, iceskate, and thirdperson
     *    [**Freeday**](https://github.com/shanapu/MyJailbreak/wiki/Freeday) - Auto freeday on first round &/or if there is no CT
 
 ***Features:***
@@ -57,7 +58,7 @@ https://github.com/shanapu/MyJailbreak/commits/dev
   
   
   
-coded with ![](http://shanapu.de/githearth-small.png) free software
+coded with ![](http://shanapu.de/images/githearth-small.png) free software
 
 **We would be happy and very pleased if you want to join our project as equal collaborator. 
 Even if you are a beginner and willing to learn or you just want to help with translations.** 
