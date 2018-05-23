@@ -19,6 +19,11 @@ set your own custom commands. take a look at "sm_drunk_cmd_***"
 // Maximum: "1.000000"
 sm_drunk_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.Drunken{default}]"
+sm_drunk_prefix "[{green}MyJB.Drunken{default}]"
+
 // Set your custom chat command for Event voting(!drunk (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "drunken"
@@ -60,7 +65,7 @@ sm_drunk_vote "1"
 // Default: "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-sm_drunk_spawn "0"
+sm_drunk_spawn "1"
 
 // When admin set event (!setdrunk) = 0 - start event next round, 1 - start event current round
 // -
