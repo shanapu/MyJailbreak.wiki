@@ -22,6 +22,11 @@ set your own custom command. take a look at "sm_catch_cmds_***"
 // Maximum: "1.000000"
 sm_catch_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.Catch{default}]"
+sm_catch_prefix "[{green}MyJB.Catch{default}]"
+
 // Set your custom chat command for Event voting(!catch (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "cat, catchfreeze"
@@ -240,6 +245,7 @@ sm_catch_allow_lr "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_catch_kill_loser "0"
+
 ```
 
 **Files**
