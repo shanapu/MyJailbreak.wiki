@@ -1,5 +1,10 @@
+This plugins give players tags in stats & chat for team (T,CT) and "rank" (VIP/admin/warden).  
 
-This plugins give players tags for team (T,CT) and "rank" (VIP/admin/warden) in stats &/or chat.  
+**Commands**  
+
+```
+sm_incognito - Allows admin to toggle incognito - show default tags instead of admin tags
+```
 
 **ConVars**
 
@@ -25,46 +30,60 @@ sm_playertag_stats "1"
 // Maximum: "1.000000"
 sm_playertag_chat "1"
 
-// Set the flag for Owner
+// 0 - disabled, 1 - don't overwrite chat tags given by extern plugins ccc, togsclantags or zephyrus store
 // -
-// Default: "z"
-sm_playertag_ownerflag "z"
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_playertag_extern "1"
 
-// Set the flag for CoOwner
-// -
-// Default: "r"
-sm_playertag_coownerflag "r"
-
-// Set the flag for Super Admin
-// -
-// Default: "s"
-sm_playertag_superadminflag "s"
-
-// Set the flag for admin
-// -
-// Default: "d"
-sm_playertag_adminflag "d"
-
-// Set the flag for VIP
-// -
-// Default: "t"
-sm_playertag_vipflag "t"
-
-// Set the flag for VIP2
-// -
-// Default: "a"
-sm_playertag_vip2flag "a"
-
-// 0 - only show tags for warden, deputy, admin & vip (no overwrite for prisionor & guards) 1 - enable tags for prisoner & guards, too
+// 0 - if no tag is set in config clear the tag (show nothing) / 1 - if no tag is set in config show players steam group tag
 // -
 // Default: "1"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
 sm_playertag_overwrite "1"
+
+// 0 - admins & VIP will recieve their tags right after join / 1 - admins & VIP will join inkognito without admin tags.
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_playertag_inkognito_join "1"
+
+// seconds how long admins stay inkognito after switch back automatic - 0 - disabled, 
+// -
+// Default: "50"
+// Minimum: "0.000000"
+sm_playertag_inkognito_time "50"
+
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.Tag{default}]"
+sm_playertag_prefix "[{green}MyJB.Tag{default}]"
+
+// 0 - admins & VIP will recieve their tags right after join / 1 - admins & VIP will join incognito without admin tags.
+// -
+// Default: "1"
+// Minimum: "0.000000"
+// Maximum: "1.000000"
+sm_playertag_incognito_join "1"
+
+// seconds how long admins stay incognito - 0 - disabled, you have to !incognito to enable
+// -
+// Default: "120"
+// Minimum: "0.000000"
+sm_playertag_incognito_time "120"
+
+// Set your custom chat commands for toggle incognito mode(!incognito (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
+// -
+// Default: "undercover, incog"
+sm_playertag_cmds "undercover, incog"
 ```
 
 **Files**
 
 > /addons/sourcemod/plugins/MyJailbreak/playertag.smx  
-> /addons/sourcemod/scripting/MyJailbreak/playertag.sp  
+> /addons/sourcemod/scripting/MyJailbreak/playertag.sp 
+> /addons/sourcemod/configs/MyJailbreak/player_tags.cfg  
 > /addons/sourcemod/translation/MyJailbreak.PlayerTag.phrases.txt  
