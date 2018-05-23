@@ -3,6 +3,9 @@ It will show different menus for Terrorists, Counter-Terrorists, admin & warden.
 The menu shows only features that are enabled (e.g at EventDays no warden menu).  
 Possibiliy to add custom menu item with extra support plugin.
   
+![](http://shanapu.de/MyJailbreak/images/menu.png)    
+Warden Menu (picture not uptodate)
+
 **Commands**
 
 ```
