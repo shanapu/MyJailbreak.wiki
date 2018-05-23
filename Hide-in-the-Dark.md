@@ -20,6 +20,11 @@ set your own custom command. take a look at "sm_hide_cmds_***"
 // Maximum: "1.000000"
 sm_hide_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.Hide{default}]"
+sm_hide_prefix "[{green}MyJB.Hide{default}]"
+
 // Set your custom chat command for Event voting(!hide (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "hidenseek"
