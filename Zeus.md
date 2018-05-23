@@ -20,6 +20,11 @@ set your own custom command. take a look at "sm_zeus_cmds_***"
 // Maximum: "1.000000"
 sm_zeus_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.Zeus{default}]"
+sm_zeus_prefix "[{green}MyJB.Zeus{default}]"
+
 // Set your custom chat command for Event voting(!zeus (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "taser"
@@ -61,7 +66,7 @@ sm_zeus_vote "1"
 // Default: "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-sm_zeus_spawn "0"
+sm_zeus_spawn "1"
 
 // 0 - disabled, 1 - allow player to drop their zeus
 // -
