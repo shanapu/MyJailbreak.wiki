@@ -19,6 +19,11 @@ set your own custom command. take a look at "sm_hebattle_cmds_***"
 // Maximum: "1.000000"
 sm_hebattle_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.HEBattle{default}]"
+sm_hebattle_prefix "[{green}MyJB.HEBattle{default}]"
+
 // Set your custom chat command for Event voting(!hebattle_ (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "he, heb"
@@ -60,7 +65,7 @@ sm_hebattle_vote "1"
 // Default: "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-sm_hebattle_spawn "0"
+sm_hebattle_spawn "1"
 
 // When admin set event (!sethebattle) = 0 - start event next round, 1 - start event current round
 // -
