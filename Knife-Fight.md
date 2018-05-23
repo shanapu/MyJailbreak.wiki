@@ -19,6 +19,11 @@ set your own custom command. take a look at "sm_knifefight_cmds_***"
 // Maximum: "1.000000"
 sm_knifefight_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.KnifeFight{default}]"
+sm_knifefight_prefix "[{green}MyJB.KnifeFight{default}]"
+
 // Set your custom chat command for Event voting(!knifefight (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "knifeday"
@@ -60,7 +65,7 @@ sm_knifefight_vote "1"
 // Default: "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-sm_knifefight_spawn "0"
+sm_knifefight_spawn "1"
 
 // When admin set event (!setknifefight) = 0 - start event next round, 1 - start event current round
 // -
