@@ -21,6 +21,11 @@ set your own custom command. take a look at "sm_zombie_cmds_***"
 // Maximum: "1.000000"
 sm_zombie_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.Zombie{default}]"
+sm_zombie_prefix "[{green}MyJB.Zombie{default}]"
+
 // Set your custom chat command for Event voting(!zombie (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "zd, zomb, z"
@@ -97,7 +102,7 @@ sm_zombie_teleport_spawn "0"
 // Default: "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-sm_zombie_spawn "0"
+sm_zombie_spawn "1"
 
 // 0 - disabled, 1 - enable infinty ammo (with reload) for humans
 // -
