@@ -47,4 +47,4 @@
 
 [**Thread at Alliedmodders**](https://forums.alliedmods.net/showthread.php?t=283212)
 
-coded with ![](http://shanapu.de/githearth-small.png) free software
+coded with ![](http://shanapu.de/images/githearth-small.png) free software
