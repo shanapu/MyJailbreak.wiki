@@ -22,6 +22,11 @@ set your own custom command. take a look at "sm_suicidebomber_cmds_***"
 // Maximum: "1.000000"
 sm_suicidebomber_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.SuicideBomber{default}]"
+sm_suicidebomber_prefix "[{green}MyJB.SuicideBomber{default}]"
+
 // Set your custom chat commands for Event voting(!suicidebomber (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "suicide, jihad, bomber"
