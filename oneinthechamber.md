@@ -20,6 +20,11 @@ set your own custom command. take a look at "sm_oneinthechamber_cmds_***"
 // Maximum: "1.000000"
 sm_oneinthechamber_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.OneInTheChamber{default}]"
+sm_oneinthechamber_prefix "[{green}MyJB.OneInTheChamber{default}]"
+
 // Set your custom chat command for Event voting(!oneinthechamber (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "oitc"
@@ -61,7 +66,7 @@ sm_oneinthechamber_vote "1"
 // Default: "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-sm_oneinthechamber_spawn "0"
+sm_oneinthechamber_spawn "1"
 
 // 0 - Knife does normal damage, 1 - Knife one-hit
 // -
