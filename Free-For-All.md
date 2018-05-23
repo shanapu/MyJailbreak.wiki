@@ -21,6 +21,11 @@ set your own custom command. take a look at "sm_ffa_cmds_***"
 // Maximum: "1.000000"
 sm_ffa_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.FFA{default}]"
+sm_ffa_prefix "[{green}MyJB.FFA{default}]"
+
 // Set your custom chat command for Event voting(!ffa (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "freeforall, dm, deathmatch"
@@ -62,7 +67,7 @@ sm_ffa_vote "1"
 // Default: "0"
 // Minimum: "0.000000"
 // Maximum: "1.000000"
-sm_ffa_spawn "0"
+sm_ffa_spawn "1"
 
 // When admin set event (!setffa) = 0 - start event next round, 1 - start event current round
 // -
