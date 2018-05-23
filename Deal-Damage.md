@@ -21,6 +21,11 @@ set your own custom command. take a look at "sm_dealdamage_cmds_***"
 // Maximum: "1.000000"
 sm_dealdamage_enable "1"
 
+// Set your chat prefix for this plugin.
+// -
+// Default: "[{green}MyJB.DealDamage{default}]"
+sm_dealdamage_prefix "[{green}MyJB.DealDamage{default}]"
+
 // Set your custom chat command for Event voting(!dealdamage (no 'sm_'/'!')(seperate with comma ', ')(max. 12 commands))
 // -
 // Default: "dd, damage, deal"
