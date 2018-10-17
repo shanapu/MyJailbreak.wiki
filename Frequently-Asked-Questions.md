@@ -99,12 +99,10 @@ Here is a sample [pure_server_whitelist.txt for MyJailbreak](https://gist.github
 ### Big red error boxes instead of player models
 Maybe you have a problem with your FastDL files.  
 1. Check you have put all nessesary files to your game server([step 3](https://github.com/shanapu/MyJailbreak/wiki/Installation)) & FastDL server([step 4](https://github.com/shanapu/MyJailbreak/wiki/Installation)).  
-2. Does the custom sounds and overlays work? If yes, there is a problem with sm_downloader or `downloads.ini`. If not, there is a problem with your FastDL(-Url).  
-3. Check you have add the content of `downloads.txt` to your servers `csgo/addons/sourcemod/configs/downloads.ini`([step 5](https://github.com/shanapu/MyJailbreak/wiki/Installation)).  
-4. Check when you connecting on server that all nessesary files get downloaded. After connection open console and look for something like:  `Downloading http://YourFastDL.tld/csgo/models/player/custom_player/legacy/security/security.mdl.bz2` 
+2. Check when you connecting on server that all nessesary files get downloaded. After connection open console and look for something like:  `Downloading http://YourFastDL.tld/csgo/models/player/custom_player/legacy/security/security.mdl.bz2` 
 `Download finished! `  
-5. If download failed. Try your FastDL URL in a Browser. Files should be downloadable.  
-6. If you inadvertently installed ["Random Player Models (CPS) (1.0.2) by Mitchell"](https://forums.alliedmods.net/showthread.php?p=2140485) together with [CustomPlayerSkins](https://forums.alliedmods.net/showthread.php?t=240703). You don't need it for MyJailbreak. Remove "Random Player Models (CPS) (1.0.2) by Mitchell".  
+3. If download failed. Try your FastDL URL in a Browser. Files should be downloadable.  
+4. If you inadvertently installed ["Random Player Models (CPS) (1.0.2) by Mitchell"](https://forums.alliedmods.net/showthread.php?p=2140485) together with [CustomPlayerSkins](https://forums.alliedmods.net/showthread.php?t=240703). You don't need it for MyJailbreak. Remove "Random Player Models (CPS) (1.0.2) by Mitchell".  
 
 
 <br><br>
