@@ -169,8 +169,212 @@ here is a [temporary fix by franc1sco](https://forums.alliedmods.net/showpost.ph
   
   
 ### How can I change the models of prisoners & guards?
-* Change the models of a team is not a part of MyJailbreak. 
-Use this: [sm_skinchooser](https://forums.alliedmods.net/showthread.php?p=780243)
+* Change the models of a team is not a part of MyJailbreak.   
+~~Use this: [sm_skinchooser](https://forums.alliedmods.net/showthread.php?p=780243)~~
+
+<details>
+  <summary>User contribution for player models:</summary>
+
+by [Black Man](https://steamcommunity.com/id/sNok3_Black/)
+
+### How to add default player models to both Guardians and Prisoners:
+As many people encountered this problem and many have tried to use Skinchooser, there is an **easier way to set default models which don't need Armfix by Franc1sco which also repairs the warden's hands bug.**
+The plugin called [Player Models by Flags](https://forums.alliedmods.net/showthread.php?t=277637) is an easy plugin to use and to make it work with MyJailbreak: **I have removed the gun check which was in conflict with sm_hosties and the Prisoners didn't strip of a weapon in case they picked it up during the previous round.**
+I want to mantion that I'm not the author of the plugin and I don't have any right upon it. All credits go to [boomix](https://forums.alliedmods.net/member.php?u=260232) because he made the whole plugin and I have just found the fix for MyJailbreak. Here the source code of the working plugin:
+  
+  ```c++
+  #pragma semicolon 1
+
+#define DEBUG
+
+#include <sourcemod>
+#include <sdktools>
+#include <cstrike>
+#include <sdkhooks>
+#include <smlib>
+
+char g_sConfigFile[PLATFORM_MAX_PATH];
+
+char def_ct_model_path[PLATFORM_MAX_PATH];
+char def_ct_arms_path[PLATFORM_MAX_PATH];
+char def_t_model_path[PLATFORM_MAX_PATH];
+char def_t_arms_path[PLATFORM_MAX_PATH];
+bool g_bHasCustomModel[MAXPLAYERS + 1];
+
+#define LoopAllPlayers(%1) for(int %1=1;%1<=MaxClients;++%1)\
+if(IsClientInGame(%1))
+
+
+public Plugin myinfo = 
+{
+	name = "Player models by flags",
+	author = "boomix",
+	description = "Player models by flags - edit for MyJailbreak",
+	version = "1.2.MyJBedit",
+	url = "http://google.lv"
+};
+
+public void OnPluginStart()
+{
+	BuildPath(Path_SM, g_sConfigFile, sizeof(g_sConfigFile), "configs/models/skins.txt");
+	HookEvent("player_spawn", FMBF_PlayerSpawn, EventHookMode_Post);
+}
+
+public void OnClientPutInServer(int client)
+{
+	g_bHasCustomModel[client] = false;
+}
+
+public Action FMBF_PlayerSpawn(Handle event, const char[] name, bool dontBroadcast) 
+{
+
+	int client = GetClientOfUserId(GetEventInt(event, "userid"));
+	g_bHasCustomModel[client] = false;
+	
+	KeyValues kv = CreateKeyValues("player_models");
+
+	kv.ImportFromFile(g_sConfigFile);
+ 
+	if (!kv.GotoFirstSubKey())
+	{
+		return Plugin_Handled;
+	}
+ 
+	char section_name[10], model_path[PLATFORM_MAX_PATH], arms_path[PLATFORM_MAX_PATH];
+
+	do
+	{
+		//Importing stuff from keyvalues
+		kv.GetSectionName(section_name, sizeof(section_name));
+		kv.GetString("model_path", model_path, sizeof(model_path));
+		kv.GetString("arms_path", arms_path, sizeof(arms_path));
+		
+		//--CT-- default model&arms
+		if(StrEqual(section_name, "def-ct"))
+		{
+			def_ct_model_path = model_path;
+			def_ct_arms_path = arms_path;
+		}
+		
+		//--T-- default model&arms
+		else if(StrEqual(section_name, "def-t"))
+		{
+			def_t_model_path = model_path;
+			def_t_arms_path = arms_path;
+		}
+	
+		//Getting flag and team
+		char brake[2][30];
+		ExplodeString(section_name, "-", brake, sizeof(brake), sizeof(brake[]));
+		
+		char charflag[30], charteam[30];
+		charflag = brake[0];
+		charteam = brake[1];
+		
+		FlagStringToInt(charflag, "a", ADMFLAG_RESERVATION);
+		FlagStringToInt(charflag, "b", ADMFLAG_GENERIC);
+		FlagStringToInt(charflag, "c", ADMFLAG_KICK);
+		FlagStringToInt(charflag, "d", ADMFLAG_BAN);
+		FlagStringToInt(charflag, "e", ADMFLAG_UNBAN);
+		FlagStringToInt(charflag, "f", ADMFLAG_SLAY);
+		FlagStringToInt(charflag, "g", ADMFLAG_CHANGEMAP);
+		FlagStringToInt(charflag, "h", 128);
+		FlagStringToInt(charflag, "i", ADMFLAG_CONFIG);
+		FlagStringToInt(charflag, "j", ADMFLAG_CHAT);
+		FlagStringToInt(charflag, "k", ADMFLAG_VOTE);
+		FlagStringToInt(charflag, "l", ADMFLAG_PASSWORD);
+		FlagStringToInt(charflag, "m", ADMFLAG_RCON);
+		FlagStringToInt(charflag, "n", ADMFLAG_CHEATS);
+		FlagStringToInt(charflag, "z", ADMFLAG_ROOT);
+		FlagStringToInt(charflag, "o", ADMFLAG_CUSTOM1);
+		FlagStringToInt(charflag, "p", ADMFLAG_CUSTOM2);
+		FlagStringToInt(charflag, "q", ADMFLAG_CUSTOM3);
+		FlagStringToInt(charflag, "r", ADMFLAG_CUSTOM4);
+		FlagStringToInt(charflag, "s", ADMFLAG_CUSTOM5);
+		FlagStringToInt(charflag, "t", ADMFLAG_CUSTOM6);
+		
+		int flags = StringToInt(charflag);
+		
+		if(Client_HasAdminFlags(client, flags))
+		{
+			int TeamToCheck;
+			if(StrEqual(charteam, "t"))
+				TeamToCheck = CS_TEAM_T;
+			else if(StrEqual(charteam, "ct"))
+				TeamToCheck = CS_TEAM_CT;
+			
+			if(GetClientTeam(client) == TeamToCheck)
+			{
+				SetPlayerModel(client, model_path);
+				SetPlayerArms(client, arms_path);
+				g_bHasCustomModel[client] = true;
+			}
+		}
+
+	} while (kv.GotoNextKey());
+ 
+	delete kv;
+	
+	//Set default models for players
+	LoopAllPlayers(i)
+	{
+		if(!g_bHasCustomModel[client])
+		{
+			if (GetClientTeam(client) == CS_TEAM_CT)
+			{
+				SetPlayerModel(client, def_ct_model_path);
+				SetPlayerArms(client, def_ct_arms_path);	
+			}
+			
+			else if (GetClientTeam(client) == CS_TEAM_T)
+			{
+				SetPlayerModel(client, def_t_model_path);	
+				SetPlayerArms(client, def_t_arms_path);	
+			}
+		}
+	}
+	
+	
+	return Plugin_Continue;
+
+
+}
+
+void FlagStringToInt(char StrToReplace[30], char flag[10], int ReplaceWith)
+{
+	char NewFlagValue[10];
+	IntToString(ReplaceWith, NewFlagValue, sizeof(NewFlagValue));
+	ReplaceString(StrToReplace, sizeof(StrToReplace), flag, NewFlagValue);
+}
+
+void SetPlayerModel(int client, char model_path[PLATFORM_MAX_PATH])
+{
+	
+	if(!StrEqual(model_path, ""))
+	{
+		if(!IsModelPrecached(model_path))
+			PrecacheModel(model_path);
+		Entity_SetModel(client, model_path);
+	}
+	
+}
+
+void SetPlayerArms(int client, char arms_path[PLATFORM_MAX_PATH])
+{
+	if(!StrEqual(arms_path, ""))
+	{
+	
+		//Set player arm model
+		if(!IsModelPrecached(arms_path))
+			PrecacheModel(arms_path);
+
+		SetEntPropString(client, Prop_Send, "m_szArmsModel", arms_path);
+
+	}
+}
+  ```
+  
+</details>
   
 <br><br>
   
